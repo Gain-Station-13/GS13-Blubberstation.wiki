@@ -186,7 +186,9 @@ Situations when lethal force is allowed can be:
 
 Consider the following table as a reasonable progression for addressing most situations where you seek to stop somebody, compel them, or defend yourself.
 
-![Continuum of Force](images/placeholder_continuum.png "Diagram. If you see this text, then oops, the image broke!")
+<!-- ![Continuum of Force](images/placeholder_continuum.png "Diagram. If you see this text, then oops, the image broke!") -->
+<img width="1074" height="694" alt="Diagram. If you see this text, then oops, the image broke!" src="https://github.com/user-attachments/assets/60c9a514-c0be-4a45-b681-3d19c8153791" />
+
 
 # Acknowledgements
 
