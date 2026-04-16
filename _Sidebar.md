@@ -21,7 +21,7 @@
 
 Contributor Guide (In Rework)
 
-[Security Guide](https://github.com/sheepishgoat/GS13-Blubberstation/wiki/Security_Guide)
+[Security Policies](https://github.com/sheepishgoat/GS13-Blubberstation/wiki/Security_Policies)
 
 ## WIP Documents
 
