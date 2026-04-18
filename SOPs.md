@@ -5,6 +5,11 @@
 - [Gain Station 13 Standard Operating Procedures](#gain-station-13-standard-operating-procedures)
    * [General SOP](#general-sop)
    * [Skeleton Crew SOP](#skeleton-crew-sop)
+   * [Escalating Combat](#escalating-combat)
+      + [Stage 1. Insulting](#stage-1-insulting)
+      + [Stage 2. Shoving](#stage-2-shoving)
+      + [Stage 3. Brawling](#stage-3-brawling)
+      + [Stage 4. Killing](#stage-4-killing)
    * [Service SOP](#service-sop)
       + [Assistant](#assistant)
       + [Janitor](#janitor)
@@ -63,6 +68,10 @@
       + [Fire and Other Environmental Hazards](#fire-and-other-environmental-hazards)
       + [Viral Outbreak](#viral-outbreak)
       + [Meteor Storm](#meteor-storm)
+   * [Sample Crew Responses](#sample-crew-responses)
+      + [Deprogram](#deprogram)
+      + [Detain](#detain)
+      + [Destroy](#destroy)
 
 ---
 
@@ -125,6 +134,43 @@ GATO stations are occasionally staffed with less than an ideal number of crew an
 * Security: Breaking into the armory for guns and firing pins.
 
   If you would like to do additional things within these departments, you are encouraged to get a full reassignment from the HOP, or to leave the station and rejoin it as a member of that department. If you are leaving a department which would be unstaffed, you can still request additional access to tend to that department as is necessary.
+
+## Escalating Combat
+Fighting and conflict can be at times inevitable but also beneficial to make scenes more interesting. In general, you should always aim to only ever attempt to escalate one stage at a time. Once the other party has reciprocated your attempts, you may then consider escalating further. As a note, just because you escalate doesn't stop the other party from immediately escalating further, so if you start insulting a person, be ready to get shoved; If you shove someone, be ready to get punched.
+
+If during the escalation any of the stages are skipped by the opponent, you can skip to the action that follows your opponent's
+
+### Stage 1. Insulting
+
+The precursor to a good scrap is context. A character who is just constantly getting into pointless fights is not interesting. Fights need some motivation and the start of that motivation is dialogue. You should not aim to start any fight where the other party doesn't know why it's happening. There are many ways to go about meeting the requirements of this stage:
+
+-   As per the title, IC insults and arguments over matters relevant to your characters that might incite them to violence.
+-   Actions that could incite aggressive responses but may not necessarily be illegal or even aggressive.
+-   For approved antags, this stage can be reached either by a station announcement of your intent to do villainy by an admin or by an IC declaration of your hostilities. Once the crew knows your evil no matter how they know, this stage is always hit.
+
+### Stage 2. Shoving
+
+Next comes the dipping of our toes into violence. At this stage we are not yet even really harming the other party, just venting aggression in a way that may lead to increased aggression.
+
+-   Shoving the other party.
+-   Throwing objects at them.
+-   For approved antags, this stage is met by open carry of weapons or firing a single shot you know will miss.
+
+### Stage 3. Brawling
+
+This is where actual fighting can start, and it has some prerequisites before you enter it:
+
+1.  As mentioned in the Insults stage, the other party should know why this fight is about to happen. You cannot go to this stage if the other party's first question is "Why?".
+
+2.  The combat indicator, yours must be on as you prepare to enter this stage and if the other party does not turn it on as well you should not try to escalate. In fact if the other party doesn't throw on their combat indicator that might be a sign to ask in LOOC about how this RP is progressing and get reoriented.
+    -  If you throw on your combat indicator and the other party doesnt BUT they start attacking you anyways, you are free to engage.
+    -  Approved antags should have their combat indicator on as they engage in combat, but are not required to avoid attacking those who don't turn their indicator on.
+
+At this stage you are fighting but usually non-lethally. This can be with bare fists, stun weaponry, or improvised weaponry like a chair or beer bottle. A surrender should always be accepted and interpreted appropriately to the role you are currently. For approved antags, this is an optional stopping point, if you only use non-lethal weaponry, then the crew should aim to take you captive rather than kill you.
+
+### Stage 4. Killing
+
+For non-antags fighting each other, the introduction of lethal force requires some warning, missing your shot or threatening the other party is a good start. For antags, this is just "no quarters" combat where your use of lethal force indicates no intent or expectation of mercy.
 
 ## Service SOP
 
@@ -597,6 +643,30 @@ Captain ➡ Head of Personnel ➡ Research Director ➡ Chief Medical Officer �
 1. All crew must move to central parts of the station.  
 2. Engineers must employ, if available, either anti-meteor turrets or shields to protect the station and its personnel along with repairs of any salvageable damage to the station.  
 3. Shuttle must be called if the station becomes unsalvageable.
+
+## Sample Crew Responses
+
+The following is some example responses the crew might have to certain antagonistic forces, these are by no means the only responses but are good for figuring out how you should respond to an antagonist
+
+### Deprogram
+
+- **Members of Unions** - If a member of the crew is suspected to be a union member, they are to be hit on the head and installed with standard mindshielding. After which they are to be released to resume their work as crew.
+
+- **Servants of Vampiric Powers** - If a member of the crew is suspected to be a servant of the midnight aristocracy, they are to be detained for a short period and installed with standard mind-shielding. If during their detention they show no signs of being a member of the midnight aristocracy they are to be released to resume their work as crew.
+
+- **Worshippers of Anomalous Entities** - If a member of the crew is suspected of worshiping strange creatures they are to be beaten and installed with standard mind-shielding and made to half a glass of holy water. After which they are to be released to resume their work as crew.
+
+### Detain
+
+- **Hostile Foreign Agents** - If a non-crew member sapient being is detected sabotaging efforts on station by the crew, they are to be detained and strip searched. Once they are subdued they should be kept alive and detained if possible until GATO lawyers can give them a trial. If law officials arrive to arrest the individuals and their credentials can be confirmed by a member of the crew, the crew is to transfer custody to the law enforcement officials. If the detained person shows skill in escape artistry and continues to hinder crew operations, execution is authorized after the first breakout.
+
+### Destroy
+
+- **Vampiric Powers** - If a member of the crew is suspected to be a member of the midnight aristocracy, protocol dictates that the suspect must be held captive until either: A) a member of medical confirms them to be a walking corpse; B) a member of security or command witnesses the use of supernatural powers; C) an expert in the matters of the undead confirms the suspicion. Once their vampiric nature is confirmed, death by Incineration is permitted and expected.
+
+- **Level 5 Bio Hazard Blobs** - Not to be confused with our crew, these biohazards are to be terminated by any means the crew and command deem necessary.
+
+- **Hostile Alien Lifeforms** - Not to be confused with our staff of xeno origin, hostile xenomorphs or other non-communicative lifeforms are to be terminated by any means the crew deems necessary.
 
 ---
 
