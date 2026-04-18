@@ -17,11 +17,13 @@
 ## GS13 Related Content
 [Space Law](https://github.com/sheepishgoat/GS13-Blubberstation/wiki/GATO_Laws)
 
-## Guides
+## Guides and Policies
 
 Contributor Guide (In Rework)
 
 [Security Policies](https://github.com/sheepishgoat/GS13-Blubberstation/wiki/Security_Policies)
+
+[Antagonist Policies](https://github.com/sheepishgoat/GS13-Blubberstation/wiki/Antagonist_Policies)
 
 ## WIP Documents
 
