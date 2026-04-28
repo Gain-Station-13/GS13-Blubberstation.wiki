@@ -425,7 +425,7 @@ For non-antags fighting each other, the introduction of lethal force requires so
 5. Weapons must remain holstered unless escalation demands they be drawn.
 6. Patrol the station to make sure that crew is not at risk 
 7. You are responsible for exercising reasonable force proportionate to the incident.
-   - Refer to the **[Security Guide V2](https://github.com/sheepishgoat/GS13-Blubberstation/wiki/Security_Guide#procedures)** on how to proceed with resolving incidents.
+   - Refer to the **[Security Policies](https://github.com/sheepishgoat/GS13-Blubberstation/wiki/Security_Policies#procedures)** on how to proceed with resolving incidents.
    - Detain criminals, collect fines, and administer ‘corrective behavior’.
    - De-escalate situations to the best of your ability.
 8. You are responsible for responding to calls for assistance and maintaining an active presence to deter threats.
