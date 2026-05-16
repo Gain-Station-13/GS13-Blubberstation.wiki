@@ -239,3 +239,155 @@ There are three types available: single tone jumpsuit, dual-tone jumpsuit and th
 Can be found in clothing vendors, as well as character loadouts.
 
 All modular clothing can be identified by the presence of `(modular)` at the end of their name.
+
+## Helplessness mechanics
+
+Player can select helplessness mechanics, which will provide various disabilities to the player based on how fat they are. They are separated into 2 separate types: Helplessness **prefs** and helplessness **quirks**.
+
+#### Helplessness prefs
+
+Helplessness prefs can be obtained through the `WG preferences` tab of the character creator. You will be able to select the BFI amounts at which various helplessness mechanics trigger. These are updated dynamically throughout the rounds, so at any moment you can decide to opt in or out of any mechanics you choose. You will pick those if you prefer RP over mechanical gameplay, as you can enable and disable them at will to fit your RP purposes.
+
+#### Helplessness quirks
+
+Obtained through the `quirks and personality` tab of the character creator, Helplessness quirks have the same mechanics as Helplessness prefs. The key difference lies in flexibility: Once selected, helplessness quirks are set to trigger at unchangeable weight thresholds, and they cannot be easily enabled or disabled during the course of a round. You will pick those if you are interested in mechanical aspects of weight, as these are meant to be used as a way for other players to reliably hinder your character.
+
+Another important feature of helplessness quirks is that each of them applies a hidden `UNIVERSAL_GAINER` trait onto a character which has at least one of them. This trait will lock your character into all forms of WG, as well as lock your weight gain and lose rates to be at least 0.2 and at most 0.5 respectively.
+
+### Types of helplessness mechanics
+
+#### Immobility
+
+When a weight threshold is met, your character will become incapable of movement. When used as a helplessness quirk, having the `weak legs` or `strong legs` traits will set the threshold at a lower/higher weight respectively.
+
+#### Clumsy
+
+When a weight threshold is met, your character will be given the clumsy trait, making it much harder for you to manipulate objects.
+
+#### Nearsighted
+
+When a weight threshold is met, your character will obtain the `nearsighted` trait.
+
+#### Hidden face
+
+When a weight threshold is met, the face of your character will be hidden, making their identity hidden from afar.
+
+#### Mute
+
+When a weight threshold is met, your character will become incapable of speaking.
+
+#### Immobile arms
+
+When a weight threshold is met, your character will become incapable of using their arms.
+
+#### Jumpsuit bursting
+
+When a weight threshold is met, your character will become unable to wear any clothing in the uniform slot, and any clothing that they are already wearing will become instantly unequiped.
+
+Note, this does not affect clothing that goes on the overwear slot.
+
+#### Miscellaneous clothing bursting
+
+When a weight threshold is met, your character will become unable to wear anything in the overwear, boots and gloves slot, and any clothing in those slots they are currently wearing will become instantly unequipped.
+
+#### Belt bursting
+
+When a weight threshold is met, your character will become unable to wear anything in the belt slot, and any belts they are currently wearing will be instantly unequipped.
+
+The exception here are the bluespace belts. The regular one can be put on regardless of this preference setting, while the primitive one can be worn up to a weight that's 2 times its trigger threshold.
+
+#### Back clothing bursting
+
+When a weight threshold is met, your character will become unable to wear anything in the backpack slot, and any items already equipped there will be instantly unequipped.
+
+#### No buckle
+
+When a weight threshold is met, your character will become unable to be buckled to chairs.
+
+#### Chair breaking
+
+When a weight threshold is met, your character will break any chair they try to buckle themselves to.
+
+#### No neckwear
+
+When a weight threshold is met, your character will become unable to wear anything in their neckwear slot, and any items already equipped there will be instantly unequipped.
+
+## Feeding and milking machines
+
+There are 2 types of feeding machines and one custom type of milking machines.
+
+#### Feeding tube
+
+A small, pullable machine that when attached to someone will pump the contents of its internal beaker into the stomach of the connected person. It also comes equipped with a portable blender, which can (only) grind food into reagents.
+
+#### Plumbing compatible feeding tube
+
+Much like the normal feeding tube, except this one replaces the internal beaker with the ability to connect to plumbing machines, in order to feed someone with industrial amounts of reagents.
+
+#### Plumbing compatible milking machine
+
+A machine that when connected to someone, will drain the produce created by their breasts and supply it to the connected plumbing network.
+
+## Milking mechanics
+
+Players can have their breasts lactate, and they are given the option to select the reagent they want their breasts to produce. In the interaction menu, players are then able to drink the breast produce from other players, themselves, as well as feed other players.
+
+## Weight gain virus
+
+A symptom of a virus that will periodically fatten whoever is infected by it.
+
+**How can the content be obtained?**
+
+Can be made in virology as a level 8 symptom. 
+
+LVL 8 symptoms are developed with stable uranium gel (1u plasma + 10u uranium + 10u silver/gold), which develops only level 8 symptoms.
+
+## Blueberry virus
+
+A symptom of a virus that will periodically produce blueberry juice inside a person, gradually immobilizing them.
+
+The infected person can be juiced using a container, such as a beaker. When all of the juice is removed from the infected, the virus disappears.
+
+At 999u of juice, the infected person will gain the Permaberry trait.
+
+**How can the content be obtained?**
+
+Can be made in virology as a level 7 symptom. 
+
+LVL 7 symptoms are developed with decaying uranium gel (1u virus food + 1u uranium),  which make a virus develop either level 6 or level 7 symptoms, or through unstable uranium gel (1u virus plasma + 5u uranium),  which only develops level 7 symptoms.
+
+## Unique Lavaland and space ruins
+
+Available custom ruins in Lavaland: Blueberry Shrine, Candyland Pocket (2 variants), Calorite Shrine (2 variants), Cow Barn.
+
+Available custom ruins in Space: Calorite Forge, Space Candy Maze.
+
+## Cursed calorite fountain
+
+Upon interacting with the cursed calorite fountain, the affected character will gain a small amount of weight with each step they take.
+
+The curse persists for a 1000 steps. Can be purged with Holy Water.
+
+**How can the content be obtained?**
+
+Randomly spawned in some calorite-related locations or maps, like lavaland ruins or others. 
+
+Guaranteed to spawn in some locations on Xenoarch level.
+
+## New location: Candyland
+
+Small pockets or levels of candy-themed locations, with appropriately themed items and mobs. They spawn in some lavaland ruins, and xenoarch has 2 areas dedicated to the biome.
+
+## Feeder mobs: Chocolate Slime, Creambeast, Magehand
+
+Type of mobs that will attempt to chase and feed or fatten the player. They can spawn in various locations, most notably xenoarch and calorite/candyland related space/lavaland ruins.
+
+Some of them are capable of shooting projectiles. Some of them are also more or less passive than the others.
+
+## Chemical: Appetite stimulant
+
+A chemical which will drastically increase the hunger of a player that ingests it.
+
+**How can the content be obtained?**
+
+Can be obtained via growing Munchies Weed, which can be obtained by mutating cannabis / weed in hydroponics.
