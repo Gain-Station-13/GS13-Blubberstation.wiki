@@ -1,4 +1,4 @@
-# GATO Industrial Complex
+# GATO Industrial Concern
 
 <img alt="GIC logo. If you see this text, then oops, the image broke!" src="images/gato_industrial_concern.png"/>
 
