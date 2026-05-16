@@ -15,7 +15,12 @@
 [Appendix](https://github.com/sheepishgoat/GS13-Blubberstation/wiki/Appendix)
 
 ## GS13 Related Content
+
 [Space Law](https://github.com/sheepishgoat/GS13-Blubberstation/wiki/GATO_Laws)
+
+[Unique Content](https://github.com/sheepishgoat/GS13-Blubberstation/wiki/content_miniwiki)
+
+<!-- [GATO Lore](https://github.com/sheepishgoat/GS13-Blubberstation/wiki/GATO_Lore) -->
 
 ## Guides and Policies
 
