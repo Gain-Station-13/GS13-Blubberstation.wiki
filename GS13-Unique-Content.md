@@ -1,5 +1,3 @@
-# GS13 Unique Content
-
 This page is dedicated to storing the information regarding content that is unique to our server.
 
 ## Weight gain mechanics + dynamic sprite changes
@@ -20,7 +18,7 @@ Player's character can gain or lose fullness, which will affect their capability
 
 Fullness can be primarily increased by drinking a lot of liquids.
 
-Fullness is slowly lost overtime, but can  be also lost quickly by using `*belch` , `*burp` or `*bellyrub` emotes, or using chemical Extilphite.
+<!-- Fullness is slowly lost overtime, but can  be also lost quickly by using `*belch` , `*burp` or `*bellyrub` emotes, or using chemical Extilphite. -->
 
 ## Hunger mechanics
 
@@ -80,17 +78,148 @@ To unlock a NutriTech node, a "raygun scrap" item must be found, then put into D
 
 Raygun scraps can be found in maintenance loot or various other locations in lavaland or space.
 
-## Fatoray Pistol / Fatoray Cannon
+## Fattening weaponry
+
+### Fatoray Pistol / Fatoray Cannon
 
 Fatoray weapons utilize laser lens made with calorite to fire projectiles that fatten anyone hit by them.
 
 Fatoray projectiles can also be reflected by eflectors or titanium walls.
 
+Can be made in protolathe after unlocking NutriTech Weapons node, while stronger (black-colored) fatoray variants are also obtainable via ghost roles, some lavaland / space ruins, or lavaland tendril loot.
+
+### AL-T-Ray
+
+AL-T-Ray weapons are used to alter a character's weight gain or weight loss rate. Can be made in protolathe after unlocking NutriTech Weapons node.
+
+#### AL-T-Ray: Metabolism
+
+Has several changeable modes, that can slow & speed up weight gain and weight loss at whoever it's shot at.
+
+#### AL-T-Ray: Reverse 
+
+Reverses the weight loss rate of the target upon each hit, IE. 50% weight loss rate will become -50% upon first hit, then 50% upon the next, etc.
+
+### The Caloray
+
+A repurposed beam medigun, this weapon has a fattening and thinning mode. Upon firing on a target, it creates a beam to the target that either fattens them up or makes them thinner, depending on the mode. It uses an internal power cell to operate: on fattening mode, the cell is used up. On thinning mode, the cell is being recharged. Can be made in protolathe after unlocking NutriTech Weapons node.
+
+### Calorite Whip
+
+A curators whip, which disarms their target as well as fattens them up. Can be obtained from various calorite related ruins, as well as some ghost roles.
+
+### Galbanic Whip
+
+A curators whip, which disarms their target as well as causes them to gain perma weight. Can be obtained via the traitor uplink, as well as a lavaland loot.
+
+### Calorite hammer
+
+A hammer which upon hitting a target will cause them to gain weight. Can be obtained via the traitor uplink, as well as a lavaland loot.
+
+### Galbanic Hammer
+
+A hammer which upon hitting a target will cause them to gain perma weight. Can be obtained through calorite related ruins.
+
 **How can the content be obtained?**
 
-Can be made via protolathe after unlocking Nutri-Tech Weapons node.
+## Chemicals and reagents
 
-Stronger (black-colored) variants are also obtainable via ghost roles, some lavaland / space ruins, or lavaland tendril loot.
+### Lipoifier
+
+Chemical that's capable of rapidly increasing a player character's fatness, without increasing nutrition.
+
+Can be created by mixing:
+
+- 1u caramel
+- 1u corn oil
+- 1u synthflesh
+
+### Galbanic Compound
+
+Chemical that increases players fatness even faster than lipoifier, while also causing them to obtain perma fatness.
+
+Can be created by mixing:
+
+- 1u lipoifier
+- 1u pententic acid
+- 1u iron
+
+The reaction occurs above 700 kelvin, and explodes at 755 kelvin. Maximum reaction rate is obtained at 740 kelvin. Minimum pH is 2, while the maximum pH is 3.5. The reaction is endothermic, and the pH goes up as the reaction occurs.
+
+### Macerinic Solution
+
+A chemical that rapidly reduces players weight, and one of few objects capable of removing perma fatness. Does not poison the player when used at 0 fatness.
+
+Can be created by mixing:
+
+- 1u lipolicide
+- 1u ammonia
+- 1u oxygen
+
+The reaction occurs above 600 kelvin, and explodes at 700 kelvin. Maximum reaction rate is obtained at 650 kelvin. Minimum pH is 10, while the maximum is 11.5. The reaction is endothermic, and the pH goes down as the reaction occurs.
+
+### Micro calorite
+
+Grinded shards of calorite, these digest very slowly as well as cause a buildup of micro calorite poisoning. Micro calorite itself causes the target to feel increased hunger, as well as increases their weight gain rate while reducing weight loss rate. At 100u OD threshold, the WG and WL loss rates increase/decrease, along with the effect of passive weight gain. Metabolizes very slowly.
+
+Can be obtained by grinding or consuming calorite.
+
+### Fizulphite
+
+Causes the player character's speech to become much harder to 
+understand by making it seem as if they're belching. The belch
+speech slowly disappears over time.
+
+[CURRENTLY DOES NOT WORK]
+
+Can be created by mixing:
+
+- 1u sugar
+- 1u nitrogen
+- 3u oxygen
+
+It's also found in Fizz Wizz soda in GATO soda vending machine.
+
+### Extilphite
+
+Soothes player character's stomach, by rapidly reducing fullness. Also rapidly purges the "belch speech" caused by Fizulphite.
+
+Can be created by mixing:
+
+-1u sugar
+-2u hydrogen
+-2u carbon
+
+It's also found in Sooth Seltz soda in GATO soda vending machine.
+
+### Appetite stimulant
+
+A chemical which will drastically increase the hunger of a player that ingests it.
+
+Can be obtained via growing Munchies Weed, which can be obtained by mutating cannabis / weed in hydroponics.
+
+### Drinks: Oily Oaf, Glyphid Slammer, Belly Bloats, Snakebite, Blobby Marry, Fruit Tea, Heavy Cafe.
+
+Special drinks that can be made by a bartender. Most of them have very high nutritional value.
+
+The recipes are found inside "Blubbery Bartender" data pad, which is found inside the bartender's closet, or in maintenance (data pad may be currently broken).
+
+## Micro Calorite Poisoning
+
+A long lasting effect that persists between rounds, micro calorite poisoning slowly builds up as the player digests micro calorite, and provides various effects depending on its severity. It decreases very slowly over time, and persists between rounds. It can also be removed by being fired at by fatorays (and only fatorays).
+
+Effects and thresholds:
+
+- Above 0.1%: Increases weight gain and decreases weight lose rate, while also increasing hunger.
+- Above 30%: Players stomach periodically gurgles on its own.
+- Above 40%: If the player character had the fat aversion quirk, it is removed for the duration of the round.
+- Above 50%: Provides a mood debuff to the player whenever they aren't at very high nutrition values.
+- Above 70%: If the player character didn't have the fat affinity quirk, it is added for the duration of the round.
+- Above 80%: The mood debuffs from the 50% threshold require even higher nutritional values to not trigger, and a movement speed debuff is applied.
+- Above 90%: The player starts slowly gaining weight passively.
+- Above 97%: The player starts slowly gaining perma fatness passively.
+
+The stage of micro calorite poisoning can be viewed through health analyzers, with the regular ones providing an estimation of it, while the advanced ones give the actual percentage.
 
 ## Calorite collar
 
@@ -109,50 +238,6 @@ Current available gym equipment: weight rack, punching bag, treadmill, dumbells.
 **How can the content be obtained?**
 
 Most gym equipment is found near station dorms, but there's also a set available in Xenoarcheology Lavaland station. Most of it cannot be crafted.
-
-## Chemical: Lipoifier
-
-Chemical that's capable of rapidly increasing a player character's fatness, without increasing nutrition.
-
-**How can the content be obtained?**
-
-Can be created by mixing chemicals:
-
-- 1u caramel
-- 1u corn oil
-- 1u synthflesh
-
-## Chemical: Fizulphite
-
-Causes the player character's speech to become much harder to 
-understand by making it seem as if they're belching. The belch
-speech slowly disappears over time.
-
-[CURRENTLY DOES NOT WORK]
-
-**How can the content be obtained?**
-
-Can be created by mixing chemicals:
-
-- 1u sugar
-- 1u nitrogen
-- 3u oxygen
-
-It's also found in Fizz Wizz soda in GATO soda vending machine.
-
-## Chemical: Extilphite
-
-Soothes player character's stomach, by rapidly reducing fullness. Also rapidly purges the "belch speech" caused by Fizulphite.
-
-**How can the content be obtained?**
-
-Can be created by mixing chemicals:
-
--1u sugar
--2u hydrogen
--2u carbon
-
-It's also found in Sooth Seltz soda in GATO soda vending machine.
 
 ## New cosmetic cyborg hulls
 
@@ -191,26 +276,6 @@ Extra emotes that produce sound. Belch and Burp remove a small amount of fullnes
 **How can the content be obtained?**
 
 Can be used like any other emotes (by typing it into 'say' verb with an * at the beginning.)
-
-## Custom Drinks: Oily Oaf, Glyphid Slammer, Belly Bloats, Snakebite, Blobby Marry, Fruit Tea, Heavy Cafe.
-
-Special drinks that can be made by a bartender. Most of them have very high nutritional value.
-
-**How can the content be obtained?**
-
-The recipes are found inside "Blubbery Bartender" data pad, which found inside the bartender's closet, or in maintenance (data pad may be currently broken).
-
-## AL-T-Ray gun: Metabolism / Reverse
-
-AL-T-Ray weapons are used to alter a character's weight gain or weight loss rate.
-
-AL-T-Ray: Metabolism has several changeable modes, that can slow & speed up weight gain and weight loss at whoever it's shot at.
-
-AL-T-Ray: Reverses the weight loss rate of the target upon each hit, IE. 50% weight loss rate will become -50% upon first hit, then 50% upon the next, etc.
-
-**How can the content be obtained?**
-
-Can be made in protolathe after unlocking NutriTech Weapons node.
 
 ## Bluespace belts
 
@@ -332,17 +397,17 @@ A machine that when connected to someone, will drain the produce created by thei
 
 Players can have their breasts lactate, and they are given the option to select the reagent they want their breasts to produce. In the interaction menu, players are then able to drink the breast produce from other players, themselves, as well as feed other players.
 
-## Weight gain virus
+## Viruses
+
+### Weight gain virus
 
 A symptom of a virus that will periodically fatten whoever is infected by it.
-
-**How can the content be obtained?**
 
 Can be made in virology as a level 8 symptom. 
 
 LVL 8 symptoms are developed with stable uranium gel (1u plasma + 10u uranium + 10u silver/gold), which develops only level 8 symptoms.
 
-## Blueberry virus
+### Blueberry virus
 
 A symptom of a virus that will periodically produce blueberry juice inside a person, gradually immobilizing them.
 
@@ -350,17 +415,33 @@ The infected person can be juiced using a container, such as a beaker. When all 
 
 At 999u of juice, the infected person will gain the Permaberry trait.
 
-**How can the content be obtained?**
-
 Can be made in virology as a level 7 symptom. 
 
 LVL 7 symptoms are developed with decaying uranium gel (1u virus food + 1u uranium),  which make a virus develop either level 6 or level 7 symptoms, or through unstable uranium gel (1u virus plasma + 5u uranium),  which only develops level 7 symptoms.
 
-## Unique Lavaland and space ruins
+## Unique Locations
+
+### Lavaland and space ruins
 
 Available custom ruins in Lavaland: Blueberry Shrine, Candyland Pocket (2 variants), Calorite Shrine (2 variants), Cow Barn.
 
 Available custom ruins in Space: Calorite Forge, Space Candy Maze.
+
+### Xenoarch
+
+A new, 2 Z-level mining location. Provides QPads to teleport back to the station or the lavaland mining base. The upper level is fully functional, while the lower level is wrecked and can be rebuilt by players.
+
+Xenoarch provides newer players with an easy place to obtain mining resources, and also contains a large variety of weight gain related content:
+
+- 2 candyland areas, one on each Z-level
+- Candyland research outpost
+- Calorite research facility
+- Donut factory
+- Calorite temple
+
+### Candyland
+
+Small pockets or levels of candy-themed locations, with appropriately themed items and mobs. They spawn in some lavaland ruins, and xenoarch has 2 areas dedicated to the biome.
 
 ## Cursed calorite fountain
 
@@ -374,20 +455,38 @@ Randomly spawned in some calorite-related locations or maps, like lavaland ruins
 
 Guaranteed to spawn in some locations on Xenoarch level.
 
-## New location: Candyland
 
-Small pockets or levels of candy-themed locations, with appropriately themed items and mobs. They spawn in some lavaland ruins, and xenoarch has 2 areas dedicated to the biome.
 
-## Feeder mobs: Chocolate Slime, Creambeast, Magehand
+## Feeder mobs
 
 Type of mobs that will attempt to chase and feed or fatten the player. They can spawn in various locations, most notably xenoarch and calorite/candyland related space/lavaland ruins.
 
 Some of them are capable of shooting projectiles. Some of them are also more or less passive than the others.
 
-## Chemical: Appetite stimulant
+### Chocolate slimes
 
-A chemical which will drastically increase the hunger of a player that ingests it.
+Slimes made out of chocolate, they will attempt to feed the player when close to them. These are unrelated to the xenobiology slimes.
 
-**How can the content be obtained?**
+### Creambeasts
 
-Can be obtained via growing Munchies Weed, which can be obtained by mutating cannabis / weed in hydroponics.
+Beasts made out of cream, these will attempt to feed the player when close, and fire fattening projectiles when outside melee range.
+
+### Magehands
+
+Floating orange hands imbued with calorite energy, these will fatten the player when close.
+
+### Calorite slimes
+
+A xenobiology compatible slime, these slimes upon latching onto a player will drain their nutrition to feed themselves, while fattening their host at the same time.
+
+They can be obtained by adding 10u of lipoifier to a grey slime extract.
+
+## Botany plants
+
+### Adipolipus / Lipo fruit
+
+Adipolipus is the only plant that naturally produces lipoifier. It can be obtained by breaking apart rocks in xenoarch, as well as as a guaranteed reward from xenoarcheology machines.
+
+### Milk melons
+
+Melons which produce milk. Can be obtained by mutating melons.
