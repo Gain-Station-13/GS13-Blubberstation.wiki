@@ -128,7 +128,7 @@ Harsher sentences.
 
 In case of a “skeleton crew” (lowpop, so <5 players), as in there are very few people present and many of the roles are not covered, apply Dire Need generously. If, for example, someone really needs a chemical from Chemistry to do something related to their job, give them a pass for sneaking in to get it when no Medical Staff is present. How you do this while preserving order and peace on the station is up to you.
 
-**Bursting** has 3 ways to be interpreted by Space Law when done in public
-_Suicide_ Victim has intentionally done it to themselves with no one else involved resulting their death/unrevivable state.
-_Manslaughter_ Perpetrator unintentionally or unwillingly bursted the victim resulting in their death/unrevivable state.
-_Murder_ Perpetrator intentionally or willingly Bursted the Victim resulting in their death/unrevivable state.
+**Bursting** has 3 ways to be interpreted by Space Law when done in public:
+- Suicide: Victim has intentionally done it to themselves with no one else involved resulting in their death/unrevivable state.
+- Manslaughter: Perpetrator unintentionally or unwillingly bursted the victim resulting in their death/unrevivable state.
+- Murder: Perpetrator intentionally or willingly Bursted the Victim resulting in their death/unrevivable state.
