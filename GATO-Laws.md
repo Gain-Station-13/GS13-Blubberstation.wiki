@@ -1,4 +1,4 @@
-# GATO Laws: Crimes and Modifiers
+# Crimes and Modifiers
 
 How to read this chart and use it: The first row with the “1XX” through “4XX” combines with the “Code” column. So, if you were to arrest a crew member that committed Major Theft, you would announce “You are under arrest for **Code 305**, Major Theft\!”
 

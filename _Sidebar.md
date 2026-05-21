@@ -16,7 +16,7 @@
 
 ## GS13 Related Content
 
-[Space Law](https://github.com/sheepishgoat/GS13-Blubberstation/wiki/GATO_Laws)
+[Space Law](https://github.com/sheepishgoat/GS13-Blubberstation/wiki/GATO-Laws)
 
 [Unique Content](https://github.com/sheepishgoat/GS13-Blubberstation/wiki/GS13-Unique-Content)
 
