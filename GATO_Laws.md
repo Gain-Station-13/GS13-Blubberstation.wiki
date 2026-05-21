@@ -127,3 +127,8 @@ Harsher sentences.
 **Dereliction of Duty** implies that, through willful inaction, damage was inflicted on the station or its personnel. Simply not doing anything can be considered, AT WORST, Disruptive Behavior. A doctor hanging by the bar is not Dereliction nor Disruption- It is Dereliction if they decide to not do their job when a medical emergency is happening.
 
 In case of a “skeleton crew” (lowpop, so <5 players), as in there are very few people present and many of the roles are not covered, apply Dire Need generously. If, for example, someone really needs a chemical from Chemistry to do something related to their job, give them a pass for sneaking in to get it when no Medical Staff is present. How you do this while preserving order and peace on the station is up to you.
+
+**Bursting** has 3 ways to be interpreted by Space Law when done in public
+_Suicide_ Victim has intentionally done it to themselves with no one else involved resulting their death/unrevivable state.
+_Manslaughter_ Perpetrator unintentionally or unwillingly bursted the victim resulting in their death/unrevivable state.
+_Murder_ Perpetrator intentionally or willingly Bursted the Victim resulting in their death/unrevivable state.
