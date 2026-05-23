@@ -2,13 +2,19 @@ This page is dedicated to storing the information regarding content that is uniq
 
 ## Weight gain mechanics + dynamic sprite changes
 
-Player's character can gain / lose weight dependant on things such as nutrition or other factors (such as items, chemicals and such). Their sprite will change accordingly to their weight. 
+Player's character can gain / lose weight dependant on things such as nutrition or other factors (such as items, chemicals and such). Their sprite will change accordingly to their weight.
 
 The system features 12 different stages of weight, which will gradually slow down the character. Body parts with dynamic sprites available: belly, breasts, butt.
 
-**How can the content be obtained?**
-
 Weight gain mechanics apply to anyone who has opted into proper preferences in Character Customization menu. Player must also turn on proper body parts to their liking in the Character Customization screen.
+
+## BFI system
+
+Weight is measured in terms of Body Fat Index, or BFI for short. It is a numerical value determining how fat someone is, and it is independant of factors such as body height or muscles. 2 people with a BFI of 840 will both be obese to the same extent, even if their masses are drastically different due to their biological differences. 
+
+### Real and Permanent fatness
+
+Fatness is separated into 2 main components, real and Permanent (perma for short) fatness. Real fatness is the fatness you will be interacting with most of the time; it is obtainable by eating, and the vast majority of WG related items increase or decrease it. It can also be lost using gym equipment. Perma fatness is comparatively rarer and more severe - it can only be obtained from a handful of sources, and likewise the only way to lose it is by using a special chemical called the Macerinic Compound. It also cannot be hidden with bluespace belts.
 
 ## Fullness mechanics
 
@@ -377,6 +383,10 @@ When a weight threshold is met, your character will break any chair they try to 
 
 When a weight threshold is met, your character will become unable to wear anything in their neckwear slot, and any items already equipped there will be instantly unequipped.
 
+#### Door stuckage
+
+When a weight threshold is met, your character has a chance to get stuck in any airlock they pass through.
+
 ## Feeding and milking machines
 
 There are 2 types of feeding machines and one custom type of milking machines.
@@ -490,3 +500,60 @@ Adipolipus is the only plant that naturally produces lipoifier. It can be obtain
 ### Milk melons
 
 Melons which produce milk. Can be obtained by mutating melons.
+
+## Calorite collar
+
+Calorite collar increases the wearer's weight gain rate by 50%. It can be crafted with a regular pet collar and calorite in the crafting menu, or printed out from lathes.
+
+## Water sponge quirk
+
+A special quirk which causes the user to absorb water and turn it into temporary fatness, essentially bloating them. Can be obtained in the character creation menu in the quirk section.
+
+## Extreme weight gain mechanics (XWG)
+
+By enabling the XWG option in the character settings, when the players weight exceeds 3440 BFI, their sprite size will start increasing. This increase is capped to 200% in most places, but can go up to 600% in certain spots like maints and the dormitories.
+
+## Feeder cyborg modules
+
+These modules can be installed into any cyborg, giving access to  a fatoray or a feeding tube. 
+
+Can be produced via robotics lathe, after researching Nutri-Tech
+Weapons or Tools node.
+
+## Fat fang mutation
+
+Fat Fang is a mutation that can be activated in any character. It can be randomly found as a mutation via Genetics. It gives an ability to 'nibble' people, to inject a small dose of lipoifier in their system.
+
+If a person is grabbed and then bitten, they will be continously pumped full of lipoifier (going up to 75u) before going on a cooldown.
+
+## Trait: Metal Cruncher
+
+Allows a character to ingest and gain nutrition from resources (such as uranium, gold, calorite, steel, glass etc.). Can be chosen in quirk tab of the character customization screen.
+
+## Fatness infrared sensor
+
+Emits a visible or invisible beam and is triggered when the beam is interrupted. This one checks if the person tripping it is above or below a certain level of fatness. Available in autolathe and circuit printer.
+
+## Weight gain nanites
+
+B.W.O.M.F. - Body Widening Operation for Mass Fattening: Nanites remains on standy by, massively increasing the host's mass on trigger. Can be researched and manually uploaded with a nanite chamber or by syncing with a cloud that has the program.
+
+## Milkshakes
+
+Comes in vanilla and chocolate flavors. A plain vanilla milkshake is made with 1u of Milk, Cream and vanilla. A Chocolate Milkshake is made with 1u of Chocolate Milk, Cream and Cocoa.
+
+## Fattening atmos gasses
+
+### Lipoifium
+
+Atmospherics gas that increases the fatness of anyone who breathes it. The more moles inhaled, the faster the growth. Obtainable by mixing equal parts plasma and tritium below 100 kelvin, the lower the temperature the better.
+
+Bloat Censer (purchased in cargo) will also slowly produce this gas.
+
+### Galbanium
+
+Enriched Lipoifium, Galbanium will increase the inhalers perma fatness, without increasing their normal fatness. It increases perma fatness at half the rate Lipoifium increases regular fatness. It can be obtained by mixing Lipoifium and BZ above 5 000 kelvin, the rate of the reaction increasing up until the maximum at 10 000 kelvin.
+
+## Artifact: Memento Calori
+
+A special necklace that can be obtained from the candyland areas in xenoarch, upon equipment and activation the Memento Calori will instantly completely thin out the user, hiding both real and permanent fatness. However, all weight gained/lost when wearing it is still tracked, and when it is unequipped, it will double the current values of the users real and perma fatness, as well as add 3500 BFI on top of them.
