@@ -1,6 +1,6 @@
 # GATO Industrial Concern
 
-<img alt="GIC logo. If you see this text, then oops, the image broke!" src="images/gato_industrial_concern.png"/>
+<img alt="GIC logo. If you see this text, then oops, the image broke!" src="images/GATO-lore/gato_industrial_concern.png"/>
 
 Centuries ago, there was a quaint grocery store present in one of the many rural regions of Earth. Known as Gato-Mart, it grew in popularity due to its charming branding and its consumer-friendly marketing. As profits rose, it set to work turning itself from a single store to a massive chain of supermarkets across the world. Over time, they sought to become more competitive, and managed to do so when they discovered the beauty of vertical integration. They bought the farms that produced the food, the processors that refined it, the chemical companies that made the fertilizer. They became a juggernaut of industry so powerful that they just continuously purchased more and more, proceeding to dominate a number of different markets. They soon became masters over everything from resource extraction to manufacturing, and were hardly recognizable from that small grocer that they formerly were.
 

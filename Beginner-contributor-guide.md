@@ -1,0 +1,67 @@
+# The initial setup
+
+This section will assume that you are starting from an almost fresh install of windows 10: no git/github, no VSC, never coded before. The 3 sections here can be performed in any order.
+
+## Visual Studio Code (VSC)
+
+You must download [Visual Studio Code](https://code.visualstudio.com/) from Microsoft's website. If you really despise Microsoft, you may consider downloading [VSCodium](https://vscodium.com/) instead, which is an open source project without the telemetry featured in original VSC (which on itself can be turned off in the settings).
+
+In any case, once you download it, you will require these extensions:
+
+- [BYOND DM Language Support](https://marketplace.visualstudio.com/items?itemName=gbasood.byond-dm-language-support)
+
+- [DreamMaker](https://marketplace.visualstudio.com/items?itemName=ss13.byond)
+
+- [DreamMaker Language Client](https://marketplace.visualstudio.com/items?itemName=platymuus.dm-langclient)
+
+- [Tgstation Test Explorer](https://marketplace.visualstudio.com/items?itemName=Donkie.vscode-tgstation-test-adapter)
+
+- [DMI Editor](https://marketplace.visualstudio.com/items?itemName=AnturK.dmi-editor)
+
+These should provide you with the tools necessary to use VSC to (almost) its full potential when writing DM code.
+
+## Git/GitHub
+
+To properly contribute to the repo, you will require a GitHub account and have Git installed on your PC.
+
+You can download Git here: https://git-scm.com/
+
+You may consider also downloading GitHub Desktop, which may be more useful to you: https://desktop.github.com/download/
+
+Once you have done that, you will have to create a fork of our repo. Go to its GitHub page, and near the upper right corner, find the **fork** button.
+
+<img src="images/Beginner-contributor-guide/forking.png"/>
+
+Follow the steps of creating your own fork, making sure to select the **Copy the DEFAULT branch only** option (this is not required, but recommended, you MOST LIKELY won’t need other branches - and when you do, you’ll probably be able to get them on your own).
+
+When you’re done, you should be brought to a page of your fork - that is, a repo that you own, connected to our main repo. The page should look something like this:
+
+<img src="images/Beginner-contributor-guide/finished_fork.png">
+
+Note the **forked from sheepishgoat/GS13-Blubberstation** link, indicating that it is a fork of the server repo.
+
+## BYOND
+
+As of the time of writing this (27.02.2026) the best BYOND version to try and compile the codebase is **516.1667**. It doesn’t seem to break anything, and it seems the debugger/breakpoints work. If you find a newer version which works with them, please notify Swan on the GS13 discord server.
+
+You can find BYOND versions here: https://www.byond.com/download/build/
+
+# Setting up the repo
+
+Once you have completed the above steps, it is now time to download the repo. Go to the page of your fork and press the big green **Code** button, and copy the link in the **HTTPS** tab.
+
+<img src="images/Beginner-contributor-guide/cloning_the_repo.png">
+
+Go to the directory in which you wanna place the FOLDER in which the repo will be, **shift+right click**, and select **Open powershell terminal here**. Then, input the command `git clone URL_YOU_HAVE_COPIED`. This will begin the process of downloading your repo onto your PC.
+
+Once you have done that, open VSC in the folder the repo has been downloaded to. Click the cog on the lower left, navigate to settings tab, workspace, extensions, DreamMaker Language Client Configuration. Find the **DreamMaker: Byond path** setting, and input the path to your BYOND installation folder, like this:
+
+<img src="images/Beginner-contributor-guide/byond_path.png">
+
+Go to the user tab, find the same DreamMaker Language Client Configuration setting, and make sure you have **Auto Update** enabled.
+
+<img src="images/Beginner-contributor-guide/dm_auto_update.png">
+
+Next, open up the inbuilt VSC terminal, and type in `./BUILD.bat`. This will download some additions needed to compile the repo. If it fails, don’t worry - close the terminal and open a new one.
+
+Now, go into the **Run and Debug** tab on the left, and make sure you have the **Launch DreamSeeker** option enabled. Then, press **F5**, and the repo should compile properly!

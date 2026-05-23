@@ -22,9 +22,11 @@
 
 [GATO Lore](https://github.com/sheepishgoat/GS13-Blubberstation/wiki/GATO-Lore)
 
+[Calorite Lore](https://github.com/sheepishgoat/GS13-Blubberstation/wiki/Calorite-lore)
+
 ## Guides and Policies
 
-Contributor Guide (In Rework)
+[Contributor Guide](https://github.com/sheepishgoat/GS13-Blubberstation/wiki/Beginner-contributor-guide)
 
 [Security Policies](https://github.com/sheepishgoat/GS13-Blubberstation/wiki/Security_Policies)
 
