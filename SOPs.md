@@ -35,10 +35,10 @@
       + [Medical Doctor](#medical-doctor)
       + [Chemist](#chemist)
       + [Virologist](#virologist)
-      + [Geneticist](#geneticist)
       + [Chief Medical Officer (CMO)](#chief-medical-officer-cmo)
    * [Science SOP](#science-sop)
       + [Scientist](#scientist)
+      + [Geneticist](#geneticist)
       + [Roboticist](#roboticist)
       + [Research Director](#research-director)
    * [Security SOP](#security-sop)
@@ -98,7 +98,8 @@ Extreme or repeated SOP breaches may result in jobbans.
    2. The role of acting captain is one largely taken during non-emergency situations in the absence of a captain. If the alert level is raised above green **or** the captain has perished or otherwise been rendered unable to act, the [line of succession](#succession) shall be followed.  
    3. Heads of staff **must** assume acting captainship when a captain is not present.   
       1. When multiple heads of staff are present including the Head of Personnel, the Head of Personnel will assume acting captainship, followed by the Research Director. Please see the [succession](#succession) section below.  
-      2. In the absence of both, heads of staff are expected to choose an acting captain from among themselves.  
+      2. In the absence of both, heads of staff are expected to choose an acting captain from among themselves.
+   4. An acting captain is permitted to use the equipment from Captain's locker necessary to perform their duties for until their captainship must be yielded (For example the captain's headset to maintain a line of communication with all station departments)
 3. **The Captain’s Spare ID** must be used responsibly. It is not an all-access fun pass. It does not grant authority or rank. Most importantly, unless you are the captain, **it does not belong to you.**  
    1. Acquisition of **The Spare** should be done carefully so as not to cause destruction of the captain’s office or quarters.  
       1. If damage must be caused for any reason, it must be repaired as soon as it is reasonable to do so.  
@@ -108,7 +109,7 @@ Extreme or repeated SOP breaches may result in jobbans.
       1. If ID permissions are raised to command levels, the holder is not permitted to leave the station with said upgraded ID.  
       2. If ID permissions are raised, they **must** be revoked upon the department being staffed.  
    5. If held by crew of lower rank, **The Spare** must be yielded to a commanding officer if one is present or becomes present.  
-4. You are required to adhere to Space Law. Ignorance of Space Law will not excuse violations.  
+4. You are required to adhere to [Space Law](https://github.com/sheepishgoat/GS13-Blubberstation/wiki/GATO-Laws). Ignorance of Space Law will not excuse violations.
 5. You are required to uphold the integrity of the station and the safety of the crew within your own power, and to avoid causing unnecessary harm to the station or crew.  
 6. You are required to maintain the security of your assigned department. Unauthorized personnel should not be permitted unsupervised access. Doors to secure or dangerous areas should not be hacked and bolted open for convenience.
 
@@ -226,7 +227,7 @@ For non-antags fighting each other, the introduction of lethal force requires so
    1. Regardless of perceived or obvious guilt or innocence, you are required to argue in favor of their innocence and present arguments for it.  
    2. You are not to represent GATO in court cases. This should instead be done by the Warden, a head of staff involved in the arrest, or the arresting officer.  
       1. The HOP acts as magistrate in court cases and is therefore an impartial party and unable to represent GATO regardless of involvement.  
-3. You are encouraged, but not required, to know the intricate details of Space Law. You can also just talk out of your ass, but god help your clients.  
+3. You are encouraged, but not required, to know the intricate details of [Space Law](https://github.com/sheepishgoat/GS13-Blubberstation/wiki/GATO-Laws). You can also just talk out of your ass, but god help your clients.  
 4. You may act as a mediator in civil disputes and draft legally binding contracts to aid in settling said disputes.
 
 ### Chaplain
@@ -242,14 +243,14 @@ For non-antags fighting each other, the introduction of lethal force requires so
 ### Clown
 
 1. You are responsible for entertaining the crew.  
-2. You are still required (but not expected) to follow space law in this pursuit.  
+2. You are still required (but not expected) to follow [Space Law](https://github.com/sheepishgoat/GS13-Blubberstation/wiki/GATO-Laws) in this pursuit.  
    1. Note that your unique position and expectation of shrugging at the suggestion of law does not mean you are enabled to pick up a security officer’s weapon and begin executing crew. Your antics are still expected to be “funny”, not psychotically homicidal.  
 3. Make the Honkmother proud.  
    
 ### Mime
 
 1. You are responsible for entertaining the crew, as the silent counterpart of the clown.  
-2. You are still required (but not expected) to follow space law in this pursuit.  
+2. You are still required (but not expected) to follow [Space Law](https://github.com/sheepishgoat/GS13-Blubberstation/wiki/GATO-Laws) in this pursuit.  
    1. Note that your unique position and expectation of shrugging at the suggestion of law does not mean you are enabled to pick up a security officer’s weapon and begin executing crew. Your antics are still expected to be “funny”, not psychotically homicidal.  
 3. You are responsible for maintaining your vow of silence.
 
@@ -322,7 +323,7 @@ For non-antags fighting each other, the introduction of lethal force requires so
 3. Protect Polly from those who would do her harm.  
 4. You are expected to have broad knowledge of **every role listed above** and to be able to fulfill SOP for each one as needed.  
 5. You are expected to teach new and existing engineering personnel as needed and requested.  
-6. Refer to **Command SOP** for a broader list of duties as a member of command.
+6. Refer to [Command SOP](#command-sop) for a broader list of duties as a member of command.
 
 ## Medical SOP
 
@@ -356,19 +357,13 @@ For non-antags fighting each other, the introduction of lethal force requires so
 4. Ensure any beneficial viruses are not spread through contact/air/etc. Only consenting people should be affected by them.  
 5. Be prepared to take on the **SOP for a medical doctor** if a medical doctor is not present.
 
-### Geneticist
-
-1. You are responsible for cloning crew, fixing unwanted mutations, and researching beneficial mutations for the crew.  
-2. You are responsible for the abuse or misuse of any mutations distributed to the crew.  
-3. Be prepared to take on the **SOP for a medical doctor** if a medical doctor is not present.
-
 ### Chief Medical Officer (CMO)
 
 1. You are responsible for managing all aspects of the medical department, including all of the roles listed above.  
 2. You are responsible for alerting an admin if Runtime begins making  dozens and dozens of kittens.  
 3. You are expected to have broad knowledge of **every role listed above** and to be able to fulfill SOP for each one as needed.  
 4. You are expected to teach new and existing medical personnel as needed and requested.  
-5. Refer to **Command SOP** for a broader list of duties as a member of command.
+5. Refer to [Command SOP](#command-sop) for a broader list of duties as a member of command.
 
 ## Science SOP
 
@@ -384,6 +379,12 @@ For non-antags fighting each other, the introduction of lethal force requires so
 6. Exercise caution when constructing potentially hazardous or dangerous devices. When in doubt, refer to your Research Director.  
 7. Do not abuse the printing capabilities of Science to do things like create your own chemistry lab, medbay, kitchen, etc. Many of your printable boards are there to support other departments.  
 8. Be prepared to take on the **SOP for a roboticist** if a roboticist is not present.
+
+### Geneticist
+
+1. You are responsible for cloning crew, fixing unwanted mutations, and researching beneficial mutations for the crew.  
+2. You are responsible for the abuse or misuse of any mutations distributed to the crew.  
+3. Be prepared to take on the **SOP for a medical doctor** if a medical doctor is not present.
 
 ### Roboticist
 
@@ -401,7 +402,7 @@ For non-antags fighting each other, the introduction of lethal force requires so
 1. You are responsible for managing all aspects of the science department, including all of the roles listed above.  
 2. You are expected to have broad knowledge of **every role listed above** and to be able to fulfill SOP for each one as needed.  
 3. You are expected to teach new and existing science personnel as needed and requested.  
-4. Refer to **Command SOP** for a broader list of duties as a member of command.
+4. Refer to [Command SOP](#command-sop) for a broader list of duties as a member of command.
 
 ## Security SOP
 
@@ -410,14 +411,15 @@ For non-antags fighting each other, the introduction of lethal force requires so
 ### All Security Personnel
 
 1. How you carry or wear your weapons depends on the current alert level:  
-   - Code Green: weapons are kept holstered and hidden unless an emergency or incident calls for it (like an altercation turning into resisting arrest).  
+   - Code Green: weapons are kept holstered and hidden unless an emergency or incident calls for it (like an altercation turning into resisting arrest).
+      - holstered weapons include keeping them in your belt, pocket, and suit storage slots.
    - Code Blue and above: weapons may be visible.  
    - Refer to Alert Levels to determine what weapons can be carried.
 2. You are responsible for the reasonable and humane treatment of detainees and prisoners.
 
 ### Security Officer
 
-1. Maintain peace under guidance of HoS, use Space Law to resolve peace-disrupting behavior when brought to you or severe enough to warrant it.  
+1. Maintain peace under guidance of HoS, use [Space Law](https://github.com/sheepishgoat/GS13-Blubberstation/wiki/GATO-Laws) to resolve peace-disrupting behavior when brought to you or severe enough to warrant it.  
 2. Except in cases of violent offenders, you are required to at least broadly cite what space law has been violated before initiating an arrest.  
    - A more specific citation should be provided on imprisonment and logged in their security file.  
 3. You are responsible for protecting GATO assets and crew from harm from both inside and outside forces.  
@@ -446,30 +448,38 @@ For non-antags fighting each other, the introduction of lethal force requires so
 
 1. You are responsible for aiding security by examining crime scenes, collecting evidence, questioning witnesses, and identifying suspects.  
    - You are responsible for ensuring that evidence is not tampered with, disturbed, or otherwise rendered inadmissible through your own negligence.  
-2. You must follow the **security officer SOP** in regards to escalations, use of weapons/force, etc.  
+2. You must follow the [security officer SOP](#security-officer) in regards to escalations, use of weapons/force, etc.  
 3. With permission of the HoS, you are permitted to conduct undercover investigations. You must, however, have your security ID on hand at all times.  
 4. You may join the security team during patrols, responses, etc, assuming there are no ongoing investigations.  
    
 ### Head of Security
 
 1. You are responsible for managing all aspects of the security department, including all of the roles listed above.  
-2. Be sure to exhibit a strong working knowledge of **Space Law**.  
+2. Be sure to exhibit a strong working knowledge of [Space Law](https://github.com/sheepishgoat/GS13-Blubberstation/wiki/GATO-Laws).  
 3. Maintain surface level knowledge of every SOP in your department, as you oversee the affairs of all security personnel.  
 4. Be sure security calls are answered and addressed by your officers.
 5. Determine the correct amount of force needed for situations.
 6. Inform the Captain and command of current security issues so that the station may raise or lower to the appropriate alert level.
 7. Maintain contact and communication with other command members, specifically with regards to any developing situation in their departments.
 8. Be on stand-by for if you’re needed as a negotiator between departments for developed situations. Remember that maintaining peace is the priority above all-else.
-9. Refer to **Command SOP** for a broader list of duties as a member of command.
+9. Refer to [Command SOP](#command-sop) for a broader list of duties as a member of command.
 
 ### Departmental Guards
+The SoPs apply to the following roles:
+- **Engineering Guard**
+- **Orderly**
+- **Science Guard**
+- **Customs Agent**
+- **Bouncer**
+
+Security officers with prefered departments identified by an ID card and armband should follow the [Security Officer SOP](#security-officer) with department preference being merely a suggestion to which the guard should maintain peace near, while not being locked to a specific department like for example: Orderly to Medical.
 
 1. You are responsible for keeping the assigned area safe and it’s employees in good health.
 2. You answer to the head of your respective department. If the head is not present, you respond to HoS/Captain/Acting Captain.
 3. Remove or detain trespassers and disruptive individuals from the department.
 4. Respond to calls from your respective head or department members.
 5. Act in your department's stead to press charges against people threatening the productivity and safety of said department.
-6. Only in the case of an emergency, wse limited knowledge to aid the department (You are not to replace department members, but assist them on a basic level to keep the department running).
+6. Only in the case of an emergency, use limited knowledge to aid the department (You are not to replace department members, but assist them on a basic level to keep the department running).
 7. You may join the security team during patrols, responses, etc, under the permission of your department head, if your department does not have one, permission may be granted by Captain/Acting captain.
 8. Follow the security officer SOP in regards to escalations, use of weapons/force, etc.
 
@@ -517,8 +527,10 @@ Chain of command also does not mean you must act without regards to necessity. I
 2. You are expected to remain on station, and not to leave the vicinity of the station except in an emergency situation. You are expected to remain on station, and may only leave as it is deemed absolutely necessary.   
 3. You may not give orders or “pull rank” on those employed in other departments.  
    - Exceptions to this may be made in emergency situations, where other heads of staff are absent or unable to give direction to their own departments.  
-4. You are expected to be broadly knowledgeable on all aspects of your department and its operation. As the head of your department, you will largely be looked to for guidance and support by your junior and senior staff alike, and will be expected to pick up the slack in emergency situations to keep things running smoothly.  
-5. You are expected to maintain the decorum of your rank.
+4. You are expected to be broadly knowledgeable on all aspects of your department and its operation. As the head of your department, you will largely be looked to for guidance and support by your junior and senior staff alike, and will be expected to pick up the slack in emergency situations to keep things running smoothly.
+5. Try to not actively talk down about your employers (GATO), don't harass crew members needlessly, and don't berate other deparments unless you're certain of something. Remain professional and courterous, avoid excessive use of loud mode unless it is required for crew coordination.
+6. characters who are intentionally silly, rebellious, scatterbrained or disorganised make for very poor heads of staff.
+7. You are expected to maintain the decorum of your rank.
 
 ### Captain
 
