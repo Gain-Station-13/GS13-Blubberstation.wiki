@@ -104,8 +104,12 @@ The major rules docs can be navigated to via the sidebar, but the bottom of each
 
 </details>
 
-### Additional Policies
+<details>
+    <summary>Additional Policies</summary>
 
-[Security Policies](https://github.com/sheepishgoat/GS13-Blubberstation/wiki/Security_Policies)
+- [Security Policies](https://github.com/sheepishgoat/GS13-Blubberstation/wiki/Security_Policies)
+- [Antagonist Policies](https://github.com/sheepishgoat/GS13-Blubberstation/wiki/Antagonist_Policies)
 
-[Antagonist Policies](https://github.com/sheepishgoat/GS13-Blubberstation/wiki/Antagonist_Policies)
+</details>
+
+
