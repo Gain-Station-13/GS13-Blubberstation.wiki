@@ -14,6 +14,14 @@ The major rules docs can be navigated to via the sidebar, but the bottom of each
 **Looking to try out a particular job, or do you want to review its expectations?** Check out the respective SOP (Standard Operating Procedure) for the job here:
 
 <details>
+    <summary>General SOPs</summary>
+    - [General SOP](https://github.com/sheepishgoat/GS13-Blubberstation/wiki/SOPs#general-sop)
+    - [Skeleton Crew SOP](https://github.com/sheepishgoat/GS13-Blubberstation/wiki/SOPs#skeleton-crew-sop)
+    - [Escalating Combat](https://github.com/sheepishgoat/GS13-Blubberstation/wiki/SOPs#escalating-combat)
+
+</details>
+
+<details>
     <summary>Service SOPs</summary>
 
 - [Service Overview](https://github.com/sheepishgoat/GS13-Blubberstation/wiki/SOPs#service-sop)
