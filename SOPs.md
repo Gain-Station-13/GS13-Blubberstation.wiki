@@ -10,6 +10,7 @@
       + [Stage 2. Shoving](#stage-2-shoving)
       + [Stage 3. Brawling](#stage-3-brawling)
       + [Stage 4. Killing](#stage-4-killing)
+   * [No Department SOP](#)
    * [Service SOP](#service-sop)
       + [Assistant](#assistant)
       + [Janitor](#janitor)
@@ -137,9 +138,9 @@ GATO stations are occasionally staffed with less than an ideal number of crew an
   If you would like to do additional things within these departments, you are encouraged to get a full reassignment from the HOP, or to leave the station and rejoin it as a member of that department. If you are leaving a department which would be unstaffed, you can still request additional access to tend to that department as is necessary.
 
 ## Escalating Combat
-Fighting and conflict can be at times inevitable but also beneficial to make scenes more interesting. In general, you should always aim to only ever attempt to escalate one stage at a time. Once the other party has reciprocated your attempts, you may then consider escalating further. As a note, just because you escalate doesn't stop the other party from immediately escalating further, so if you start insulting a person, be ready to get shoved; If you shove someone, be ready to get punched.
+*Fighting and conflict can be at times inevitable but also beneficial to make scenes more interesting. In general, you should always aim to only ever attempt to escalate one stage at a time. Once the other party has reciprocated your attempts, you may then consider escalating further. As a note, just because you escalate doesn't stop the other party from immediately escalating further, so if you start insulting a person, be ready to get shoved; If you shove someone, be ready to get punched.*
 
-If during the escalation any of the stages are skipped by the opponent, you can skip to the action that follows your opponent's
+*If during the escalation any of the stages are skipped by the opponent, you can skip to the action that follows your opponent's*
 
 ### Stage 1. Insulting
 
