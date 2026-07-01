@@ -18,7 +18,9 @@ The major rules docs can be navigated to via the sidebar, but the bottom of each
     - [General SOP](https://github.com/sheepishgoat/GS13-Blubberstation/wiki/SOPs#general-sop)
     - [Skeleton Crew SOP](https://github.com/sheepishgoat/GS13-Blubberstation/wiki/SOPs#skeleton-crew-sop)
     - [Escalating Combat](https://github.com/sheepishgoat/GS13-Blubberstation/wiki/SOPs#escalating-combat)
-
+    - [Alert Levels](https://github.com/sheepishgoat/GS13-Blubberstation/wiki/SOPs#alert-levels)
+    - [Emergencies](https://github.com/sheepishgoat/GS13-Blubberstation/wiki/SOPs#emergencies)
+    - [Sample Crew Responses](https://github.com/sheepishgoat/GS13-Blubberstation/wiki/SOPs#sample-crew-responses)
 </details>
 
 <details>
@@ -26,12 +28,15 @@ The major rules docs can be navigated to via the sidebar, but the bottom of each
 
 - [Service Overview](https://github.com/sheepishgoat/GS13-Blubberstation/wiki/SOPs#service-sop)
     - [Assistant](https://github.com/sheepishgoat/GS13-Blubberstation/wiki/SOPs#assistant)
+    - [Stowaway](https://github.com/sheepishgoat/GS13-Blubberstation/wiki/SOPs#stowaway)
     - [Janitor](https://github.com/sheepishgoat/GS13-Blubberstation/wiki/SOPs#janitor)
+    - [Barber](https://github.com/sheepishgoat/GS13-Blubberstation/wiki/SOPs#barber)
     - [Curator](https://github.com/sheepishgoat/GS13-Blubberstation/wiki/SOPs#curator)
     - [Bartender](https://github.com/sheepishgoat/GS13-Blubberstation/wiki/SOPs#bartender)
     - [Cook](https://github.com/sheepishgoat/GS13-Blubberstation/wiki/SOPs#cook)
     - [Botanist](https://github.com/sheepishgoat/GS13-Blubberstation/wiki/SOPs#botanist)
     - [Lawyer](https://github.com/sheepishgoat/GS13-Blubberstation/wiki/SOPs#lawyer)
+    - [Psychologist](https://github.com/sheepishgoat/GS13-Blubberstation/wiki/SOPs#psychologist)
     - [Chaplain](https://github.com/sheepishgoat/GS13-Blubberstation/wiki/SOPs#chaplain)
     - [Clown](https://github.com/sheepishgoat/GS13-Blubberstation/wiki/SOPs#clown)
     - [Head of Personnel](https://github.com/sheepishgoat/GS13-Blubberstation/wiki/SOPs#head-of-personnel)
@@ -44,8 +49,9 @@ The major rules docs can be navigated to via the sidebar, but the bottom of each
 - [Supply Overview](https://github.com/sheepishgoat/GS13-Blubberstation/wiki/SOPs#supply-sop)
     - [Cargo Technician](https://github.com/sheepishgoat/GS13-Blubberstation/wiki/SOPs#cargo-technician)
     - [Shaft Miner](https://github.com/sheepishgoat/GS13-Blubberstation/wiki/SOPs#shaft-miner)
+    - [Bitrunner](https://github.com/sheepishgoat/GS13-Blubberstation/wiki/SOPs#bitrunner)
+    - [Blacksmith](https://github.com/sheepishgoat/GS13-Blubberstation/wiki/SOPs#blacksmith)
     - [Quartermaster](https://github.com/sheepishgoat/GS13-Blubberstation/wiki/SOPs#quartermaster)
-
 </details>
 
 <details>
@@ -54,6 +60,7 @@ The major rules docs can be navigated to via the sidebar, but the bottom of each
 - [Engineering Overview](https://github.com/sheepishgoat/GS13-Blubberstation/wiki/SOPs#engineering-sop)
     - [Station Engineer](https://github.com/sheepishgoat/GS13-Blubberstation/wiki/SOPs#station-engineer)
     - [Atmospheric Technician](https://github.com/sheepishgoat/GS13-Blubberstation/wiki/SOPs#atmospheric-technician)
+    - [Telecomms Specialist](https://github.com/sheepishgoat/GS13-Blubberstation/wiki/SOPs#telecomms-specialist)
     - [Chief Engineer](https://github.com/sheepishgoat/GS13-Blubberstation/wiki/SOPs#chief-engineer)
 
 </details>
@@ -62,11 +69,11 @@ The major rules docs can be navigated to via the sidebar, but the bottom of each
     <summary>Medical SOPs</summary>
 
 - [Medical Overview](https://github.com/sheepishgoat/GS13-Blubberstation/wiki/SOPs#medical-sop)
-    - Paramedic (To-Do)
     - [Medical Doctor](https://github.com/sheepishgoat/GS13-Blubberstation/wiki/SOPs#medical-doctor)
+    - [Paramedic](https://github.com/sheepishgoat/GS13-Blubberstation/wiki/SOPs#paramedic)
     - [Chemist](https://github.com/sheepishgoat/GS13-Blubberstation/wiki/SOPs#chemist)
     - [Virologist](https://github.com/sheepishgoat/GS13-Blubberstation/wiki/SOPs#virologist)
-    - [Geneticist](https://github.com/sheepishgoat/GS13-Blubberstation/wiki/SOPs#geneticist)
+    - [Coroner](https://github.com/sheepishgoat/GS13-Blubberstation/wiki/SOPs#coroner)
     - [Chief Medical Officer](https://github.com/sheepishgoat/GS13-Blubberstation/wiki/SOPs#chief-medical-officer-cmo)
     
 </details>
@@ -76,6 +83,7 @@ The major rules docs can be navigated to via the sidebar, but the bottom of each
     
 - [Science Overview](https://github.com/sheepishgoat/GS13-Blubberstation/wiki/SOPs#science-sop)
     - [Scientist](https://github.com/sheepishgoat/GS13-Blubberstation/wiki/SOPs#scientist)
+    - [Geneticist](https://github.com/sheepishgoat/GS13-Blubberstation/wiki/SOPs#geneticist)
     - [Roboticist](https://github.com/sheepishgoat/GS13-Blubberstation/wiki/SOPs#roboticist)
     - [Research Director](https://github.com/sheepishgoat/GS13-Blubberstation/wiki/SOPs#research-director)
 
@@ -88,7 +96,11 @@ The major rules docs can be navigated to via the sidebar, but the bottom of each
     - [All Security Personnel](https://github.com/sheepishgoat/GS13-Blubberstation/wiki/SOPs#all-security-personnel)
     - [Security Officer](https://github.com/sheepishgoat/GS13-Blubberstation/wiki/SOPs#security-officer)
     - [Warden](https://github.com/sheepishgoat/GS13-Blubberstation/wiki/SOPs#warden)
-    - Security Cadet (To-Do)
+    - [Corrections Officer](https://github.com/sheepishgoat/GS13-Blubberstation/wiki/SOPs#corrections-officer)
+    - [Detective](https://github.com/sheepishgoat/GS13-Blubberstation/wiki/SOPs#detective)
+    - [Security Medic](https://github.com/sheepishgoat/GS13-Blubberstation/wiki/SOPs#security-medic)
+    - [Head of Security](https://github.com/sheepishgoat/GS13-Blubberstation/wiki/SOPs#head-of-security)
+    - [Departmental Guards](https://github.com/sheepishgoat/GS13-Blubberstation/wiki/SOPs#departmental-guards)
     - [Prisoner](https://github.com/sheepishgoat/GS13-Blubberstation/wiki/SOPs#prisoner)
 
 </details>
@@ -106,6 +118,9 @@ The major rules docs can be navigated to via the sidebar, but the bottom of each
     <summary>Command SOPs</summary>
     
 - [Command Overview](https://github.com/sheepishgoat/GS13-Blubberstation/wiki/SOPs#command-sop)
+    - [Blueshield](https://github.com/sheepishgoat/GS13-Blubberstation/wiki/SOPs#blueshield)
+    - [GATO (NanoTrasen) Consultant](https://github.com/sheepishgoat/GS13-Blubberstation/wiki/SOPs#gato-nanotrasen-consultant)
+    - [Bridge Assistant](https://github.com/sheepishgoat/GS13-Blubberstation/wiki/SOPs#bridge-assistant)
     - [Head of Staff](https://github.com/sheepishgoat/GS13-Blubberstation/wiki/SOPs#head-of-staff)
     - [Captain](https://github.com/sheepishgoat/GS13-Blubberstation/wiki/SOPs#captain)
     - [Succession](https://github.com/sheepishgoat/GS13-Blubberstation/wiki/SOPs#succession)
@@ -117,7 +132,6 @@ The major rules docs can be navigated to via the sidebar, but the bottom of each
 
 - [Security Policies](https://github.com/sheepishgoat/GS13-Blubberstation/wiki/Security_Policies)
 - [Antagonist Policies](https://github.com/sheepishgoat/GS13-Blubberstation/wiki/Antagonist_Policies)
-
 </details>
 
 

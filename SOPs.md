@@ -13,12 +13,15 @@
    * [No Department SOP](#)
    * [Service SOP](#service-sop)
       + [Assistant](#assistant)
+      + [Stowaway](#stowaway)
       + [Janitor](#janitor)
+      + [Barber](#barber)
       + [Curator](#curator)
       + [Bartender](#bartender)
       + [Cook](#cook)
       + [Botanist](#botanist)
       + [Lawyer](#lawyer)
+      + [Psychologist](#psychologist)
       + [Chaplain](#chaplain)
       + [Clown](#clown)
       + [Mime](#mime)
@@ -26,16 +29,20 @@
    * [Supply SOP](#supply-sop)
       + [Cargo Technician](#cargo-technician)
       + [Shaft Miner](#shaft-miner)
+      + [Bitrunner](#bitrunner)
+      + [Blacksmith](#blacksmith)
       + [Quartermaster](#quartermaster)
    * [Engineering SOP](#engineering-sop)
       + [Station Engineer](#station-engineer)
       + [Atmospheric Technician](#atmospheric-technician)
+      + [Telecomms Specialist](#telecomms-specialist)
       + [Chief Engineer](#chief-engineer)
    * [Medical SOP](#medical-sop)
-      + Paramedic (To-do)
       + [Medical Doctor](#medical-doctor)
+      + [Paramedic](#paramedic)
       + [Chemist](#chemist)
       + [Virologist](#virologist)
+      + [Coroner](#coroner)
       + [Chief Medical Officer (CMO)](#chief-medical-officer-cmo)
    * [Science SOP](#science-sop)
       + [Scientist](#scientist)
@@ -46,7 +53,9 @@
       + [All Security Personnel](#all-security-personnel)
       + [Security Officer](#security-officer)
       + [Warden](#warden)
+      + [Corrections Officer](#corrections-officer)
       + [Detective](#detective)
+      + [Security Medic](#security-medic)
       + [Head of Security](#head-of-security)
       + [Departmental Guards](#departmental-guards)
       + [Prisoner](#prisoner)
@@ -54,6 +63,9 @@
       + [AI](#ai)
       + [Cyborg](#cyborg)
    * [Command SOP](#command-sop)
+      + [Blueshield](#blueshield)
+      + [GATO (NanoTrasen) Consultant](#gato-nanotrasen-consultant)
+      + [Bridge Assistant](#bridge-assistant)
       + [Head of Staff](#head-of-staff)
       + [Captain](#captain)
       + [Succession](#succession)
@@ -185,11 +197,25 @@ For non-antags fighting each other, the introduction of lethal force requires so
 3. You are **not** required to fulfill role/job requests from command.  
 4. You are still required to follow orders from command to ensure the safety and security of the crew and station.
 
+### Stowaway
+**Notice:** *This role is not an antagonist role or a license to grief. While you may build in maintenance and make an abode of your own, **destruction of or altering** other departments or general parts of the station should be avoided. Theft of some items are acceptable, but **crucial game items** (Nuclear authentication disk, Captain’s Spare ID, Department door remotes) should **not be stolen**.*
+
+1. You have no special responsibilities.  
+2. Avoid detection or being captured
+3. As you are not technically a part of the crew, you are not expected to follow the chain of command.
+
+
 ### Janitor
 
 1. You are responsible for cleaning public areas of the station and disposing of trash.  
 2. You are responsible for cleaning departments upon request or permission.  
 3. Avoid cleaning active crime scenes before security has had a chance to secure sensitive equipment and conduct an investigation.
+
+### Barber
+
+1. Assist and provide the crew with your cosmetic expertise
+2. Provide your services to cut, trim, grow, dye, hair/facial hair/fur
+3. Administer massages to overworked employees and rub them down with oil
 
 ### Curator
 
@@ -230,6 +256,12 @@ For non-antags fighting each other, the introduction of lethal force requires so
       1. The HOP acts as magistrate in court cases and is therefore an impartial party and unable to represent GATO regardless of involvement.  
 3. You are encouraged, but not required, to know the intricate details of [Space Law](https://github.com/sheepishgoat/GS13-Blubberstation/wiki/GATO-Laws). You can also just talk out of your ass, but god help your clients.  
 4. You may act as a mediator in civil disputes and draft legally binding contracts to aid in settling said disputes.
+
+### Psychologist
+
+1. Offer counsel to the crew seeking mental health support
+2. Defuse disputes between crew. 
+3. Under your oath you are not to divulge private information or details about your patients sessions with other members of the crew.
 
 ### Chaplain
 
@@ -285,6 +317,21 @@ For non-antags fighting each other, the introduction of lethal force requires so
 3. You are responsible for ensuring your own safety. Ensure your survival by bringing suitable equipment, carrying an active GPS, setting your suit sensors to “tracking beacon”, and making liberal use of mining points to acquire additional equipment to better improve your chances of survival.  
 4. You are responsible for the mishandling of lavaland loot by both yourself and other members of the crew.
 
+### Bitrunner
+
+1. Link yourself into the netverse
+   - Retrieve loot from various domains
+2. Supply the station with the materials you obtained
+3. Aid the cargo department when needed
+
+
+### Blacksmith
+1. Craft weapons, armors and other goods at the crew’s request and within reason. 
+   - As you are able to craft some weapons, make sure to seek approval from the QM or captain to make and sell these.
+   - Most supply departments will require you to build your own smithing equipment (anvil, forge, forging workbench) ask your colleagues before building this in the middle of the cargo bay.
+   - Your forge can be upgraded, ask your shaft miner to get you the means to do so.
+2. Perform other cargo duties as needed, such as getting crew their orders processed and delivered.
+
 ### Quartermaster
 
 1. You are responsible for managing all aspects of the supply department, including all roles listed above.  
@@ -317,6 +364,10 @@ For non-antags fighting each other, the introduction of lethal force requires so
 5. You are responsible for fulfilling the rare request for gas canisters from outside of your department.  
 6. Be prepared to take on the **SOP for a station engineer** if a station engineer is not present.
 
+### Telecomms Specialist
+1. Maintain the station's Telecomms to ensure continued operation.
+2. Be prepared to take on the SOP for a station engineer if a station engineer is not present.
+
 ### Chief Engineer
 
 1. You are responsible for managing all aspects of the engineering department, including all roles listed above.  
@@ -339,6 +390,14 @@ For non-antags fighting each other, the introduction of lethal force requires so
 5. All surgeries and implants done on crew, unless for life saving measures, must be done with the consent of the individual **unless dictated by both the CMO and Head of Security or Captain** (such as for pacification of a violent criminal).  
 6. While you may encourage sensors to be maxed, crew are not required to raise their sensors unless security levels are elevated.
 
+### Paramedic
+
+1. You are responsible for keeping track of crew vitals and listening to the radio for distress calls and then you are expected to rescue those crew in case of injury or death.
+2. Having suit sensors on helps you keep track of vitals and locations in case of emergency and as such should remind crew to max their sensors. 
+3. You are expected to bring injured or dead crew to medbay in a safe manner that does not harm the bodies further; i.e. keep formaldehyde ready and always carry a roller bed.
+4. Perform basic first aid on crew members and help medical doctors by bringing injured critically wounded crew in a stable condition if possible and as long as it is not a critical issue that a proper medical doctor should be treating instead.
+
+
 ### Chemist
 
 1. You are responsible for ensuring the crew is provided with chemicals relevant to their jobs, namely the medical staff.  
@@ -357,6 +416,15 @@ For non-antags fighting each other, the introduction of lethal force requires so
 3. Ensure vaccines are distributed to all crew to eradicate viral outbreaks.  
 4. Ensure any beneficial viruses are not spread through contact/air/etc. Only consenting people should be affected by them.  
 5. Be prepared to take on the **SOP for a medical doctor** if a medical doctor is not present.
+
+### Coroner
+
+1. Perform autopsies on the dead
+   - Preferably the unrevivable
+2. Report the cause of death to medical and security
+3. Grow new organs from the deceased
+4. Perform the Dissections listed in your Operating Computer.
+
 
 ### Chief Medical Officer (CMO)
 
@@ -444,6 +512,13 @@ For non-antags fighting each other, the introduction of lethal force requires so
 7. Make sure to the armory is properly stocked.
 8. Ensure officers have sufficient and appropriate gear for the task at hand.
 
+### Corrections Officer
+1. Keep prisoners in line, watch over them and make sure they aren’t being threats to each other or themselves.
+2. Fulfill any reasonable requests prisoners may make. Do keep in mind though you are under no obligation to accept them unless approved by superior.
+3. Help in processing new criminals so they can acclimate to perma, keeping company to prisoners can make a difference.
+4. Evaluate and help process prisoners for parole if requested and approved.
+5. Make sure to guard the brig and perma, help the HoS and Warden with anything they may need.	
+
    
 ### Detective
 
@@ -452,6 +527,14 @@ For non-antags fighting each other, the introduction of lethal force requires so
 2. You must follow the [security officer SOP](#security-officer) in regards to escalations, use of weapons/force, etc.  
 3. With permission of the HoS, you are permitted to conduct undercover investigations. You must, however, have your security ID on hand at all times.  
 4. You may join the security team during patrols, responses, etc, assuming there are no ongoing investigations.  
+
+### Security Medic
+
+1. You are responsible for the health of prisoners and personnel, as well as monitoring it.
+2. Make sure to follow [medical doctor's SoP](#medical-doctor), monitoring whole crew is not needed besides for security and prisoners.
+3. Make sure to follow the [security SoP](#security-sop) in regards to escalations, use of weapons/force etc.
+4. You may join the security team during patrols, responses, etc, assuming providing medical aid on the go is needed.
+
    
 ### Head of Security
 
@@ -521,6 +604,32 @@ For example, if an assistant asks you to open up the door to the bridge, and you
 Chain of command also does not mean you must act without regards to necessity. If the Captain orders you to fetch him a box of cigars, but you are interrupted by a paramedic requesting that you help them through a department to rescue a dying person, you should assist the paramedic before continuing with your initial assignment.
 
 ## Command SOP
+
+### Blueshield
+1. You are responsible for the safety of command members and CC staff
+2. Refer to [Security SOP](#security-sop) when the time comes for apprehension.
+3. You may decide to coordinate with Security forces in investigations if there is evidence of a threat against Command personnel, but this should not deviate you from your physical vanguard. 
+4. You are not considered as part of security
+
+
+### GATO (NanoTrasen) Consultant
+**Notice:** *Your job is to represent the goals and values of GATO. This role does not give you authority over any of the station's command roles or security personnel.*
+
+1. Observe crew and command actions, be sure they are aligned with space law, in the interest of the GATO corporation and with Standard operating procedures. You are not to correct or confront anyone seen violating these, but to report on them to central command.
+   - Be sure your reports are concise, they should include your signature and stamp.
+2. Report any notable events (Antagonistic action, destruction to the station) to Central Command.
+3. Resolve any internal affairs if no lawyer is present.
+4.  You may be requested as an impartial mediator in trials serving as legal counsel and defence for accused crew.
+
+
+### Bridge Assistant
+
+1. Assist the (acting) captain in their duties.
+2. Maintain the bridge
+3. Man the consoles to monitor the station.
+4. Ensure that unauthorized crew do not enter the bridge.
+   - You are not security, you should not be pursuing people who are outside the bridge.
+
 
 ### Head of Staff
 
