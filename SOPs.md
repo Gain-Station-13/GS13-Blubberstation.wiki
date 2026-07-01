@@ -10,7 +10,6 @@
       + [Stage 2. Shoving](#stage-2-shoving)
       + [Stage 3. Brawling](#stage-3-brawling)
       + [Stage 4. Killing](#stage-4-killing)
-   * [No Department SOP](#)
    * [Service SOP](#service-sop)
       + [Assistant](#assistant)
       + [Stowaway](#stowaway)
