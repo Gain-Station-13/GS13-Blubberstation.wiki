@@ -15,12 +15,14 @@ The major rules docs can be navigated to via the sidebar, but the bottom of each
 
 <details>
     <summary>General SOPs</summary>
-    - [General SOP](https://github.com/sheepishgoat/GS13-Blubberstation/wiki/SOPs#general-sop)
-    - [Skeleton Crew SOP](https://github.com/sheepishgoat/GS13-Blubberstation/wiki/SOPs#skeleton-crew-sop)
-    - [Escalating Combat](https://github.com/sheepishgoat/GS13-Blubberstation/wiki/SOPs#escalating-combat)
-    - [Alert Levels](https://github.com/sheepishgoat/GS13-Blubberstation/wiki/SOPs#alert-levels)
-    - [Emergencies](https://github.com/sheepishgoat/GS13-Blubberstation/wiki/SOPs#emergencies)
-    - [Sample Crew Responses](https://github.com/sheepishgoat/GS13-Blubberstation/wiki/SOPs#sample-crew-responses)
+
+- [General SOP](https://github.com/sheepishgoat/GS13-Blubberstation/wiki/SOPs#general-sop)
+- [Skeleton Crew SOP](https://github.com/sheepishgoat/GS13-Blubberstation/wiki/SOPs#skeleton-crew-sop)
+- [Escalating Combat](https://github.com/sheepishgoat/GS13-Blubberstation/wiki/SOPs#escalating-combat)
+- [Alert Levels](https://github.com/sheepishgoat/GS13-Blubberstation/wiki/SOPs#alert-levels)
+- [Emergencies](https://github.com/sheepishgoat/GS13-Blubberstation/wiki/SOPs#emergencies)
+- [Sample Crew Responses](https://github.com/sheepishgoat/GS13-Blubberstation/wiki/SOPs#sample-crew-responses)
+
 </details>
 
 <details>
