@@ -211,20 +211,28 @@ A repurposed beam medigun, this weapon has a fattening and thinning mode. Upon f
 ### Calorite Whip
 
 A curators whip, which disarms their target as well as fattens them up. Can be obtained from various calorite related ruins, as well as some ghost roles.
+Obtained from Xenoarch ruins, tendril chest, traitor uplink or OPFOR store. 
 
 ### Galbanic Whip
 
 A curators whip, which disarms their target as well as causes them to gain perma weight. Can be obtained via the traitor uplink, as well as a lavaland loot.
+Obtained from Xenoarch ruins, traitor uplink or OPFOR store. 
 
 ### Calorite hammer
 
 A hammer which upon hitting a target will cause them to gain weight. Can be obtained via the traitor uplink, as well as a lavaland loot.
+Obtained from Xenoarch ruins, tendril chest, traitor uplink or OPFOR store. 
 
 ### Galbanic Hammer
 
 A hammer which upon hitting a target will cause them to gain perma weight. Can be obtained through calorite related ruins.
+Obtained from Xenoarch ruins, traitor uplink or OPFOR store. 
 
-**How can the content be obtained?**
+### Calorite Pen
+A novelty pen with its tip made out of calorite. Functions as a normal pen, but upon stabbing it will add a small amount of calorite poisoning.
+Obtainable from Cargo Console or the Loadout.
+
+There is also a "Syndicate" variant called "Nefarious Calorite Pen". It has a much larger calorite poisoning gain rate, and also does some perma-fattening damage. Obtainable from traitor uplink, OPFOR store and some xenoarch ruins.
 
 ## Chemicals and reagents
 
