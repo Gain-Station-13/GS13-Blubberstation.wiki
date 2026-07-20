@@ -32,6 +32,7 @@ This page is dedicated to storing the information regarding content that is uniq
   - [Extilphite](#extilphite)
   - [Appetite stimulant](#appetite-stimulant)
   - [Drinks: Oily Oaf, Glyphid Slammer, Belly Bloats, Snakebite, Blobby Marry, Fruit Tea, Heavy Cafe.](#drinks-oily-oaf-glyphid-slammer-belly-bloats-snakebite-blobby-marry-fruit-tea-heavy-cafe)
+  - [Starshine drinks](#starshine-drinks)
 - [Micro Calorite Poisoning](#micro-calorite-poisoning)
 - [Calorite collar](#calorite-collar)
 - [Gym equipment](#gym-equipment)
@@ -50,6 +51,7 @@ This page is dedicated to storing the information regarding content that is uniq
     - [Immobility](#immobility)
     - [Clumsy](#clumsy)
     - [Nearsighted](#nearsighted)
+    - [Lowered FOV](#lowered-fov)
     - [Hidden face](#hidden-face)
     - [Mute](#mute)
     - [Immobile arms](#immobile-arms)
@@ -61,6 +63,8 @@ This page is dedicated to storing the information regarding content that is uniq
     - [Chair breaking](#chair-breaking)
     - [No neckwear](#no-neckwear)
     - [Door stuckage](#door-stuckage)
+    - [Lisping](#lisping)
+    - [Waddling](#waddling)
 - [Feeding and milking machines](#feeding-and-milking-machines)
     - [Feeding tube](#feeding-tube)
     - [Plumbing compatible feeding tube](#plumbing-compatible-feeding-tube)
@@ -211,27 +215,22 @@ A repurposed beam medigun, this weapon has a fattening and thinning mode. Upon f
 
 ### Calorite Whip
 
-A curators whip, which disarms their target as well as fattens them up. Can be obtained from various calorite related ruins, as well as some ghost roles.
-Obtained from Xenoarch ruins, tendril chest, traitor uplink or OPFOR store. 
+A curators whip, which disarms their target as well as fattens them up. Can be obtained from various Xenoarch and calorite related ruins, tendril chests, traitor uplink or OPFOR store.
 
 ### Galbanic Whip
 
-A curators whip, which disarms their target as well as causes them to gain perma weight. Can be obtained via the traitor uplink, as well as a lavaland loot.
-Obtained from Xenoarch ruins, traitor uplink or OPFOR store. 
+A curators whip, which disarms their target as well as causes them to gain perma weight. Can be obtained from various Xenoarch and calorite related ruins, tendril chests, traitor uplink or OPFOR store.
 
 ### Calorite hammer
 
-A hammer which upon hitting a target will cause them to gain weight. Can be obtained via the traitor uplink, as well as a lavaland loot.
-Obtained from Xenoarch ruins, tendril chest, traitor uplink or OPFOR store. 
+A hammer which upon hitting a target will cause them to gain weight. Can be obtained from various Xenoarch and calorite related ruins, tendril chests, traitor uplink or OPFOR store.
 
 ### Galbanic Hammer
 
-A hammer which upon hitting a target will cause them to gain perma weight. Can be obtained through calorite related ruins.
-Obtained from Xenoarch ruins, traitor uplink or OPFOR store. 
+A hammer which upon hitting a target will cause them to gain perma weight. Can be obtained from various Xenoarch and calorite related ruins, tendril chests, traitor uplink or OPFOR store.
 
 ### Calorite Pen
-A novelty pen with its tip made out of calorite. Functions as a normal pen, but upon stabbing it will add a small amount of calorite poisoning.
-Obtainable from Cargo Console or the Loadout.
+A novelty pen with its tip made out of calorite. Functions as a normal pen, but upon stabbing it will add a small amount of calorite poisoning. Obtainable from cargo console or the loadout.
 
 There is also a "Syndicate" variant called "Nefarious Calorite Pen". It has a much larger calorite poisoning gain rate, and also does some perma-fattening damage. Obtainable from traitor uplink, OPFOR store and some xenoarch ruins.
 
@@ -299,9 +298,9 @@ Soothes player character's stomach, by rapidly reducing fullness. Also rapidly p
 
 Can be created by mixing:
 
--1u sugar
--2u hydrogen
--2u carbon
+- 1u sugar
+- 2u hydrogen
+- 2u carbon
 
 It's also found in Sooth Seltz soda in GATO soda vending machine.
 
@@ -316,6 +315,18 @@ Can be obtained via growing Munchies Weed, which can be obtained by mutating can
 Special drinks that can be made by a bartender. Most of them have very high nutritional value.
 
 The recipes are found inside "Blubbery Bartender" data pad, which is found inside the bartender's closet, or in maintenance (data pad may be currently broken).
+
+### Starshine drinks
+
+Soft drinks that make you shine the same color as the soda. Can be purchased at their unique vending machine, or by mixing:
+- 1u soda water
+- 1u sugar
+- 1u berry juice (nova) / 1u lemon juice (yellow dwarf) / 1u orange juice (orange giant)
+
+Additionally, there is a premium fourth flavor, neutron. It offers the same shining property as the others, however it is slightly addictive and drinking more than 100u can cause a "benign" overdose. The overdose causes your character to start producing more starshine neutron from their breasts, vagina and testicles, if they have any. It can be bought at the vending machine in the premium section, or by mixing:
+- 1u soda water
+- 1u sugar
+- 1u bluespace dust
 
 ## Micro Calorite Poisoning
 
@@ -410,7 +421,7 @@ The regular BS belt can be made by a protolathe after unlocking NutriTech Tools 
 
 Certain pieces of clothing are capable of adjusting their appearance based on their users weight.
 
-There are three types available: single tone jumpsuit, dual-tone jumpsuit and three-tone button-up.
+There are three types available: single tone jumpsuit, dual-tone jumpsuit, three-tone button-up and a three-tone bunny suit.
 
 **How can the content be obtained?**
 
@@ -445,6 +456,10 @@ When a weight threshold is met, your character will be given the clumsy trait, m
 #### Nearsighted
 
 When a weight threshold is met, your character will obtain the `nearsighted` trait.
+
+#### Lowered FOV
+
+When a weight threshold is met, your characters FOV will be reduced. This mechanic has 2 thresholds, and reaching the second one will reduce the FOV further.
 
 #### Hidden face
 
@@ -493,6 +508,14 @@ When a weight threshold is met, your character will become unable to wear anythi
 #### Door stuckage
 
 When a weight threshold is met, your character has a chance to get stuck in any airlock they pass through.
+
+#### Lisping
+
+When a weight threshold is met, your characters speech becomes harder to understand.
+
+#### Waddling
+
+When a weight threshold is met, your character starts waddling.
 
 ## Feeding and milking machines
 
