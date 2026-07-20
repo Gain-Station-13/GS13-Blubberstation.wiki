@@ -2,6 +2,8 @@
 
 How to read this chart and use it: The first row with the “1XX” through “4XX” combines with the “Code” column. So, if you were to arrest a crew member that committed Major Theft, you would announce “You are under arrest for **Code 305**, Major Theft\!”
 
+Keep in mind crimes do not stack and the criminal should be sentenced only for the worst / highest code crime.
+
 ## Crimes at a Glance
 
 | Code | 1XX \- Minor | 2XX \- Medium | 3XX \- Major | 4XX \- Capital | Modifiers |
