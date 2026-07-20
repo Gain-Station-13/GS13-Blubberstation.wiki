@@ -22,6 +22,7 @@ This page is dedicated to storing the information regarding content that is uniq
   - [Galbanic Whip](#galbanic-whip)
   - [Calorite hammer](#calorite-hammer)
   - [Galbanic Hammer](#galbanic-hammer)
+  - [Calorite Pen](#calorite-pen)
 - [Chemicals and reagents](#chemicals-and-reagents)
   - [Lipoifier](#lipoifier)
   - [Galbanic Compound](#galbanic-compound)
