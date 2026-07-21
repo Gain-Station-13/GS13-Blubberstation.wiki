@@ -31,6 +31,7 @@ This page is dedicated to storing the information regarding content that is uniq
   - [Fizulphite](#fizulphite)
   - [Extilphite](#extilphite)
   - [Appetite stimulant](#appetite-stimulant)
+  - [Adipoluri\ (#adipoluri)
   - [Drinks: Oily Oaf, Glyphid Slammer, Belly Bloats, Snakebite, Blobby Marry, Fruit Tea, Heavy Cafe.](#drinks-oily-oaf-glyphid-slammer-belly-bloats-snakebite-blobby-marry-fruit-tea-heavy-cafe)
   - [Starshine drinks](#starshine-drinks)
 - [Micro Calorite Poisoning](#micro-calorite-poisoning)
@@ -309,6 +310,14 @@ It's also found in Sooth Seltz soda in GATO soda vending machine.
 A chemical which will drastically increase the hunger of a player that ingests it.
 
 Can be obtained via growing Munchies Weed, which can be obtained by mutating cannabis / weed in hydroponics.
+
+### Adipoluri
+
+A chemical which heals people, more effective the fatter a person is. It also slightly fattens the person when they are touched or hugged.
+
+Recipe:
+- 1u Granibitaluri
+- 1u Corn Oil
 
 ### Drinks: Oily Oaf, Glyphid Slammer, Belly Bloats, Snakebite, Blobby Marry, Fruit Tea, Heavy Cafe.
 
