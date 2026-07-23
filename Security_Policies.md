@@ -38,7 +38,7 @@ Remedies for lesser crimes should ideally be ones that **satisfy the injured par
 
 # Guiding Principles
 
-1. You’re expected to **follow the Space Law when feasible**, it can be skirted around if the other player is willing to play along with it, use it as a tool to generate RP, not to shut it down. Drastic actions that Space Law does not prescribe, such as forced borging or hardcore torture (intense physical abuse, like excessive breaking of limbs, drugging, medieval style feeding, or similar), you need to acquire OOC consent.  
+1. You’re expected to **follow the Space Law when feasible**, it can be skirted around if the other player is willing to play along with it, use it as a tool to generate RP, not to shut it down. Drastic actions that Space Law does not prescribe, such as forced borging or hardcore torture (intense physical abuse, like excessive breaking of limbs, drugging, force feeding, or similar), you need to acquire OOC consent.  
 2. **Work together with antagonists to create an interesting story**, do not focus on catching and dealing with them for the sake of “winning”, try to avoid long sentences for cooperative and/or non-violent antagonists.  
 3. Certain **antagonist items can appear as non-obvious or disguised**, you cannot immediately identify these items and act upon them unless you see them in use (Example: an e-bow or a lightsaber can be easily recognized, but chameleon clothing cannot be identified unless you see them change.)  
 4. **Remember you work for GATO**, not the Head of Security, keep that in mind if the Captain decides to demote the HoS.  
