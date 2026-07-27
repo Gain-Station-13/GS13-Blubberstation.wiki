@@ -31,7 +31,7 @@ This page is dedicated to storing the information regarding content that is uniq
   - [Fizulphite](#fizulphite)
   - [Extilphite](#extilphite)
   - [Appetite stimulant](#appetite-stimulant)
-  - [Adipoluri\ (#adipoluri)
+  - [Adipoluri](#adipoluri)
   - [Drinks: Oily Oaf, Glyphid Slammer, Belly Bloats, Snakebite, Blobby Marry, Fruit Tea, Heavy Cafe.](#drinks-oily-oaf-glyphid-slammer-belly-bloats-snakebite-blobby-marry-fruit-tea-heavy-cafe)
   - [Starshine drinks](#starshine-drinks)
 - [Micro Calorite Poisoning](#micro-calorite-poisoning)
@@ -84,6 +84,9 @@ This page is dedicated to storing the information regarding content that is uniq
   - [Creambeasts](#creambeasts)
   - [Magehands](#magehands)
   - [Calorite slimes](#calorite-slimes)
+- [Xenobio Calorite slimes](#xenobio-calorite-slimes)
+  - [Calorite slime extract](#calorite-slime-extract)
+  - [Calorite slime crossbreads](#calorite-slime-crossbreads)
 - [Botany plants](#botany-plants)
   - [Adipolipus / Lipo fruit](#adipolipus--lipo-fruit)
   - [Milk melons](#milk-melons)
@@ -626,9 +629,31 @@ Floating orange hands imbued with calorite energy, these will fatten the player 
 
 ### Calorite slimes
 
+More about calorite slimes can be read [here](#xenobio-calorite-slimes).
+
 A xenobiology compatible slime, these slimes upon latching onto a player will drain their nutrition to feed themselves, while fattening their host at the same time.
 
 They can be obtained by adding 10u of lipoifier to a grey slime extract.
+
+## Xenobio Calorite slimes
+
+A new slime type obtainable in xenobiology by adding 10u of lipoifier to a grey slime extract. While these slimes attack monkeys normally, when presented with a player, they will latch onto then and drain their nutrition to feed themselves, while simultanously fattening their host. After being detached, they leave their host slimed, which will passively fatten them up if they're a player, or deal damage as normal if they're not.
+
+### Calorite slime extract
+
+The calorite slime extract only interacts with plasma. Upon being injected with 5u of it, it will turn it into 5u of lipoifier. It can also be activated by a slime person - the minor activation adds 5u of lipoifier to the bloodstream of the person activating it, with a cooldown of 6 seconds. The major activation causes another calorite slime to spawn, with a cooldown of 15 seconds.
+
+### Calorite slime crossbreads
+
+- Burning crossbreed - Expels a lipoifier cloud in a 7 tile radius.
+- Regenerative crossbreed - Fully heals the target and fattens them up by 50 BFI, which is unaffected by weight gain modifiers.
+- Stabilized crossbreed - Passively fattens up the user by 3 BFI every 2 seconds (or 1.5 BFI every second).
+- Industrial crossbreed - Produces edible random food and drink items.
+- Charged crossbreed - Produces an expansion potion, which raises both weight loss and weight gain rate by 0.5 (additive).
+- Chilling crossbreed - Creates a piece of calorite ore.
+- Consuming crossbreed - Creates 5 calorite slime cookie - these cookies are safe to eat and provide immense nutritional value.
+
+Reproductive, Self-Sustaining, Recurring, and Prismatic work the same as normal extracts do.
 
 ## Botany plants
 
