@@ -1,3 +1,7 @@
+This page will guide you on how to configure git, VSC and BYOND to contribute to the GS13 repository (or in fact, any other SS13 codebase).
+
+If you're interested in contributing to the wiki, please read [this article](https://gist.github.com/omaraboumrad/35654da0a376c57a2e0ab4d92ad0c339).
+
 # The initial setup
 
 This section will assume that you are starting from an almost fresh install of windows 10: no git/github, no VSC, never coded before. The 3 sections here can be performed in any order.
