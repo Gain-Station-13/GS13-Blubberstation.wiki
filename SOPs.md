@@ -658,7 +658,7 @@ Chain of command also does not mean you must act without regards to necessity. I
 
 In the event of an emergency situation where the Captain is unavailable, rendered unable to act, or deposed, the following line of succession should be followed:
 
-Captain ➡ Head of Personnel ➡ Research Director ➡ Chief Medical Officer ➡ Chief Engineer ➡ Quartermaster ➡ Head of Security
+Captain ➡ Head of Personnel ➡ Research Director ➡ Chief Medical Officer ➡ Chief Engineer ➡ Quartermaster ➡ Head of Security ➡ Bridge Assistant
 
 ---
 
