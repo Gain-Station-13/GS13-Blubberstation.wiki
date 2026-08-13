@@ -90,7 +90,6 @@ This page is dedicated to storing the information regarding content that is uniq
 - [Botany plants](#botany-plants)
   - [Adipolipus / Lipo fruit](#adipolipus--lipo-fruit)
   - [Milk melons](#milk-melons)
-- [Calorite collar](#calorite-collar-1)
 - [Water sponge quirk](#water-sponge-quirk)
 - [Extreme weight gain mechanics (XWG)](#extreme-weight-gain-mechanics-xwg)
 - [Feeder cyborg modules](#feeder-cyborg-modules)
@@ -361,11 +360,7 @@ The stage of micro calorite poisoning can be viewed through health analyzers, wi
 
 ## Calorite collar
 
-Calorite collar increases the wearer's weight gain rate by 50%.
-
-**How can the content be obtained?**
-
-Can be made via protolathe after unlocking Nutri-Tech Tools node. Also available at some off-station locations.
+Calorite collar increases the wearer's weight gain rate by 50%. It can be crafted with a regular pet collar and calorite in the crafting menu, or printed out from lathes after the Nutri-Tech Tools node has been researched. It is also available at some off-station locations.
 
 ## Gym equipment
 
@@ -666,10 +661,6 @@ Adipolipus is the only plant that naturally produces lipoifier. It can be obtain
 ### Milk melons
 
 Melons which produce milk. Can be obtained by mutating melons.
-
-## Calorite collar
-
-Calorite collar increases the wearer's weight gain rate by 50%. It can be crafted with a regular pet collar and calorite in the crafting menu, or printed out from lathes.
 
 ## Water sponge quirk
 
