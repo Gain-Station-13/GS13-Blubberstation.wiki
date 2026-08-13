@@ -103,6 +103,8 @@ This page is dedicated to storing the information regarding content that is uniq
   - [Lipoifium](#lipoifium)
   - [Galbanium](#galbanium)
 - [Artifact: Memento Calori](#artifact-memento-calori)
+- [Fattening spell](#fattening-spell)
+- [Airlock weight control](#airlock-weight-control)
 
 
 # Mechanics <!-- omit from toc -->
@@ -511,7 +513,7 @@ When a weight threshold is met, your character will become unable to be buckled 
 
 #### Chair breaking
 
-When a weight threshold is met, your character will break any chair they try to buckle themselves to.
+When a weight threshold is met, your character will break any chair they try to buckle themselves to. They will also break chairs if they are already sitting on them, and then go over the threshold.
 
 #### No neckwear
 
@@ -721,3 +723,11 @@ Enriched Lipoifium, Galbanium will increase the inhalers perma fatness, without 
 ## Artifact: Memento Calori
 
 A special necklace that can be obtained from the candyland areas in xenoarch, upon equipment and activation the Memento Calori will instantly completely thin out the user, hiding both real and permanent fatness. However, all weight gained/lost when wearing it is still tracked, and when it is unequipped, it will double the current values of the users real and perma fatness, as well as add 3500 BFI on top of them.
+
+## Fattening spell
+
+Spell which increases the target weight by a set amount. It can be obtained by using the "Book of fattening", which is obtainable either through researching strange rocks in xenoarch, or from lavaland loot chests.
+
+## Airlock weight control
+
+Airlocks can be configured to block people depending on their BFI level. This can be accomplished either by right clicking them with a multitool, or accessing them through the AI/cyborg door control panel. The threshold can be set to block people who are above, or below a certain BFI. There is also a single wire in the airlocks responsible for controlling the airlocks: pulsing it switches the check on and off, while cutting the wire resets and disables the check.
