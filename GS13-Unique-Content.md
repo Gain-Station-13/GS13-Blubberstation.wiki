@@ -5,6 +5,7 @@ This page is dedicated to storing the information regarding content that is uniq
 - [Weight gain mechanics + dynamic sprite changes](#weight-gain-mechanics--dynamic-sprite-changes)
 - [BFI system](#bfi-system)
   - [Real and Permanent fatness](#real-and-permanent-fatness)
+  - [Weight stages](#weight-stages)
 - [Fullness mechanics](#fullness-mechanics)
 - [Hunger mechanics](#hunger-mechanics)
 - [Muscle mechanics](#muscle-mechanics)
@@ -101,6 +102,7 @@ This page is dedicated to storing the information regarding content that is uniq
 - [Fattening atmos gasses](#fattening-atmos-gasses)
   - [Lipoifium](#lipoifium)
   - [Galbanium](#galbanium)
+  - [Crystallizers lipoifium solidification](#crystallizers-lipoifium-solidification)
 - [Artifact: Memento Calori](#artifact-memento-calori)
 - [Fattening spell](#fattening-spell)
 - [Airlock weight control](#airlock-weight-control)
@@ -192,7 +194,7 @@ Calorite is a valuable and rare material that is capable of rapidly increasing a
 
 **How can the content be obtained?**
 
-Can be mined in Lavaland locations. 
+Can be mined in Lavaland locations. It is also obtainable from the crystallizers [lipoifium formation](#crystallizers-lipoifium-solidification)
 
 When smelted calorite sheets are used in hand, they can also be used to make various items, such as floors, doors or statues. Can also be used to make walls.
 
@@ -724,6 +726,10 @@ Bloat Censer (purchased in cargo) will also slowly produce this gas.
 ### Galbanium
 
 Enriched Lipoifium, Galbanium will increase the inhalers perma fatness, without increasing their normal fatness. It increases perma fatness at half the rate Lipoifium increases regular fatness. It can be obtained by mixing Lipoifium and BZ above 5 000 kelvin, the rate of the reaction increasing up until the maximum at 10 000 kelvin.
+
+### Crystallizers lipoifium solidification
+
+In the atmos crystallizer, lipoifium can be mixed with other gasses to create [calorite sheets](#calorite-material--buildable-calorite-objects). The reaction requires 150 moles of lipoifium, as well as 50 moles each of nitrogen, oxygen and water vapor, and occurs in temperatures between 600-1800 kelvin. The reaction is endothermic (it cools down as it occurs).
 
 ## Artifact: Memento Calori
 
