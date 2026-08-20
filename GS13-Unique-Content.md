@@ -124,6 +124,20 @@ Weight is measured in terms of Body Fat Index, or BFI for short. It is a numeric
 
 Fatness is separated into 2 main components, real and Permanent (perma for short) fatness. Real fatness is the fatness you will be interacting with most of the time; it is obtainable by eating, and the vast majority of WG related items increase or decrease it. It can also be lost using gym equipment. Perma fatness is comparatively rarer and more severe - it can only be obtained from a handful of sources, and likewise the only way to lose it is by using a special chemical called the Macerinic Compound. It also cannot be hidden with bluespace belts.
 
+### Weight stages
+
+Below are listed the available weight stages in the game, as well as the BFI thresholds to which they correspond:
+
+1. Rounded - 170 BFI
+2. Fat - 250 BFI
+3. Very fat - 330 BFI
+4. Obese - 440 BFI
+5. Morbidly obese - 840 BFI
+6. Extremely obese - 1240 BFI
+7. Barely mobile - 1840 BFI
+8. Immobile - 2540 BFI
+9. Fatty blob - 3440 BFI
+
 ## Fullness mechanics
 
 Player's character can gain or lose fullness, which will affect their capability and speed of eating meals. The system features 3 different stages of fullness.
