@@ -46,7 +46,7 @@ Note the **forked from sheepishgoat/GS13-Blubberstation** link, indicating that 
 
 ## BYOND
 
-As of the time of writing this (27.02.2026) the best BYOND version to try and compile the codebase is **516.1667**. It doesn’t seem to break anything, and it seems the debugger/breakpoints work. If you find a newer version which works with them, please notify Swan on the GS13 discord server.
+As of the time of writing this (20.08.2026) the best BYOND version to try and compile the codebase is **516.1685**. Debugger support is also available for the newest (as of time of writing this, **516.1687**) version of BYOND, but it doesn't seem to come bundled with the VSC extensions yet. For more information, ask Swan.
 
 You can find BYOND versions here: https://www.byond.com/download/build/
 
