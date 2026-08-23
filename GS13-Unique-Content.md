@@ -177,7 +177,7 @@ The HEF-T scale is a machine that must be crafted from a machine frame and a cir
 
 ## Weight analyzer
 
-A handheld device that can measure someones weight in the same way a normal scale would. Can be obtained from any protolathe after "Biological Scan" techweb node is researched.
+A handheld device that can measure someones weight in the same way a normal scale would. Can be obtained from any protolathe after the "Biological Scan" techweb node is researched.
 
 ## GATO Corp reskin
 
