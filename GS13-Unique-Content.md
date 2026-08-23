@@ -10,6 +10,7 @@ This page is dedicated to storing the information regarding content that is uniq
 - [Hunger mechanics](#hunger-mechanics)
 - [Muscle mechanics](#muscle-mechanics)
 - [Weight scales](#weight-scales)
+- [Weight analyzer](#weight-analyzer)
 - [GATO Corp reskin](#gato-corp-reskin)
 - [Calorite material + buildable calorite objects](#calorite-material--buildable-calorite-objects)
 - [NutriTech Weapons / NutriTech Tools Node](#nutritech-weapons--nutritech-tools-node)
@@ -168,13 +169,15 @@ By exercising on gym equipment. Muscles are obtained faster when the player has 
 
 ## Weight scales
 
-Characters can check their weight, fatness value, types of current fatness, weight gain / weight loss speeds.
+Craftable scales which can be used to check the players weight, fatness values, types of current fatness, muscle values, weight/muscle gain/loss speeds. There are 2 types of scales available: a simple weighing scale and a more advanced HEF-T scale.
 
-**How can the content be obtained?**
+The simple scale can be crafted from 3 iron sheets in hand, and it simply displays the players weight information. It can also be found in various places across the station, most notably medbay.
 
-Can be crafted with 3 metal sheets in-hand. 
+The HEF-T scale is a machine that must be crafted from a machine frame and a circuitboard. It only differs from the default stage by saying flavor messages and changing its icon depending on the weight of the person that stands on it.
 
-Scales are also scattered across the station, usually present in medbay.
+## Weight analyzer
+
+A handheld device that can measure someones weight in the same way a normal scale would. Can be obtained from any protolathe after "Biological Scan" techweb node is researched.
 
 ## GATO Corp reskin
 
