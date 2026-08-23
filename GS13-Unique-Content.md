@@ -169,7 +169,7 @@ By exercising on gym equipment. Muscles are obtained faster when the player has 
 
 ## Weight scales
 
-Craftable scales which can be used to check the players weight, fatness values, types of current fatness, muscle values, weight/muscle gain/loss speeds. There are 2 types of scales available: a simple weighing scale and a more advanced HEF-T scale.
+Craftable scales which can be used to check the players weight, fatness values, types of current fatness, muscle values and weight/muscle gain/loss speeds. There are 2 types of scales available: a simple weighing scale and a more advanced HEF-T scale.
 
 The simple scale can be crafted from 3 iron sheets in hand, and it simply displays the players weight information. It can also be found in various places across the station, most notably medbay.
 
