@@ -115,7 +115,7 @@ This page is dedicated to storing the information regarding content that is uniq
 
 Player's character can gain / lose weight dependant on things such as nutrition or other factors (such as items, chemicals and such). Their sprite will change accordingly to their weight.
 
-The system features 12 different stages of weight, which will gradually slow down the character. Body parts with dynamic sprites available: belly, breasts, butt.
+The system features 10 different stages of weight, which will gradually slow down the character. Body parts with dynamic sprites available: belly, breasts, butt.
 
 Weight gain mechanics apply to anyone who has opted into proper preferences in Character Customization menu. Player must also turn on proper body parts to their liking in the Character Customization screen.
 
@@ -449,7 +449,7 @@ The regular BS belt can be made by a protolathe after unlocking NutriTech Tools 
 
 Certain pieces of clothing are capable of adjusting their appearance based on their users weight.
 
-There are three types available: single tone jumpsuit, dual-tone jumpsuit, three-tone button-up and a three-tone bunny suit.
+Modular clothing can be recognized by "(Modular)" at the end of their names.
 
 **How can the content be obtained?**
 
