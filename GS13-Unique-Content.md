@@ -131,15 +131,15 @@ Fatness is separated into 2 main components, real and Permanent (perma for short
 
 Below are listed the available weight stages in the game, as well as the BFI thresholds to which they correspond:
 
-1. Rounded - 170 BFI
-2. Fat - 250 BFI
-3. Very fat - 330 BFI
-4. Obese - 440 BFI
-5. Morbidly obese - 840 BFI
-6. Extremely obese - 1240 BFI
-7. Barely mobile - 1840 BFI
-8. Immobile - 2540 BFI
-9. Fatty blob - 3440 BFI
+1. Rounded - 150 BFI
+2. Fat - 300 BFI
+3. Very fat - 450 BFI
+4. Obese - 600 BFI
+5. Morbidly obese - 890 BFI
+6. Extremely obese - 1480 BFI
+7. Barely mobile - 2100 BFI
+8. Immobile - 2950 BFI
+9. Fatty blob - 4430 BFI
 
 ## Fullness mechanics
 
@@ -571,9 +571,9 @@ Players can have their breasts lactate, and they are given the option to select 
 
 A symptom of a virus that will periodically fatten whoever is infected by it.
 
-Can be made in virology as a level 8 symptom. 
+Can be made in virology as a level 6 symptom. 
 
-LVL 8 symptoms are developed with stable uranium gel (1u plasma + 10u uranium + 10u silver/gold), which develops only level 8 symptoms.
+Level 6 symptoms can be developed by either virus plasma (1u plasma + 1u virus food), which develops only level 6 symptoms, or decaying uranium gel (1u virus food + 1u uranium), which develops level 6 and 7 symptoms.
 
 ### Blueberry virus
 
@@ -585,7 +585,7 @@ At 999u of juice, the infected person will gain the Permaberry trait.
 
 Can be made in virology as a level 7 symptom. 
 
-LVL 7 symptoms are developed with decaying uranium gel (1u virus food + 1u uranium),  which make a virus develop either level 6 or level 7 symptoms, or through unstable uranium gel (1u virus plasma + 5u uranium),  which only develops level 7 symptoms.
+Level 7 symptoms are developed with decaying uranium gel (1u virus food + 1u uranium),  which make a virus develop either level 6 or level 7 symptoms, or through unstable uranium gel (1u virus plasma + 5u uranium),  which only develops level 7 symptoms.
 
 ## Unique Locations
 
@@ -622,8 +622,6 @@ The curse persists for a 1000 steps. Can be purged with Holy Water.
 Randomly spawned in some calorite-related locations or maps, like lavaland ruins or others. 
 
 Guaranteed to spawn in some locations on Xenoarch level.
-
-
 
 ## Feeder mobs
 
