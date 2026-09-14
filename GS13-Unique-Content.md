@@ -734,7 +734,7 @@ In the atmos crystallizer, lipoifium can be mixed with other gasses to create [c
 
 ## Artifact: Memento Calori
 
-A special necklace that can be obtained from the candyland areas in xenoarch, upon equipment and activation the Memento Calori will instantly completely thin out the user, hiding both real and permanent fatness. However, all weight gained/lost when wearing it is still tracked, and when it is unequipped, it will double the current values of the users real and perma fatness, as well as add 3500 BFI on top of them.
+A special necklace that can be obtained from the candyland areas in xenoarch, upon equipment and activation the Memento Calori will instantly completely thin out the user, hiding both real and permanent fatness. However, all weight gained/lost when wearing it is still tracked, and when it is unequipped, the user will gain 600 real and permanent BFI.
 
 ## Fattening spell
 
