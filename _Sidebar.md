@@ -8,7 +8,7 @@
 
 [SOPs](https://github.com/sheepishgoat/GS13-Blubberstation/wiki/SOPs)
 
-[Conclusion and Acknowledgements](https://github.com/sheepishgoat/GS13-Blubberstation/wiki/Conclusion_Acknowledgement)
+[Conclusion and Acknowledgements](https://github.com/sheepishgoat/GS13-Blubberstation/wiki/Conclusions-and-Acknowledgements)
 
 [Glossary](https://github.com/sheepishgoat/GS13-Blubberstation/wiki/Glossary)
 
@@ -28,10 +28,10 @@
 
 [Contributor Guide](https://github.com/sheepishgoat/GS13-Blubberstation/wiki/Beginner-contributor-guide)
 
-[Security Policies](https://github.com/sheepishgoat/GS13-Blubberstation/wiki/Security_Policies)
+[Security Policies](https://github.com/sheepishgoat/GS13-Blubberstation/wiki/Security-Policies)
 
-[Antagonist Policies](https://github.com/sheepishgoat/GS13-Blubberstation/wiki/Antagonist_Policies)
+[Antagonist Policies](https://github.com/sheepishgoat/GS13-Blubberstation/wiki/Antagonist-Policies)
 
 ## WIP Documents
 
-[Ghost Role SOPs](https://github.com/sheepishgoat/GS13-Blubberstation/wiki/ghostrole_sops)
+[Ghost Role SOPs](https://github.com/sheepishgoat/GS13-Blubberstation/wiki/Ghostrole-SOPs)
