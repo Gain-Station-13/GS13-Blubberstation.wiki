@@ -12,15 +12,21 @@ You must download [Visual Studio Code](https://code.visualstudio.com/) from Micr
 
 In any case, once you download it, you will require these extensions:
 
-- [BYOND DM Language Support](https://marketplace.visualstudio.com/items?itemName=gbasood.byond-dm-language-support)
-
 - [DreamMaker](https://marketplace.visualstudio.com/items?itemName=ss13.byond)
 
 - [DreamMaker Language Client](https://marketplace.visualstudio.com/items?itemName=platymuus.dm-langclient)
 
-- [Tgstation Test Explorer](https://marketplace.visualstudio.com/items?itemName=Donkie.vscode-tgstation-test-adapter)
+- [SS13 Build Flags](https://marketplace.visualstudio.com/items?itemName=ss13.ss13buildflags)
 
 - [DMI Editor](https://marketplace.visualstudio.com/items?itemName=AnturK.dmi-editor)
+
+This one is used to run unit tests, particularly useful if you have a problem with one and you need to test locally before pushing it to the repo.
+
+- [Tgstation Test Explorer](https://marketplace.visualstudio.com/items?itemName=Donkie.vscode-tgstation-test-adapter)
+
+This one is used to write AI behavior trees.
+
+- [BehaviorTreeG](https://marketplace.visualstudio.com/items?itemName=BehaviorTreeG.behaviortreeg)
 
 These should provide you with the tools necessary to use VSC to (almost) its full potential when writing DM code.
 
