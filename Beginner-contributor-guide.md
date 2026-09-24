@@ -74,4 +74,20 @@ Go to the user tab, find the same DreamMaker Language Client Configuration setti
 
 Next, open up the inbuilt VSC terminal, and type in `./BUILD.bat`. This will download some additions needed to compile the repo. If it fails, don’t worry - close the terminal and open a new one.
 
+# First proper compilation
+
 Now, go into the **Run and Debug** tab on the left, and make sure you have the **Launch DreamSeeker** option enabled. Then, press **F5**, and the repo should compile properly!
+
+Now, if after doing that, you are greeted with something similar to this:
+
+<img src = "images/Beginner-contributor-guide/runtime_error.png">
+
+You have now been introduced to the debugger. This is a runtime error, and you should not be alarmed that it appeared (for now). This means the program has found a non-critical exception, and is now paused its execution to let you know what broke and where it broke (as well as all the events that lead to the accident). For your first compilation, you really just want to ignore it, so go to the **Run and Debug** tab, unfold the **Breakpoints** section, and untick the **Runtime errors** button: 
+
+<img src = "images/Beginner-contributor-guide/breakpoint.png">
+
+Then, simply press the play the Play button on the debugger gizmo that appeared somewhere in your VSC window:
+
+<img src = "images/Beginner-contributor-guide/gizmo.png">
+
+The game should now initialize properly.
