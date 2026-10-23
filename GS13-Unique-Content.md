@@ -189,7 +189,7 @@ These changes are also reflected by small flavoring like items, vendors, posters
 
 Anywhere, mostly on stations.
 
-Lore: [GATO Industrial Complex](https://github.com/sheepishgoat/GS13-Blubberstation/wiki/GATO-Lore)
+Lore: [GATO Industrial Complex](https://github.com/Gain-Station-13/GS13-Blubberstation/wiki/GATO-Lore)
 
 ## Calorite material + buildable calorite objects
 

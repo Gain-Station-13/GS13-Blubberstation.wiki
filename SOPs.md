@@ -95,7 +95,7 @@ Extreme or repeated SOP breaches may result in jobbans.
 
 *All crew are **required** to follow this standard operating procedure, regardless of their assignment on station.*
 
-1. You are required to follow the [**chain of command**](https://github.com/sheepishgoat/GS13-Blubberstation/wiki/Appendix). The head of your department is the person above you. This is followed by the Captain. After that, Central Command officers. You are required to follow the orders of those directly above you. Orders should be passed in a straight line, down through the chain of command. A captain should not, for example, be ordering the individual members of a department with an active head of staff.  
+1. You are required to follow the [**chain of command**](https://github.com/Gain-Station-13/GS13-Blubberstation/wiki/Appendix). The head of your department is the person above you. This is followed by the Captain. After that, Central Command officers. You are required to follow the orders of those directly above you. Orders should be passed in a straight line, down through the chain of command. A captain should not, for example, be ordering the individual members of a department with an active head of staff.  
    1. Service \> Head of Personnel \> Captain \> CC  
    2. Cargo \> Quartermaster \> Captain \> CC  
    3. Engineering \> Chief Engineer \> Captain \> CC  
@@ -121,7 +121,7 @@ Extreme or repeated SOP breaches may result in jobbans.
       1. If ID permissions are raised to command levels, the holder is not permitted to leave the station with said upgraded ID.  
       2. If ID permissions are raised, they **must** be revoked upon the department being staffed.  
    5. If held by crew of lower rank, **The Spare** must be yielded to a commanding officer if one is present or becomes present.  
-4. You are required to adhere to [Space Law](https://github.com/sheepishgoat/GS13-Blubberstation/wiki/GATO-Laws). Ignorance of Space Law will not excuse violations.
+4. You are required to adhere to [Space Law](https://github.com/Gain-Station-13/GS13-Blubberstation/wiki/GATO-Laws). Ignorance of Space Law will not excuse violations.
 5. You are required to uphold the integrity of the station and the safety of the crew within your own power, and to avoid causing unnecessary harm to the station or crew.  
 6. You are required to maintain the security of your assigned department. Unauthorized personnel should not be permitted unsupervised access. Doors to secure or dangerous areas should not be hacked and bolted open for convenience.
 
@@ -253,7 +253,7 @@ For non-antags fighting each other, the introduction of lethal force requires so
    1. Regardless of perceived or obvious guilt or innocence, you are required to argue in favor of their innocence and present arguments for it.  
    2. You are not to represent GATO in court cases. This should instead be done by the Warden, a head of staff involved in the arrest, or the arresting officer.  
       1. The HOP acts as magistrate in court cases and is therefore an impartial party and unable to represent GATO regardless of involvement.  
-3. You are encouraged, but not required, to know the intricate details of [Space Law](https://github.com/sheepishgoat/GS13-Blubberstation/wiki/GATO-Laws). You can also just talk out of your ass, but god help your clients.  
+3. You are encouraged, but not required, to know the intricate details of [Space Law](https://github.com/Gain-Station-13/GS13-Blubberstation/wiki/GATO-Laws). You can also just talk out of your ass, but god help your clients.  
 4. You may act as a mediator in civil disputes and draft legally binding contracts to aid in settling said disputes.
 
 ### Psychologist
@@ -275,14 +275,14 @@ For non-antags fighting each other, the introduction of lethal force requires so
 ### Clown
 
 1. You are responsible for entertaining the crew.  
-2. You are still required (but not expected) to follow [Space Law](https://github.com/sheepishgoat/GS13-Blubberstation/wiki/GATO-Laws) in this pursuit.  
+2. You are still required (but not expected) to follow [Space Law](https://github.com/Gain-Station-13/GS13-Blubberstation/wiki/GATO-Laws) in this pursuit.  
    1. Note that your unique position and expectation of shrugging at the suggestion of law does not mean you are enabled to pick up a security officer’s weapon and begin executing crew. Your antics are still expected to be “funny”, not psychotically homicidal.  
 3. Make the Honkmother proud.  
    
 ### Mime
 
 1. You are responsible for entertaining the crew, as the silent counterpart of the clown.  
-2. You are still required (but not expected) to follow [Space Law](https://github.com/sheepishgoat/GS13-Blubberstation/wiki/GATO-Laws) in this pursuit.  
+2. You are still required (but not expected) to follow [Space Law](https://github.com/Gain-Station-13/GS13-Blubberstation/wiki/GATO-Laws) in this pursuit.  
    1. Note that your unique position and expectation of shrugging at the suggestion of law does not mean you are enabled to pick up a security officer’s weapon and begin executing crew. Your antics are still expected to be “funny”, not psychotically homicidal.  
 3. You are responsible for maintaining your vow of silence.
 
@@ -487,7 +487,7 @@ For non-antags fighting each other, the introduction of lethal force requires so
 
 ### Security Officer
 
-1. Maintain peace under guidance of HoS, use [Space Law](https://github.com/sheepishgoat/GS13-Blubberstation/wiki/GATO-Laws) to resolve peace-disrupting behavior when brought to you or severe enough to warrant it.  
+1. Maintain peace under guidance of HoS, use [Space Law](https://github.com/Gain-Station-13/GS13-Blubberstation/wiki/GATO-Laws) to resolve peace-disrupting behavior when brought to you or severe enough to warrant it.  
 2. Except in cases of violent offenders, you are required to at least broadly cite what space law has been violated before initiating an arrest.  
    - A more specific citation should be provided on imprisonment and logged in their security file.  
 3. You are responsible for protecting GATO assets and crew from harm from both inside and outside forces.  
@@ -495,7 +495,7 @@ For non-antags fighting each other, the introduction of lethal force requires so
 5. Weapons must remain holstered unless escalation demands they be drawn.
 6. Patrol the station to make sure that crew is not at risk 
 7. You are responsible for exercising reasonable force proportionate to the incident.
-   - Refer to the **[Security Policies](https://github.com/sheepishgoat/GS13-Blubberstation/wiki/Security_Policies#procedures)** on how to proceed with resolving incidents.
+   - Refer to the **[Security Policies](https://github.com/Gain-Station-13/GS13-Blubberstation/wiki/Security_Policies#procedures)** on how to proceed with resolving incidents.
    - Detain criminals, collect fines, and administer ‘corrective behavior’.
    - De-escalate situations to the best of your ability.
 8. You are responsible for responding to calls for assistance and maintaining an active presence to deter threats.
@@ -538,7 +538,7 @@ For non-antags fighting each other, the introduction of lethal force requires so
 ### Head of Security
 
 1. You are responsible for managing all aspects of the security department, including all of the roles listed above.  
-2. Be sure to exhibit a strong working knowledge of [Space Law](https://github.com/sheepishgoat/GS13-Blubberstation/wiki/GATO-Laws).  
+2. Be sure to exhibit a strong working knowledge of [Space Law](https://github.com/Gain-Station-13/GS13-Blubberstation/wiki/GATO-Laws).  
 3. Maintain surface level knowledge of every SOP in your department, as you oversee the affairs of all security personnel.  
 4. Be sure security calls are answered and addressed by your officers.
 5. Determine the correct amount of force needed for situations.
@@ -791,8 +791,8 @@ The following is some example responses the crew might have to certain antagonis
 
 ---
 
-➡ [Next (Conclusion And Acknowledgements)](https://github.com/sheepishgoat/GS13-Blubberstation/wiki/Conclusion_Acknowledgement)
+➡ [Next (Conclusion And Acknowledgements)](https://github.com/Gain-Station-13/GS13-Blubberstation/wiki/Conclusion_Acknowledgement)
 
-⬅ [Previous (Guidelines)](https://github.com/sheepishgoat/GS13-Blubberstation/wiki/Guidelines)
+⬅ [Previous (Guidelines)](https://github.com/Gain-Station-13/GS13-Blubberstation/wiki/Guidelines)
 
-🏠 [Home](https://github.com/sheepishgoat/GS13-Blubberstation/wiki)
+🏠 [Home](https://github.com/Gain-Station-13/GS13-Blubberstation/wiki)

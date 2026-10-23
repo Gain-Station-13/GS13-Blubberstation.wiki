@@ -2,7 +2,7 @@
 
 At their simplest, antagonists (or antags) are the "bad-guy" roles. Given a set of objectives to guide their efforts to cause chaos on the station, antags add a bit of spice to the upkeep of the station. Antagonists purpose is pretty much in the name, they give a human antagonistic force to give players a chance to fight against and throw in some mechanical challenge along with RP opportunities. Antags are set free of most rules against griefing and murdering on most SS13 stations, however here on GS13 there are some additional rules.
 
-We strongly recommend reading the policies with the SOP on [Escalating Combat](https://github.com/sheepishgoat/GS13-Blubberstation/wiki/SOPs#escalating-combat) to be aware of certain gentleman's rules to uphold during conflict.
+We strongly recommend reading the policies with the SOP on [Escalating Combat](https://github.com/Gain-Station-13/GS13-Blubberstation/wiki/SOPs#escalating-combat) to be aware of certain gentleman's rules to uphold during conflict.
 
 ## Core antagonist principles
 

@@ -32,8 +32,8 @@ For new players, there are numerous terms and short-hands that might be confusin
 
 ---
 
-➡ [Next (Appendix)](https://github.com/sheepishgoat/GS13-Blubberstation/wiki/Appendix)
+➡ [Next (Appendix)](https://github.com/Gain-Station-13/GS13-Blubberstation/wiki/Appendix)
 
-⬅ [Previous (SOPs)](https://github.com/sheepishgoat/GS13-Blubberstation/wiki/Conclusion_Acknowledgement)
+⬅ [Previous (SOPs)](https://github.com/Gain-Station-13/GS13-Blubberstation/wiki/Conclusion_Acknowledgement)
 
-🏠 [Home](https://github.com/sheepishgoat/GS13-Blubberstation/wiki)
+🏠 [Home](https://github.com/Gain-Station-13/GS13-Blubberstation/wiki)

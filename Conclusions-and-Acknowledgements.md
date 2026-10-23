@@ -16,8 +16,8 @@ This document took many hours of research, drafting, messaging, and coordination
 
 ---
 
-➡ [Next (Glossary)](https://github.com/sheepishgoat/GS13-Blubberstation/wiki/Glossary)
+➡ [Next (Glossary)](https://github.com/Gain-Station-13/GS13-Blubberstation/wiki/Glossary)
 
-⬅ [Previous (SOPs)](https://github.com/sheepishgoat/GS13-Blubberstation/wiki/SOPs)
+⬅ [Previous (SOPs)](https://github.com/Gain-Station-13/GS13-Blubberstation/wiki/SOPs)
 
-🏠 [Home](https://github.com/sheepishgoat/GS13-Blubberstation/wiki)
+🏠 [Home](https://github.com/Gain-Station-13/GS13-Blubberstation/wiki)

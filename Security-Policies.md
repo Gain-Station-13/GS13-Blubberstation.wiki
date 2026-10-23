@@ -2,7 +2,7 @@
 
 This document serves as a set of guidelines, references and suggestions on how to handle common situations played out on the station, that you will be faced as security, it cannot go reasonably over every interaction or situation that may appear, so be expected to use your best judgement when engaging with them by adopting the title of **peacekeeper**.
 
-This document is best read with the [GATO Space Law](https://github.com/sheepishgoat/GS13-Blubberstation/wiki/GATO_Laws), and [Security SOPs](https://github.com/sheepishgoat/GS13-Blubberstation/wiki/SOPs#security-sop)
+This document is best read with the [GATO Space Law](https://github.com/Gain-Station-13/GS13-Blubberstation/wiki/GATO_Laws), and [Security SOPs](https://github.com/Gain-Station-13/GS13-Blubberstation/wiki/SOPs#security-sop)
 
 # Peacekeeper
 

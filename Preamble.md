@@ -16,6 +16,6 @@ This document is broken into three major parts: Rules, Guidelines, and Standard 
 
 ---
 
-➡ [Next (Rules)](https://github.com/sheepishgoat/GS13-Blubberstation/wiki/Rules)
+➡ [Next (Rules)](https://github.com/Gain-Station-13/GS13-Blubberstation/wiki/Rules)
 
-🏠 [Home](https://github.com/sheepishgoat/GS13-Blubberstation/wiki)
+🏠 [Home](https://github.com/Gain-Station-13/GS13-Blubberstation/wiki)

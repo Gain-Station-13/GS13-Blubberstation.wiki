@@ -7,9 +7,9 @@
 
 # Ghost Role SOPs
 
-Ghost roles are somewhere in the middle between an outright antagonist and station crew. These roles are *typically* neutral and ask players not to outright [murderbone or valid-hunt (bottom of R2)](https://github.com/sheepishgoat/GS13-Blubberstation/wiki/Rules#r2-roleplay), though [Ashwalkers](#ashwalkers) are a mild exception to remaining neutral (see below). Every ghost role has "You Are..." text to explain what you are and Flavor text that gives you your purpose and mission. As per [Rule 8: Ghost Roles, please adhere to the instructions you're given and recognize that you and the crew are in different positions!](https://github.com/sheepishgoat/GS13-Blubberstation/wiki/Rules#r8-ghost-roles) Not every role is opposed to the station, but not every role is allied to them, either. **This is your call to thoroughly read Rule 8**.
+Ghost roles are somewhere in the middle between an outright antagonist and station crew. These roles are *typically* neutral and ask players not to outright [murderbone or valid-hunt (bottom of R2)](https://github.com/Gain-Station-13/GS13-Blubberstation/wiki/Rules#r2-roleplay), though [Ashwalkers](#ashwalkers) are a mild exception to remaining neutral (see below). Every ghost role has "You Are..." text to explain what you are and Flavor text that gives you your purpose and mission. As per [Rule 8: Ghost Roles, please adhere to the instructions you're given and recognize that you and the crew are in different positions!](https://github.com/Gain-Station-13/GS13-Blubberstation/wiki/Rules#r8-ghost-roles) Not every role is opposed to the station, but not every role is allied to them, either. **This is your call to thoroughly read Rule 8**.
 
-**Important: as a ghost role, you remember nothing of your past life!** [Avoid metagaming and metacommunications: you are playing the game through the eyes of completely different perspective.](https://github.com/sheepishgoat/GS13-Blubberstation/wiki/Rules#r5-metacommunications).
+**Important: as a ghost role, you remember nothing of your past life!** [Avoid metagaming and metacommunications: you are playing the game through the eyes of completely different perspective.](https://github.com/Gain-Station-13/GS13-Blubberstation/wiki/Rules#r5-metacommunications).
 
 ## Ashwalkers
 

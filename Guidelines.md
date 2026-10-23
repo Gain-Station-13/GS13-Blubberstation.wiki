@@ -3,14 +3,15 @@
 ## Table of Contents
 
 - [Gain Station 13 Guidelines](#gain-station-13-guidelines)
-   * [G0: Support](#g0-support)
-   * [G1: Consideration](#g1-consideration)
-      + [G1.1: EORG Consideration (Tentative)](#g11-eorg-consideration-tentative)
-   * [G2: RP is **Not** Protected](#g2-rp-is-not-protected)
-   * [G3: Being a Nuisance](#g3-being-a-nuisance)
-      + [G3.1: Simplemobbing](#g31-simplemobbing)
-   * [G4: ERP Etiquette](#g4-erp-etiquette)
-   * [G5: Command Etiquette](#g5-command-etiquette)
+  - [Table of Contents](#table-of-contents)
+  - [G0: Support](#g0-support)
+  - [G1: Consideration](#g1-consideration)
+    - [G1.1: EORG Consideration (Tentative)](#g11-eorg-consideration-tentative)
+  - [G2: RP is **Not** Protected](#g2-rp-is-not-protected)
+  - [G3: Being a Nuisance](#g3-being-a-nuisance)
+    - [G3.1: Simplemobbing](#g31-simplemobbing)
+  - [G4: ERP Etiquette](#g4-erp-etiquette)
+  - [G5: Command Etiquette](#g5-command-etiquette)
 
 ## G0: Support
 
@@ -89,8 +90,8 @@ Intentionally silly, rebellious, scatterbrained or disorganised characters make 
 
 ---
 
-➡ [Next (SOPs)](https://github.com/sheepishgoat/GS13-Blubberstation/wiki/SOPs)
+➡ [Next (SOPs)](https://github.com/Gain-Station-13/GS13-Blubberstation/wiki/SOPs)
 
-⬅ [Previous (Rules)](https://github.com/sheepishgoat/GS13-Blubberstation/wiki/Rules)
+⬅ [Previous (Rules)](https://github.com/Gain-Station-13/GS13-Blubberstation/wiki/Rules)
 
-🏠 [Home](https://github.com/sheepishgoat/GS13-Blubberstation/wiki)
+🏠 [Home](https://github.com/Gain-Station-13/GS13-Blubberstation/wiki)

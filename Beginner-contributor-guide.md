@@ -48,7 +48,7 @@ When you’re done, you should be brought to a page of your fork - that is, a re
 
 <img src="images/Beginner-contributor-guide/finished_fork.png">
 
-Note the **forked from sheepishgoat/GS13-Blubberstation** link, indicating that it is a fork of the server repo.
+Note the **forked from Gain-Station-13/GS13-Blubberstation** link, indicating that it is a fork of the server repo.
 
 ## BYOND
 

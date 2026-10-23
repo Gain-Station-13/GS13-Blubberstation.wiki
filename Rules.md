@@ -199,8 +199,8 @@ A broader list of other rules which don’t really fit in anywhere else. These s
 
 ---
 
-➡ [Next (Guidelines)](https://github.com/sheepishgoat/GS13-Blubberstation/wiki/Guidelines)
+➡ [Next (Guidelines)](https://github.com/Gain-Station-13/GS13-Blubberstation/wiki/Guidelines)
 
-⬅ [Previous (Preamble)](https://github.com/sheepishgoat/GS13-Blubberstation/wiki/Preamble)
+⬅ [Previous (Preamble)](https://github.com/Gain-Station-13/GS13-Blubberstation/wiki/Preamble)
 
-🏠 [Home](https://github.com/sheepishgoat/GS13-Blubberstation/wiki)
+🏠 [Home](https://github.com/Gain-Station-13/GS13-Blubberstation/wiki)
