@@ -68,6 +68,7 @@ This page is dedicated to storing the information regarding content that is uniq
     - [Door stuckage](#door-stuckage)
     - [Lisping](#lisping)
     - [Waddling](#waddling)
+    - [Stomping](#stomping)
 - [Feeding and milking machines](#feeding-and-milking-machines)
     - [Feeding tube](#feeding-tube)
     - [Plumbing compatible feeding tube](#plumbing-compatible-feeding-tube)
@@ -169,11 +170,13 @@ By exercising on gym equipment. Muscles are obtained faster when the player has 
 
 ## Weight scales
 
-Craftable scales which can be used to check the players weight, fatness values, types of current fatness, muscle values and weight/muscle gain/loss speeds. There are 2 types of scales available: a simple weighing scale and a more advanced HEF-T scale.
+Craftable scales which can be used to check the players weight, fatness values, types of current fatness, muscle values and weight/muscle gain/loss speeds. There are 3 types of scales available: a simple, breakable weighing scale, a larger and unbreakable plasteel scale, and a more advanced HEF-T scale.
 
-The simple scale can be crafted from 3 iron sheets in hand, and it simply displays the players weight information. It can also be found in various places across the station, most notably medbay.
+The simple scale can be crafted from 3 iron sheets in hand, and it simply displays the players weight information. It can also be found in various places across the station, most notably medbay. It will break when the person stepping on it exceeds 1000 lbs.
 
-The HEF-T scale is a machine that must be crafted from a machine frame and a circuitboard. It only differs from the default stage by saying flavor messages and changing its icon depending on the weight of the person that stands on it.
+The plasteel scale can be crafted from 3 plasteel sheets in hand. It takes up 2 tiles, both of which can be used to track the targets weight. It will not break no matter the weight of the person standing on it.
+
+The HEF-T scale is a machine that must be crafted from a machine frame and a circuitboard. It only differs from the default stage by saying flavor messages and changing its icon depending on the weight of the person that stands on it.It will not break no matter the weight of the person standing on it.
 
 ## Weight analyzer
 
@@ -545,6 +548,10 @@ When a weight threshold is met, your characters speech becomes harder to underst
 
 When a weight threshold is met, your character starts waddling.
 
+#### Stomping
+
+When a weight threshold is met, your characters step sound becomes heavier.
+
 ## Feeding and milking machines
 
 There are 2 types of feeding machines and one custom type of milking machines.
@@ -689,10 +696,15 @@ By enabling the XWG option in the character settings, when the players weight ex
 
 ## Feeder cyborg modules
 
-These modules can be installed into any cyborg, giving access to  a fatoray or a feeding tube. 
+These modules can be installed into any cyborg, giving access to  a fatoray, a feeding tube or a weight analyzer.
 
-Can be produced via robotics lathe, after researching Nutri-Tech
-Weapons or Tools node.
+The borg weight analyzer will give the borg the handheld weight analyzer, as well as give them the ability to see the targets weight upon examine. Additionaly, the AI comes with this ability by default (but not when controlling borg shells).
+
+The feeding tube can be upgraded, and there exists a hacked syndicate variant which provides more reagents.
+
+Can be produced via robotics lathe, after researching Nutri-Tech Weapons or Tools node.
+
+The hacked feeding tube can be obtained via an uplink or OPFOR request.
 
 ## Fat fang mutation
 
