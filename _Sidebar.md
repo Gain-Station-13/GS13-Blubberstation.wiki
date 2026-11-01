@@ -32,6 +32,8 @@
 
 [Antagonist Policies](https://github.com/Gain-Station-13/GS13-Blubberstation/wiki/Antagonist-Policies)
 
+[Guide To Passive Mineral Income](https://github.com/Gain-Station-13/GS13-Blubberstation/wiki/Passive-Mining)
+
 ## WIP Documents
 
 [Ghost Role SOPs](https://github.com/Gain-Station-13/GS13-Blubberstation/wiki/Ghostrole-SOPs)
