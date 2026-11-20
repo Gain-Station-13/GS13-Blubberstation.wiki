@@ -187,7 +187,7 @@ A broader list of other rules which don’t really fit in anywhere else. These s
 
 5. Keep IC and OOC separate. Do not treat someone’s IC actions as a personal slight against you as a player. Likewise, as stated in R1, do not bring OOC feelings or opinions about another player into your IC interactions.
 
-6. Do not prep for EORG (End of Round Grief). Additionally, EORG may **only** take place once the shuttle has docked with CC and the end of round screen has displayed. Griefing taking place prior to the shuttle arrival, during the arrival, and mid-transit will be treated as griefing and dealt with as such.
+6. Do not prep for EORG (End of Round Grief). Additionally, EORG may **only** take place once the shuttle has docked with CC and the end of round screen has displayed. You are not allowed to do EORG on the shuttle itself, only in Central Command. Griefing taking place prior to the shuttle arrival, during the arrival, and mid-transit will be treated as griefing and dealt with as such.
 
 7. Do not rejoin a round as a character which has died that round without admin permission. If you would like to continue playing as that character, wait to be revived and/or cloned. You may also rejoin the round as a different character instead. This also applies to ghost roles.
 
