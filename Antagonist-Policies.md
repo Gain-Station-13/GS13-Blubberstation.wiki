@@ -28,6 +28,8 @@ We strongly recommend reading the policies with the SOP on [Escalating Combat](h
 
 5.  **Meant to be disliked -** Remember that antagonists are supposed to be a hostile force towards the station, people will dislike you, and if that's not something you look for, we recommend not having the role enabled in your antags menu, and contact the admin to leave the role to join as normal crew.
 
+6. **Keep It Reasonable - ** Try to have a reasonable scope of operations. For instance, if there's no Security or Command present aboard the station, it's likely the crew won't be able to defend themselves well. Similarly, low amount of crew means they cannot cover all the ground efficiently. Do NOT take antagonist action to Xenoarcheology, Lavaland or other off-station locations. Sometimes it's good to beat someone just into critical state without killing them, so they have at least a minimal chance of enjoying the round later.
+
 There can be exceptions to playing friendly with crew, but it should be done to make the narrative more interesting or for personal gain, like getting trust of a target or someone associated with your target. In the end, you're still an antagonistic force, not a friend.
 
 And lastly, remember: losing is fun. Don't take your defeats to heart, learn from them to further enchance your future traitorous activities.
