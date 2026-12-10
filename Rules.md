@@ -153,7 +153,7 @@ Notable examples of SOP neglect include, but are not limited to:
 
 5. A roboticist who makes combat mechs to respond to minor threats, leaving them unlocked and unsecured around the station.
 
-6. A miner who’s sole focus is clearly just fighting megafauna with no intent to gather resources for the station, and who perpetually leaves dangerous lavaland loot littered around the station.
+6. A miner whose sole focus is clearly just fighting megafauna with no intent to gather resources for the station, and who perpetually leaves dangerous lavaland loot littered around the station.
 
 7. A security officer who responds to any and all conflicts by whipping out a stun baton and beating the offended parties senseless before cuffing and dragging them to the brig and locking them inside without a headset and without setting a timer.
 

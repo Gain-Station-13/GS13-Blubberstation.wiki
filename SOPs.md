@@ -111,7 +111,7 @@ Extreme or repeated SOP breaches may result in jobbans.
    3. Heads of staff **must** assume acting captainship when a captain is not present.   
       1. When multiple heads of staff are present including the Head of Personnel, the Head of Personnel will assume acting captainship, followed by the Research Director. Please see the [succession](#succession) section below.  
       2. In the absence of both, heads of staff are expected to choose an acting captain from among themselves.
-   4. An acting captain is permitted to use the equipment from Captain's locker necessary to perform their duties for until their captainship must be yielded (For example the captain's headset to maintain a line of communication with all station departments)
+   4. An acting captain is permitted to use the equipment from the captain's locker necessary to perform their duties until their captainship must be yielded (For example the captain's headset to maintain a line of communication with all station departments)
 3. **The Captain’s Spare ID** must be used responsibly. It is not an all-access fun pass. It does not grant authority or rank. Most importantly, unless you are the captain, **it does not belong to you.**  
    1. Acquisition of **The Spare** should be done carefully so as not to cause destruction of the captain’s office or quarters.  
       1. If damage must be caused for any reason, it must be repaired as soon as it is reasonable to do so.  
@@ -149,7 +149,7 @@ GATO stations are occasionally staffed with less than an ideal number of crew an
   If you would like to do additional things within these departments, you are encouraged to get a full reassignment from the HOP, or to leave the station and rejoin it as a member of that department. If you are leaving a department which would be unstaffed, you can still request additional access to tend to that department as is necessary.
 
 ## Escalating Combat
-*Fighting and conflict can be at times inevitable but also beneficial to make scenes more interesting. In general, you should always aim to only ever attempt to escalate one stage at a time. Once the other party has reciprocated your attempts, you may then consider escalating further. As a note, just because you escalate doesn't stop the other party from immediately escalating further, so if you start insulting a person, be ready to get shoved; If you shove someone, be ready to get punched.*
+*Fighting and conflict can be at times inevitable but also beneficial to make scenes more interesting. In general, you should always aim to only ever attempt to escalate one stage at a time. Once the other party has reciprocated your attempts, you may then consider escalating further. As a note, just because you escalate doesn't stop the other party from immediately escalating further, so if you start insulting a person, be ready to get shoved; if you shove someone, be ready to get punched.*
 
 *If during the escalation any of the stages are skipped by the opponent, you can skip to the action that follows your opponent's*
 
@@ -159,7 +159,7 @@ The precursor to a good scrap is context. A character who is just constantly get
 
 -   As per the title, IC insults and arguments over matters relevant to your characters that might incite them to violence.
 -   Actions that could incite aggressive responses but may not necessarily be illegal or even aggressive.
--   For approved antags, this stage can be reached either by a station announcement of your intent to do villainy by an admin or by an IC declaration of your hostilities. Once the crew knows your evil no matter how they know, this stage is always hit.
+-   For approved antags, this stage can be reached either by a station announcement of your intent to do villainy by an admin or by an IC declaration of your hostilities. Once the crew knows you're evil, no matter how they know, this stage is always hit.
 
 ### Stage 2. Shoving
 
@@ -173,7 +173,7 @@ Next comes the dipping of our toes into violence. At this stage we are not yet e
 
 This is where actual fighting can start, and it has some prerequisites before you enter it:
 
-1.  As mentioned in the Insults stage, the other party should know why this fight is about to happen. You cannot go to this stage if the other party's first question is "Why?".
+1.  As mentioned in the Insults stage, the other party should know why this fight is about to happen. You cannot go to this stage if the other party's first question is "Why?"
 
 2.  The combat indicator, yours must be on as you prepare to enter this stage and if the other party does not turn it on as well you should not try to escalate. In fact if the other party doesn't throw on their combat indicator that might be a sign to ask in LOOC about how this RP is progressing and get reoriented.
     -  If you throw on your combat indicator and the other party doesnt BUT they start attacking you anyways, you are free to engage.
@@ -183,7 +183,7 @@ At this stage you are fighting but usually non-lethally. This can be with bare f
 
 ### Stage 4. Killing
 
-For non-antags fighting each other, the introduction of lethal force requires some warning, missing your shot or threatening the other party is a good start. For antags, this is just "no quarters" combat where your use of lethal force indicates no intent or expectation of mercy.
+For non-antags fighting each other, the introduction of lethal force requires some warning, missing your shot or threatening the other party is a good start. For antags, this is just "no quarter" combat where your use of lethal force indicates no intent or expectation of mercy.
 
 ## Service SOP
 
@@ -197,10 +197,10 @@ For non-antags fighting each other, the introduction of lethal force requires so
 4. You are still required to follow orders from command to ensure the safety and security of the crew and station.
 
 ### Stowaway
-**Notice:** *This role is not an antagonist role or a license to grief. While you may build in maintenance and make an abode of your own, **destruction of or altering** other departments or general parts of the station should be avoided. Theft of some items are acceptable, but **crucial game items** (Nuclear authentication disk, Captain’s Spare ID, Department door remotes) should **not be stolen**.*
+**Notice:** *This role is not an antagonist role or a license to grief. While you may build in maintenance and make an abode of your own, **destruction of or altering** other departments or general parts of the station should be avoided. Theft of some items is acceptable, but **crucial game items** (Nuclear authentication disk, Captain’s Spare ID, Department door remotes) should **not be stolen**.*
 
 1. You have no special responsibilities.  
-2. Avoid detection or being captured
+2. Avoid detection or being captured.
 3. As you are not technically a part of the crew, you are not expected to follow the chain of command.
 
 
@@ -212,9 +212,9 @@ For non-antags fighting each other, the introduction of lethal force requires so
 
 ### Barber
 
-1. Assist and provide the crew with your cosmetic expertise
-2. Provide your services to cut, trim, grow, dye, hair/facial hair/fur
-3. Administer massages to overworked employees and rub them down with oil
+1. Assist and provide the crew with your cosmetic expertise.
+2. Provide your services to cut, trim, grow, dye, hair/facial hair/fur.
+3. Administer massages to overworked employees and rub them down with oil.
 
 ### Curator
 
@@ -226,9 +226,9 @@ For non-antags fighting each other, the introduction of lethal force requires so
 
 1. You are responsible for serving drinks at the bar.  
 2. You reserve the right to refuse service to anyone, for any reason, and to remove them from the bar area by force.  
-3. You may use any means at your disposal, as a chef, to remove unauthorized crew from the bar area, provided they have been ordered to leave.  
+3. You may use any means at your disposal, as a bartender, to remove unauthorized crew from the bar area, provided they have been ordered to leave.  
 4. You are responsible for your shotgun.  
-5. In the absence of a chef, you are permitted the usage of their facilities to produce meals should you wish, with respect to the **cook SOP, as well as ensuring the tidiness of their workspace.**
+5. In the absence of a chef, you are permitted the usage of their facilities to produce meals should you wish, with respect to the **cook SOP**, as well as ensuring the tidiness of their workspace.
 
 ### Cook
 
@@ -258,9 +258,9 @@ For non-antags fighting each other, the introduction of lethal force requires so
 
 ### Psychologist
 
-1. Offer counsel to the crew seeking mental health support
+1. Offer counsel to crew seeking mental health support.
 2. Defuse disputes between crew. 
-3. Under your oath you are not to divulge private information or details about your patients sessions with other members of the crew.
+3. Under your oath you are not to divulge private information or details about your patients' sessions with other members of the crew.
 
 ### Chaplain
 
@@ -312,22 +312,19 @@ For non-antags fighting each other, the introduction of lethal force requires so
 ### Shaft Miner
 
 1. You are responsible for mining ores and depositing them into the ORM.  
-2. You are responsible for ensuring the station is provided with an adequate supply of minerals acceptable by the ORM (with the exception of Bluespace Crystals and Bananium):  
+2. You are responsible for ensuring the station is provided with an adequate supply of minerals acceptable by the ORM (with the exception of Bluespace Crystals and Bananium).  
 3. You are responsible for ensuring your own safety. Ensure your survival by bringing suitable equipment, carrying an active GPS, setting your suit sensors to “tracking beacon”, and making liberal use of mining points to acquire additional equipment to better improve your chances of survival.  
 4. You are responsible for the mishandling of lavaland loot by both yourself and other members of the crew.
 
 ### Bitrunner
 
-1. Link yourself into the netverse
-   - Retrieve loot from various domains
-2. Supply the station with the materials you obtained
-3. Aid the cargo department when needed
-
+1. You are responsible for sourcing materials for the department by linking into bitrunning domains and completing the challenges within, and depositing the materials into the ORM.
+2. You are expected to assist with general cargo duties such as accepting and delivering orders when not using a netpod, especially when the department is short staffed.
 
 ### Blacksmith
 1. Craft weapons, armors and other goods at the crew’s request and within reason. 
    - As you are able to craft some weapons, make sure to seek approval from the QM or captain to make and sell these.
-   - Most supply departments will require you to build your own smithing equipment (anvil, forge, forging workbench) ask your colleagues before building this in the middle of the cargo bay.
+   - Most supply departments will require you to build your own smithing equipment (anvil, forge, forging workbench.) Ask your colleagues before building this in the middle of the cargo bay.
    - Your forge can be upgraded, ask your shaft miner to get you the means to do so.
 2. Perform other cargo duties as needed, such as getting crew their orders processed and delivered.
 
@@ -335,13 +332,13 @@ For non-antags fighting each other, the introduction of lethal force requires so
 
 1. You are responsible for managing all aspects of the supply department, including all roles listed above.  
 2. You are expected to have broad knowledge of **every role listed above** and to be able to fulfill SOP for **ONLY CARGO TECHNICIANS** as needed.  
-   - As a member of command, **you are not permitted to leave the station** except for extreme circumstances, and hence you are not able to fulfill the duties of a Shaft Miner. You are, however, still expected to be familiar with **Shaft Miner SOP**.  
-3. In the absence of a Shaft Miner, you may request and recruit assistance from other members of the crew regardless of department.  
+   - As a member of command, **you are not permitted to leave the station** except for extreme circumstances, and hence you are not able to fulfill the duties of a shaft miner. You are, however, still expected to be familiar with **Shaft Miner SOP**.  
+3. In the absence of a shaft miner, you may request and recruit assistance from other members of the crew regardless of department.  
    - Ideally, those recruited to assist in material acquisition in the absence of a shaft miner should source their ores from the Xenoarchaeology area to avoid the hazards of lavaland proper.
 
 ## Engineering SOP
 
-*Engineers are the backbone of every station, ensuring that the station stays powered, livable, and functional. As an engineer, you are the glue that holds the station together– sometimes literally. You are also the most likely of any crewmember to cause a catastrophic early death for the station and her inhabitants.* 
+*Engineers are the backbone of every station, ensuring that the station stays powered, livable, and functional. As an engineer, you are the glue that holds the station together – sometimes literally. You are also the most likely of any crewmember to cause a catastrophic early death for the station and her inhabitants.* 
 
 ### Station Engineer
 
@@ -350,7 +347,7 @@ For non-antags fighting each other, the introduction of lethal force requires so
 3. If you are unable to operate the provided engine for whatever reason, solars must be set up at the bare minimum.  
 4. You are responsible for monitoring the station power and promptly responding to outages as they are discovered or reported.  
 5. You are responsible for the containment and repair of hull breaches.  
-6. In the case that you are unable to access areas which have sustained a breach, or otherwise require immediate attention, you are permitted to break into and enter into other departments to repair the damage..  
+6. In the case that you are unable to access areas which have sustained a breach, or otherwise require immediate attention, you are permitted to break into and enter into other departments to repair the damage.  
 7. Ancillary engines, remodeling, etc, should only be done once the station’s power needs and integrity have been addressed.  
 8. Be prepared to take on the **SOP for an atmospheric technician** if an atmospheric technician is not present.
 
@@ -371,7 +368,7 @@ For non-antags fighting each other, the introduction of lethal force requires so
 
 1. You are responsible for managing all aspects of the engineering department, including all roles listed above.  
 2. You are the engine czar, the engine will be run as you dictate it.  
-3. Protect Polly from those who would do her harm.  
+3. Protect Poly from those who would do her harm.  
 4. You are expected to have broad knowledge of **every role listed above** and to be able to fulfill SOP for each one as needed.  
 5. You are expected to teach new and existing engineering personnel as needed and requested.  
 6. Refer to [Command SOP](#command-sop) for a broader list of duties as a member of command.
@@ -391,10 +388,10 @@ For non-antags fighting each other, the introduction of lethal force requires so
 
 ### Paramedic
 
-1. You are responsible for keeping track of crew vitals and listening to the radio for distress calls and then you are expected to rescue those crew in case of injury or death.
-2. Having suit sensors on helps you keep track of vitals and locations in case of emergency and as such should remind crew to max their sensors. 
+1. You are responsible for keeping track of crew vitals and listening to the radio for distress calls. You are expected to rescue crew in case of injury or death.
+2. Having suit sensors on helps you keep track of vitals and locations in case of emergency and as such you should remind crew to max their sensors. 
 3. You are expected to bring injured or dead crew to medbay in a safe manner that does not harm the bodies further; i.e. keep formaldehyde ready and always carry a roller bed.
-4. Perform basic first aid on crew members and help medical doctors by bringing injured critically wounded crew in a stable condition if possible and as long as it is not a critical issue that a proper medical doctor should be treating instead.
+4. Perform basic first aid on crew members and help medical doctors by bringing critically wounded crew in a stable condition if possible, as long as it is not a critical issue that a proper medical doctor should be treating instead.
 
 
 ### Chemist
@@ -418,11 +415,10 @@ For non-antags fighting each other, the introduction of lethal force requires so
 
 ### Coroner
 
-1. Perform autopsies on the dead
-   - Preferably the unrevivable
-2. Report the cause of death to medical and security
-3. Grow new organs from the deceased
-4. Perform the Dissections listed in your Operating Computer.
+1. Perform autopsies on the dead, preferably the unrevivable.
+2. Report the cause of death to medical and security.
+3. Grow new organs from the deceased.
+4. Perform the dissections listed in your operating computer.
 
 
 ### Chief Medical Officer (CMO)
@@ -456,13 +452,13 @@ For non-antags fighting each other, the introduction of lethal force requires so
 
 ### Roboticist
 
-1. You are responsible for the construction and maintenance of mechs and shells for cyborgs and AI.   
+1. You are responsible for the construction and maintenance of mechs and shells for cyborgs and AI.  
 2. You are responsible for the maintenance of all non-biological crew members such as IPCs and Synthlizards.  
-3. You are responsible for ensuring cyborgs and AI’s laws are correctly set and maintained, and that cyborgs are slaved to the station’s AI.  
+3. You are responsible for ensuring cyborgs and the AI’s laws are correctly set and maintained, and that cyborgs are slaved to the station’s AI.  
 4. You are responsible for keeping track of **all** constructed mechs, as well as ensuring they are properly secured.  
 5. Refrain from constructing combat mechs unless directed to by the Head of Security or Captain.  
 6. You are responsible for the construction and distribution of MODsuits to crew who have a valid reason to request one.  
-7. You are responsible for ensuring that MODsuits and Mechs created by you are not misused, even after they have changed hands to other departments or crew.   
+7. You are responsible for ensuring that MODsuits and mechs created by you are not misused, even after they have changed hands to other departments or crew.  
 8. Be prepared to take on the **SOP for a scientist** if a scientist is not present.
 
 ### Research Director
@@ -491,9 +487,9 @@ For non-antags fighting each other, the introduction of lethal force requires so
 2. Except in cases of violent offenders, you are required to at least broadly cite what space law has been violated before initiating an arrest.  
    - A more specific citation should be provided on imprisonment and logged in their security file.  
 3. You are responsible for protecting GATO assets and crew from harm from both inside and outside forces.  
-4. "Equip yourself appropriately according to the current situation and alert level. By default, you are permitted to carry a disabler, flash, flashbang, stun baton, and pepper spray. See Alert Levels and Emergencies for more details." 
+4. Equip yourself appropriately according to the current situation and alert level. By default, you are permitted to carry a disabler, flash, flashbang, stun baton, and pepper spray. See Alert Levels and Emergencies for more details.
 5. Weapons must remain holstered unless escalation demands they be drawn.
-6. Patrol the station to make sure that crew is not at risk 
+6. Patrol the station to make sure that crew is not at risk.
 7. You are responsible for exercising reasonable force proportionate to the incident.
    - Refer to the **[Security Policies](https://github.com/Gain-Station-13/GS13-Blubberstation/wiki/Security_Policies#procedures)** on how to proceed with resolving incidents.
    - Detain criminals, collect fines, and administer ‘corrective behavior’.
@@ -508,12 +504,12 @@ For non-antags fighting each other, the introduction of lethal force requires so
 4. You are responsible for ensuring the reasonable and humane treatment of prisoners, as well as ensuring the timely release of those temporarily imprisoned.  
 5. You are responsible for conducting thorough searches of every prisoner’s belongings, including pockets, PDA slots, coat pockets, suit storage, etc.  
 6. Suspects of capital crimes are entitled to a trial upon request, provided a lawyer and the HOP or another head of staff are available.
-7. Make sure to the armory is properly stocked.
+7. Make sure that the armory is properly stocked.
 8. Ensure officers have sufficient and appropriate gear for the task at hand.
 
 ### Corrections Officer
 1. Keep prisoners in line, watch over them and make sure they aren’t being threats to each other or themselves.
-2. Fulfill any reasonable requests prisoners may make. Do keep in mind though you are under no obligation to accept them unless approved by superior.
+2. Fulfill any reasonable requests prisoners may make. Do keep in mind though you are under no obligation to accept them unless approved by a superior.
 3. Help in processing new criminals so they can acclimate to perma, keeping company to prisoners can make a difference.
 4. Evaluate and help process prisoners for parole if requested and approved.
 5. Make sure to guard the brig and perma, help the HoS and Warden with anything they may need.	
@@ -529,7 +525,7 @@ For non-antags fighting each other, the introduction of lethal force requires so
 
 ### Security Medic
 
-1. You are responsible for the health of prisoners and personnel, as well as monitoring it.
+1. You are responsible for the health of prisoners and security personnel, as well as monitoring it.
 2. Make sure to follow [medical doctor's SoP](#medical-doctor), monitoring whole crew is not needed besides for security and prisoners.
 3. Make sure to follow the [security SoP](#security-sop) in regards to escalations, use of weapons/force etc.
 4. You may join the security team during patrols, responses, etc, assuming providing medical aid on the go is needed.
@@ -544,26 +540,26 @@ For non-antags fighting each other, the introduction of lethal force requires so
 5. Determine the correct amount of force needed for situations.
 6. Inform the Captain and command of current security issues so that the station may raise or lower to the appropriate alert level.
 7. Maintain contact and communication with other command members, specifically with regards to any developing situation in their departments.
-8. Be on stand-by for if you’re needed as a negotiator between departments for developed situations. Remember that maintaining peace is the priority above all-else.
+8. Be on stand-by for if you’re needed as a negotiator between departments for developed situations. Remember that maintaining peace is the priority above all else.
 9. Refer to [Command SOP](#command-sop) for a broader list of duties as a member of command.
 
 ### Departmental Guards
-The SoPs apply to the following roles:
+These SOPs apply to the following roles:
 - **Engineering Guard**
 - **Orderly**
 - **Science Guard**
 - **Customs Agent**
 - **Bouncer**
 
-Security officers with prefered departments identified by an ID card and armband should follow the [Security Officer SOP](#security-officer) with department preference being merely a suggestion to which the guard should maintain peace near, while not being locked to a specific department like for example: Orderly to Medical.
+Security officers with preferred departments identified by an ID card and armband should follow the [Security Officer SOP](#security-officer). Department preference is merely a suggestion to which area the guard should maintain peace near, not being locked to a specific department in the way departmental guards are, for example: Orderly to Medical.
 
-1. You are responsible for keeping the assigned area safe and it’s employees in good health.
+1. You are responsible for keeping the assigned area safe and its employees in good health.
 2. You answer to the head of your respective department. If the head is not present, you respond to HoS/Captain/Acting Captain.
 3. Remove or detain trespassers and disruptive individuals from the department.
 4. Respond to calls from your respective head or department members.
 5. Act in your department's stead to press charges against people threatening the productivity and safety of said department.
 6. Only in the case of an emergency, use limited knowledge to aid the department (You are not to replace department members, but assist them on a basic level to keep the department running).
-7. You may join the security team during patrols, responses, etc, under the permission of your department head, if your department does not have one, permission may be granted by Captain/Acting captain.
+7. You may join the security team during patrols, responses, etc, under the permission of your department head. If your department does not have one, permission may be granted by Captain/Acting captain.
 8. Follow the security officer SOP in regards to escalations, use of weapons/force, etc.
 
 ### Prisoner
@@ -574,7 +570,7 @@ Security officers with prefered departments identified by an ID card and armband
    - If playing as a prisoner off the bat, it is encouraged to have a security note detailing what crime you were sentenced for.  
 2. Your punishment for this crime will vary depending upon the severity, but can range from permanent imprisonment to exile or even death.  
 3. You are permitted to make requests for accommodations, visitations, and even legal counsel permitting that a lawyer is available to represent you.  
-   - The Warden is not obligated to fulfil these requests.  
+   - The Warden is not obligated to fulfill these requests.  
 4. You are encouraged to maintain good behavior and earn your freedom through reform, serving your sentence, and backbreaking labor in the mines.  
 5. Prisoners making escape attempts will be handled by officers in accordance to the threat they pose based on the severity of their initial crimes and violent actions toward officers in their escape attempt. As an example:  
    - A prisoner who escapes and slips out unnoticed without causing harm or stealing weapons will be pursued with non-lethal force.  
@@ -605,26 +601,26 @@ Chain of command also does not mean you must act without regards to necessity. I
 ## Command SOP
 
 ### Blueshield
-1. You are responsible for the safety of command members and CC staff
+1. You are responsible for the safety of command members and CC staff.
 2. Refer to [Security SOP](#security-sop) when the time comes for apprehension.
 3. You may decide to coordinate with Security forces in investigations if there is evidence of a threat against Command personnel, but this should not deviate you from your physical vanguard. 
-4. You are not considered as part of security
+4. You are not considered a member of Security.
 
 
 ### GATO (NanoTrasen) Consultant
 **Notice:** *Your job is to represent the goals and values of GATO. This role does not give you authority over any of the station's command roles or security personnel.*
 
-1. Observe crew and command actions, be sure they are aligned with space law, in the interest of the GATO corporation and with Standard operating procedures. You are not to correct or confront anyone seen violating these, but to report on them to central command.
-   - Be sure your reports are concise, they should include your signature and stamp.
+1. Observe crew and command actions, be sure they are aligned with space law, in the interest of the GATO corporation and with standard operating procedures. You are not to correct or confront anyone seen violating these, but to report on them to Central Command.
+   - Be sure your reports are concise, and always include your signature and stamp on faxes.
 2. Report any notable events (Antagonistic action, destruction to the station) to Central Command.
 3. Resolve any internal affairs if no lawyer is present.
-4.  You may be requested as an impartial mediator in trials serving as legal counsel and defence for accused crew.
+4. You may be requested as an impartial mediator in trials serving as legal counsel and defence for accused crew.
 
 
 ### Bridge Assistant
 
 1. Assist the (acting) captain in their duties.
-2. Maintain the bridge
+2. Maintain the bridge.
 3. Man the consoles to monitor the station.
 4. Ensure that unauthorized crew do not enter the bridge.
    - You are not security, you should not be pursuing people who are outside the bridge.
@@ -633,12 +629,12 @@ Chain of command also does not mean you must act without regards to necessity. I
 ### Head of Staff
 
 1. You are responsible and accountable for the actions of your department and those employed therein.  
-2. You are expected to remain on station, and not to leave the vicinity of the station except in an emergency situation. You are expected to remain on station, and may only leave as it is deemed absolutely necessary.   
+2. You are expected to remain on station, and not to leave the vicinity of the station except when it is deemed absolutely necessary in an emergency situation.  
 3. You may not give orders or “pull rank” on those employed in other departments.  
    - Exceptions to this may be made in emergency situations, where other heads of staff are absent or unable to give direction to their own departments.  
 4. You are expected to be broadly knowledgeable on all aspects of your department and its operation. As the head of your department, you will largely be looked to for guidance and support by your junior and senior staff alike, and will be expected to pick up the slack in emergency situations to keep things running smoothly.
-5. Try to not actively talk down about your employers (GATO), don't harass crew members needlessly, and don't berate other deparments unless you're certain of something. Remain professional and courterous, avoid excessive use of loud mode unless it is required for crew coordination.
-6. characters who are intentionally silly, rebellious, scatterbrained or disorganised make for very poor heads of staff.
+5. Try to not actively talk down about your employers (GATO), don't harass crew members needlessly, and don't berate other departments unless you're certain of something. Remain professional and courteous. Avoid excessive use of your headset's loud mode unless it is required for crew coordination.
+6. Characters who are intentionally silly, rebellious, scatterbrained or disorganised make for very poor heads of staff.
 7. You are expected to maintain the decorum of your rank.
 
 ### Captain
@@ -648,7 +644,7 @@ Chain of command also does not mean you must act without regards to necessity. I
 3. You are responsible for managing heads of staff, and may promote crew (as appropriate) to the position of department head at your discretion.  
    - Note that you should only do this if a head of staff for a department is not present, and a capable and willing member of that department is willing to take the promotion.  
    - You are also able to demote heads of staff at your discretion.  
-4. You are responsible for securing the Nuclear Authentication Disk (NAD)  
+4. You are responsible for securing the Nuclear Authentication Disk (NAD).  
 5. You are responsible and accountable for the actions of your heads of staff.  
 6. You are expected to adhere to the chain of command, and only exercise your authority outside of it where absolutely necessary.  
 7. You are expected to be broadly knowledgeable on all aspects of the station and its operation. As the leader of the station and its crew, you will largely be looked to for guidance and support, especially in emergency situations.  
@@ -668,22 +664,22 @@ Captain ➡ Head of Personnel ➡ Research Director ➡ Chief Medical Officer �
 
 ### Code Green
 
-+ All Clear Standard operating levels.  
++ All clear; standard operating levels.  
 + No immediate or clear threat to the station.  
 
 1. All departments may carry out work as normal.  
 2. Suit sensors are not required to be on.  
-3. Weapons worn by security are to be hidden except when in the case of an emergency.  
+3. Weapons worn by security are to be hidden except in the case of an emergency.  
 4. Crew members may freely walk in the hallways.  
 5. AI/Cyborgs have no need to bolt down any secure areas.  
-6. Handguns are permitted for officers to carry within their inventory; however, rifles, shotguns or otherwise are not.
+6. Handguns are permitted for officers to carry within their inventory; however, rifles, shotguns or other heavy weapons are not.
 7. Officers may request rifles, shotguns, and other weapons, though they need to be stored safely in their personal storage locker or kept under concealed carry (do not flex your rifles on green shift).
 8. Security must have explicit permission from the relevant head before entering a department unless it involves immediate threats to health and safety (e.g. entering a department to rescue downed crewmates).
 9. Security can take breaks at will, though it is advised that you let others know via radio.
-10. Crew may not be searched unless caught engaging in crime or if there is a probable cause (evidence, facts and circumstances which would lead a cautious person to believe a crime is in progress, is about to committed, or has been committed).
+10. Crew may not be searched unless caught engaging in crime or if there is probable cause (evidence, facts and circumstances which would lead a cautious person to believe a crime is in progress, is about to committed, or has been committed).
 11. Arrests or corrective actions within departments for crimes 2xx and below require first contacting the head of the department (if the head is unavailable or dept head is lacking, contact a lawyer, HoP, CC representative or acting captain).
 12. The Warden may carry a long gun/primary weapon only while inside the brig or prison.
-13. Security may request mechs, excluding phason, but not use them.
+13. Security may request mechs, excluding the Phazon, but not use them. They must be kept in the security wing outside of Code Amber or above.
 
 ### Code Blue
 
@@ -701,14 +697,14 @@ Captain ➡ Head of Personnel ➡ Research Director ➡ Chief Medical Officer �
 ### Code Amber
 
 + Occurs during confirmed active 3xx crimes or situations.
-+ Otherwise: confirmed active hostiles on the station, no recorded 1. bombings, ongoing large scale sabotage, confirmed theft of a high-risk item.
++ Otherwise: confirmed active hostiles on the station, bombings, ongoing large scale sabotage, confirmed theft of a high-risk item.
 
 1. Security may be equipped with lethal primaries.
 2. Riot and Bulletproof gear may be handed out depending on threat.
 3. Mechs can be used by security.
 4. The HoS and Warden may distribute additional gear as needed.
 5. Security is authorized to do random searches and grid searches. When entering a department, inform the head of your entry.
-6. You are expected to drop all personal activity and return to active duty.
+6. Crew are expected to drop all personal activity and return to active duty.
 
    
 ### Code Red
@@ -726,18 +722,19 @@ Captain ➡ Head of Personnel ➡ Research Director ➡ Chief Medical Officer �
 
 ### Code Delta
 
-1. Imminent Destruction  
-2. The station's self destruct mechanism has been engaged due to overwhelming threat to the station.  
-3. Martial Law is in effect.  
-4. Suit sensors are to be turned fully on at all times.  
-5. All orders from Heads of Staff and Security must be followed, any disobedience is punishable by death.  
-6. All crew members are to evacuate immediately, if possible.
++ Imminent destruction of the station.  
+
+1. The station's self destruct mechanism has been engaged due to overwhelming threat to the station.  
+2. Martial Law is in effect.  
+3. Suit sensors are to be turned fully on at all times.  
+4. All orders from Heads of Staff and Security must be followed, any disobedience is punishable by death.  
+5. All crew members are to evacuate immediately, if possible.
 
 ## Emergencies
 
 ### Evacuation or Transfer  
 
-1. In case of a crew transfer or due to an emergency, a shuttle can be called to transport personnel back to Central Command through the shuttle or escape pods located on the station.  
+1. In case of a crew transfer or due to an emergency, a shuttle can be called to transport personnel back to Central Command via the shuttle or escape pods located on the station.  
 2. All personnel are required to assist with reaching the shuttle or pods.  
 3. All crew should be brought on board regardless of their consciousness.  
 4. Prisoners are to be brought to the secure area of the escape shuttle, except for prisoners who pose a severe threat.  
@@ -753,9 +750,9 @@ Captain ➡ Head of Personnel ➡ Research Director ➡ Chief Medical Officer �
 
 ### Viral Outbreak
 
-1. If severe viral strain is on board the station, the Chief Medical Officer is required to quarantine infected parts of the station with the help of security.  
+1. If a severe viral strain is on board the station, the Chief Medical Officer is required to quarantine infected parts of the station with the help of security.  
 2. All infected crew are to be isolated in Virology or Medbay.  
-3. Sterile masks/Internals and gloves are mandatory for medical personnel and recommended for crew.  
+3. Sterile masks/internals and gloves are mandatory for medical personnel and recommended for crew.  
 4. Quarantine must be maintained until the outbreak is contained and resolved.  
 5. If the Emergency Shuttle is called, medical and security are to ensure no infected crew board the shuttle.
 
@@ -767,7 +764,7 @@ Captain ➡ Head of Personnel ➡ Research Director ➡ Chief Medical Officer �
 
 ## Sample Crew Responses
 
-The following is some example responses the crew might have to certain antagonistic forces, these are by no means the only responses but are good for figuring out how you should respond to an antagonist
+The following are some example responses the crew might have to certain antagonistic forces, these are by no means the only responses but are good for figuring out how you should respond to an antagonist:
 
 ### Deprogram
 
@@ -775,7 +772,7 @@ The following is some example responses the crew might have to certain antagonis
 
 - **Servants of Vampiric Powers** - If a member of the crew is suspected to be a servant of the midnight aristocracy, they are to be detained for a short period and installed with standard mind-shielding. If during their detention they show no signs of being a member of the midnight aristocracy they are to be released to resume their work as crew.
 
-- **Worshippers of Anomalous Entities** - If a member of the crew is suspected of worshiping strange creatures they are to be beaten and installed with standard mind-shielding and made to half a glass of holy water. After which they are to be released to resume their work as crew.
+- **Worshipers of Anomalous Entities** - If a member of the crew is suspected of worshiping strange creatures they are to be beaten, installed with standard mind-shielding and made to drink a glass of holy water, after which they are to be released to resume their work as crew.
 
 ### Detain
 
@@ -783,7 +780,7 @@ The following is some example responses the crew might have to certain antagonis
 
 ### Destroy
 
-- **Vampiric Powers** - If a member of the crew is suspected to be a member of the midnight aristocracy, protocol dictates that the suspect must be held captive until either: A) a member of medical confirms them to be a walking corpse; B) a member of security or command witnesses the use of supernatural powers; C) an expert in the matters of the undead confirms the suspicion. Once their vampiric nature is confirmed, death by Incineration is permitted and expected.
+- **Vampiric Powers** - If a member of the crew is suspected to be a member of the midnight aristocracy, protocol dictates that the suspect must be held captive until either: A) a member of medical confirms them to be a walking corpse; B) a member of security or command witnesses the use of supernatural powers; C) an expert in the matters of the undead confirms the suspicion. Once their vampiric nature is confirmed, death by incineration is permitted and expected.
 
 - **Level 5 Bio Hazard Blobs** - Not to be confused with our crew, these biohazards are to be terminated by any means the crew and command deem necessary.
 
@@ -791,7 +788,7 @@ The following is some example responses the crew might have to certain antagonis
 
 ---
 
-➡ [Next (Conclusion And Acknowledgements)](https://github.com/Gain-Station-13/GS13-Blubberstation/wiki/Conclusion_Acknowledgement)
+➡ [Next (Conclusion And Acknowledgements)](https://github.com/Gain-Station-13/GS13-Blubberstation/wiki/Conclusions-and-Acknowledgements)
 
 ⬅ [Previous (Guidelines)](https://github.com/Gain-Station-13/GS13-Blubberstation/wiki/Guidelines)
 

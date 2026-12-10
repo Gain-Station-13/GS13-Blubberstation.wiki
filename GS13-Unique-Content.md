@@ -170,17 +170,17 @@ By exercising on gym equipment. Muscles are obtained faster when the player has 
 
 ## Weight scales
 
-Craftable scales which can be used to check the players weight, fatness values, types of current fatness, muscle values and weight/muscle gain/loss speeds. There are 3 types of scales available: a simple, breakable weighing scale, a larger and unbreakable plasteel scale, and a more advanced HEF-T scale.
+Craftable scales which can be used to check the player's weight, fatness values, types of current fatness, muscle values and weight/muscle gain/loss speeds. There are 3 types of scales available: a simple, breakable weighing scale, a larger and unbreakable plasteel scale, and a more advanced HEF-T scale.
 
 The simple scale can be crafted from 3 iron sheets in hand, and it simply displays the players weight information. It can also be found in various places across the station, most notably medbay. It will break when the person stepping on it exceeds 1000 lbs.
 
 The plasteel scale can be crafted from 3 plasteel sheets in hand. It takes up 2 tiles, both of which can be used to track the targets weight. It will not break no matter the weight of the person standing on it.
 
-The HEF-T scale is a machine that must be crafted from a machine frame and a circuitboard. It only differs from the default stage by saying flavor messages and changing its icon depending on the weight of the person that stands on it.It will not break no matter the weight of the person standing on it.
+The HEF-T scale is a machine that must be crafted from a machine frame and a circuitboard. It only differs from the default scales by saying flavor messages and changing its icon depending on the weight of the person that stands on it. It will not break no matter the weight of the person standing on it.
 
 ## Weight analyzer
 
-A handheld device that can measure someones weight in the same way a normal scale would. Can be obtained from any protolathe after the "Biological Scan" techweb node is researched.
+A handheld device that can measure someone's weight in the same way a normal scale would. Can be obtained from any protolathe after the "Biological Scan" techweb node is researched.
 
 ## GATO Corp reskin
 
@@ -192,25 +192,25 @@ These changes are also reflected by small flavoring like items, vendors, posters
 
 Anywhere, mostly on stations.
 
-Lore: [GATO Industrial Complex](https://github.com/Gain-Station-13/GS13-Blubberstation/wiki/GATO-Lore)
+Lore: [GATO Industrial Concern](https://github.com/Gain-Station-13/GS13-Blubberstation/wiki/GATO-Lore)
 
 ## Calorite material + buildable calorite objects
 
-Calorite is a valuable and rare material that is capable of rapidly increasing a character's fatness, usually via contact. It usually takes the form of a colorful orange ore. It's also an important material when crafting items such as Fatorays, AL-T-Rays or other objects from Nutri-Tech research node.
+Calorite is a valuable and rare material that is capable of rapidly increasing a character's fatness, usually via contact. It usually takes the form of a colorful orange ore. It's also an important material when crafting items such as Fatorays, AL-T-Rays or other objects from Nutri-Tech research nodes.
 
 **How can the content be obtained?**
 
-Can be mined in Lavaland locations. It is also obtainable from the crystallizers [lipoifium formation](#crystallizers-lipoifium-solidification)
+Can be mined in Lavaland locations. It is also obtainable from the crystallizer's [lipoifium formation](#crystallizers-lipoifium-solidification).
 
 When smelted calorite sheets are used in hand, they can also be used to make various items, such as floors, doors or statues. Can also be used to make walls.
 
 ## NutriTech Weapons / NutriTech Tools Node
 
-Nutri-Tech research nodes are Science nodes that allow items such as fatorays, al-t-rays and similar to be crafted via appropriate protolathes.
+Nutri-Tech research nodes are Science nodes that allow items such as fatorays, AL-T-Rays and similar to be crafted via appropriate protolathes.
 
 **How can the content be obtained?**
 
-To unlock a NutriTech node, a "raygun scrap" item must be found, then put into Destructive Analyzer. The scrap must be destroyed to be analyzed, afterwards the tech should pop up in research screen.
+To unlock a NutriTech node, a "raygun scrap" item must be found, then put into the Destructive Analyzer. The scrap must be destroyed to be analyzed, afterwards the tech should pop up in research screen.
 
 Raygun scraps can be found in maintenance loot or various other locations in lavaland or space.
 
@@ -218,11 +218,11 @@ Raygun scraps can be found in maintenance loot or various other locations in lav
 
 ### Fatoray Pistol / Fatoray Cannon
 
-Fatoray weapons utilize laser lens made with calorite to fire projectiles that fatten anyone hit by them.
+Fatoray weapons utilize a laser lens made with calorite to fire projectiles that fatten anyone hit by them.
 
-Fatoray projectiles can also be reflected by eflectors or titanium walls.
+Fatoray projectiles can also be reflected by reflectors or titanium walls.
 
-Can be made in protolathe after unlocking NutriTech Weapons node, while stronger (black-colored) fatoray variants are also obtainable via ghost roles, some lavaland / space ruins, or lavaland tendril loot.
+Can be made in protolathes after unlocking NutriTech Weapons node, while stronger (black-colored) fatoray variants are also obtainable via ghost roles, some lavaland / space ruins, or lavaland tendril loot.
 
 ### AL-T-Ray
 
@@ -238,15 +238,15 @@ Reverses the weight loss rate of the target upon each hit, IE. 50% weight loss r
 
 ### The Caloray
 
-A repurposed beam medigun, this weapon has a fattening and thinning mode. Upon firing on a target, it creates a beam to the target that either fattens them up or makes them thinner, depending on the mode. It uses an internal power cell to operate: on fattening mode, the cell is used up. On thinning mode, the cell is being recharged. Can be made in protolathe after unlocking NutriTech Weapons node.
+A repurposed beam medigun, this weapon has a fattening and thinning mode. Upon firing on a target, it creates a beam to the target that either fattens them up or makes them thinner, depending on the mode. It uses an internal power cell to operate: on fattening mode, the cell is used up. On thinning mode, the cell is recharged. Can be made in protolathe after unlocking NutriTech Weapons node.
 
 ### Calorite Whip
 
-A curators whip, which disarms their target as well as fattens them up. Can be obtained from various Xenoarch and calorite related ruins, tendril chests, traitor uplink or OPFOR store.
+A curator's whip, which disarms their target as well as fattens them up. Can be obtained from various Xenoarch and calorite related ruins, tendril chests, traitor uplink or OPFOR store.
 
 ### Galbanic Whip
 
-A curators whip, which disarms their target as well as causes them to gain perma weight. Can be obtained from various Xenoarch and calorite related ruins, tendril chests, traitor uplink or OPFOR store.
+A curator's whip, which disarms their target as well as causes them to gain perma weight. Can be obtained from various Xenoarch and calorite related ruins, tendril chests, traitor uplink or OPFOR store.
 
 ### Calorite hammer
 
@@ -275,7 +275,7 @@ Can be created by mixing:
 
 ### Galbanic Compound
 
-Chemical that increases players fatness even faster than lipoifier, while also causing them to obtain perma fatness.
+Chemical that increases players' fatness even faster than lipoifier, while also causing them to obtain perma fatness.
 
 Can be created by mixing:
 
@@ -287,7 +287,7 @@ The reaction occurs above 700 kelvin, and explodes at 755 kelvin. Maximum reacti
 
 ### Macerinic Solution
 
-A chemical that rapidly reduces players weight, and one of few objects capable of removing perma fatness. Does not poison the player when used at 0 fatness.
+A chemical that rapidly reduces players' weight, and one of the few objects capable of removing perma fatness. Does not poison the player when used at 0 fatness.
 
 Can be created by mixing:
 
@@ -308,8 +308,6 @@ Can be obtained by grinding or consuming calorite.
 Causes the player character's speech to become much harder to 
 understand by making it seem as if they're belching. The belch
 speech slowly disappears over time.
-
-[CURRENTLY DOES NOT WORK]
 
 Can be created by mixing:
 
@@ -345,11 +343,11 @@ Recipe:
 - 1u Granibitaluri
 - 1u Corn Oil
 
-### Drinks: Oily Oaf, Glyphid Slammer, Belly Bloats, Snakebite, Blobby Marry, Fruit Tea, Heavy Cafe.
+### Drinks: Oily Oaf, Glyphid Slammer, Belly Bloats, Snakebite, Blobby Marry, Fruit Tea, Heavy Cafe
 
 Special drinks that can be made by a bartender. Most of them have very high nutritional value.
 
-The recipes are found inside "Blubbery Bartender" data pad, which is found inside the bartender's closet, or in maintenance (data pad may be currently broken).
+The recipes are found inside the "Blubbery Bartender" data pad, which is found inside the bartender's closet, or in maintenance (data pad may be currently broken).
 
 ### Starshine drinks
 
@@ -369,7 +367,7 @@ A long lasting effect that persists between rounds, micro calorite poisoning slo
 
 Effects and thresholds:
 
-- Above 0.1%: Increases weight gain and decreases weight lose rate, while also increasing hunger.
+- Above 0.1%: Increases weight gain and decreases weight loss rate, while also increasing hunger.
 - Above 30%: Players stomach periodically gurgles on its own.
 - Above 40%: If the player character had the fat aversion quirk, it is removed for the duration of the round.
 - Above 50%: Provides a mood debuff to the player whenever they aren't at very high nutrition values.
@@ -438,7 +436,7 @@ Two belts capable of hiding a character's fatness, as long as it's worn.
 
 ### Bluespace Belt
 
-The normal bluespace belt, when worn, will always reduce all of character's normal fatness to 0. As soon as it's removed, the old weight returns to where it was at. Amount of weight hidden by the belt is adjustable. The belt cannot hide permanent weight.
+The normal bluespace belt, when worn, will always reduce all of a character's normal fatness to 0. As soon as it's removed, the old weight returns to where it was at. Amount of weight hidden by the belt is adjustable. The belt cannot hide permanent weight.
 
 ### Primitive Bluespace Belt
 
@@ -450,7 +448,7 @@ The regular BS belt can be made by a protolathe after unlocking NutriTech Tools 
 
 ## Modular clothing
 
-Certain pieces of clothing are capable of adjusting their appearance based on their users weight.
+Certain pieces of clothing are capable of adjusting their appearance based on their user's weight.
 
 Modular clothing can be recognized by "(Modular)" at the end of their names.
 
@@ -490,7 +488,7 @@ When a weight threshold is met, your character will obtain the `nearsighted` tra
 
 #### Lowered FOV
 
-When a weight threshold is met, your characters FOV will be reduced. This mechanic has 2 thresholds, and reaching the second one will reduce the FOV further.
+When a weight threshold is met, your character's FOV will be reduced. This mechanic has 2 thresholds, and reaching the second one will reduce the FOV further.
 
 #### Hidden face
 
@@ -542,7 +540,7 @@ When a weight threshold is met, your character has a chance to get stuck in any 
 
 #### Lisping
 
-When a weight threshold is met, your characters speech becomes harder to understand.
+When a weight threshold is met, your character's speech becomes harder to understand.
 
 #### Waddling
 
@@ -550,11 +548,15 @@ When a weight threshold is met, your character starts waddling.
 
 #### Stomping
 
-When a weight threshold is met, your characters step sound becomes heavier.
+When a weight threshold is met, your character's step sound becomes heavier.
+
+#### Thick fingers
+
+When a weight threshold is met, your character becomes able to use certain types of item, mainly guns.
 
 ## Feeding and milking machines
 
-There are 2 types of feeding machines and one custom type of milking machines.
+There are 2 types of feeding machines and one custom type of milking machine.
 
 #### Feeding tube
 
@@ -570,7 +572,7 @@ A machine that when connected to someone, will drain the produce created by thei
 
 ## Milking mechanics
 
-Players can have their breasts lactate, and they are given the option to select the reagent they want their breasts to produce. In the interaction menu, players are then able to drink the breast produce from other players, themselves, as well as feed other players.
+Players can have their breasts lactate, and they are given the option to select the reagent they want their breasts to produce. In the interaction menu, players are then able to drink the breast produce from other players themselves, as well as feed other players.
 
 ## Viruses
 
@@ -592,7 +594,7 @@ At 999u of juice, the infected person will gain the Permaberry trait.
 
 Can be made in virology as a level 7 symptom. 
 
-Level 7 symptoms are developed with decaying uranium gel (1u virus food + 1u uranium),  which make a virus develop either level 6 or level 7 symptoms, or through unstable uranium gel (1u virus plasma + 5u uranium),  which only develops level 7 symptoms.
+Level 7 symptoms are developed with decaying uranium gel (1u virus food + 1u uranium), which makes a virus develop either level 6 or level 7 symptoms, or through unstable uranium gel (1u virus plasma + 5u uranium),  which only develops level 7 symptoms.
 
 ## Unique Locations
 
@@ -622,7 +624,7 @@ Small pockets or levels of candy-themed locations, with appropriately themed ite
 
 Upon interacting with the cursed calorite fountain, the affected character will gain a small amount of weight with each step they take.
 
-The curse persists for a 1000 steps. Can be purged with Holy Water.
+The curse persists for 1000 steps. Can be purged with Holy Water.
 
 **How can the content be obtained?**
 
@@ -672,7 +674,7 @@ The calorite slime extract only interacts with plasma. Upon being injected with 
 - Industrial crossbreed - Produces edible random food and drink items.
 - Charged crossbreed - Produces an expansion potion, which raises both weight loss and weight gain rate by 0.5 (additive).
 - Chilling crossbreed - Creates a piece of calorite ore.
-- Consuming crossbreed - Creates 5 calorite slime cookie - these cookies are safe to eat and provide immense nutritional value.
+- Consuming crossbreed - Creates 5 calorite slime cookies - these cookies are safe to eat and provide immense nutritional value.
 
 Reproductive, Self-Sustaining, Recurring, and Prismatic work the same as normal extracts do.
 
@@ -692,7 +694,7 @@ A special quirk which causes the user to absorb water and turn it into temporary
 
 ## Extreme weight gain mechanics (XWG)
 
-By enabling the XWG option in the character settings, when the players weight exceeds 3440 BFI, their sprite size will start increasing. This increase is capped to 200% in most places, but can go up to 600% in certain spots like maints and the dormitories.
+By enabling the XWG option in the character settings, when the player's weight exceeds 3440 BFI, their sprite size will start increasing. This increase is capped to 200% in most places, but can go up to 600% in certain spots like maints and the dormitories.
 
 ## Feeder cyborg modules
 
@@ -722,7 +724,7 @@ Emits a visible or invisible beam and is triggered when the beam is interrupted.
 
 ## Weight gain nanites
 
-B.W.O.M.F. - Body Widening Operation for Mass Fattening: Nanites remains on standy by, massively increasing the host's mass on trigger. Can be researched and manually uploaded with a nanite chamber or by syncing with a cloud that has the program.
+B.W.O.M.F. - Body Widening Operation for Mass Fattening: Nanites remain on standby, massively increasing the host's mass on trigger. Can be researched and manually uploaded with a nanite chamber or by syncing with a cloud that has the program.
 
 ## Milkshakes
 
@@ -738,7 +740,7 @@ Bloat Censer (purchased in cargo) will also slowly produce this gas.
 
 ### Galbanium
 
-Enriched Lipoifium, Galbanium will increase the inhalers perma fatness, without increasing their normal fatness. It increases perma fatness at half the rate Lipoifium increases regular fatness. It can be obtained by mixing Lipoifium and BZ above 5 000 kelvin, the rate of the reaction increasing up until the maximum at 10 000 kelvin.
+Enriched Lipoifium, Galbanium will increase the inhaler's perma fatness, without increasing their normal fatness. It increases perma fatness at half the rate Lipoifium increases regular fatness. It can be obtained by mixing Lipoifium and BZ above 5 000 kelvin, the rate of the reaction increasing up until the maximum at 10 000 kelvin.
 
 ### Crystallizers lipoifium solidification
 
@@ -750,7 +752,7 @@ A special necklace that can be obtained from the candyland areas in xenoarch, up
 
 ## Fattening spell
 
-Spell which increases the target weight by a set amount. It can be obtained by using the "Book of fattening", which is obtainable either through researching strange rocks in xenoarch, or from lavaland loot chests.
+Spell which increases the target's weight by a set amount. It can be obtained by using the "Book of fattening", which is obtainable either through researching strange rocks in xenoarch, or from lavaland loot chests.
 
 ## Airlock weight control
 

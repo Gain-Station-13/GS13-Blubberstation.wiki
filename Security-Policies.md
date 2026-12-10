@@ -1,8 +1,8 @@
 # GATO Security Policies and Guidelines
 
-This document serves as a set of guidelines, references and suggestions on how to handle common situations played out on the station, that you will be faced as security, it cannot go reasonably over every interaction or situation that may appear, so be expected to use your best judgement when engaging with them by adopting the title of **peacekeeper**.
+This document serves as a set of guidelines, references and suggestions on how to handle common situations played out on the station, that you will be faced with as security, it cannot reasonably go over every interaction or situation that may appear, so be expected to use your best judgement when engaging with them by adopting the title of **peacekeeper**.
 
-This document is best read with the [GATO Space Law](https://github.com/Gain-Station-13/GS13-Blubberstation/wiki/GATO_Laws), and [Security SOPs](https://github.com/Gain-Station-13/GS13-Blubberstation/wiki/SOPs#security-sop)
+This document is best read with the [GATO Space Law](https://github.com/Gain-Station-13/GS13-Blubberstation/wiki/GATO_Laws), and [Security SOPs](https://github.com/Gain-Station-13/GS13-Blubberstation/wiki/SOPs#security-sop).
 
 # Peacekeeper
 
@@ -38,16 +38,16 @@ Remedies for lesser crimes should ideally be ones that **satisfy the injured par
 
 # Guiding Principles
 
-1. You’re expected to **follow the Space Law when feasible**, it can be skirted around if the other player is willing to play along with it, use it as a tool to generate RP, not to shut it down. Drastic actions that Space Law does not prescribe, such as forced borging or hardcore torture (intense physical abuse, like excessive breaking of limbs, drugging, force feeding, or similar), you need to acquire OOC consent.  
+1. You’re expected to **follow the Space Law when feasible**, it can be skirted around if the other player is willing to play along with it, use it as a tool to generate RP, not to shut it down. For drastic actions that Space Law does not prescribe, such as forced borging or hardcore torture (intense physical abuse, like excessive breaking of limbs, drugging, force feeding, or similar), you need to acquire OOC consent.  
 2. **Work together with antagonists to create an interesting story**, do not focus on catching and dealing with them for the sake of “winning”, try to avoid long sentences for cooperative and/or non-violent antagonists.  
 3. Certain **antagonist items can appear as non-obvious or disguised**, you cannot immediately identify these items and act upon them unless you see them in use (Example: an e-bow or a lightsaber can be easily recognized, but chameleon clothing cannot be identified unless you see them change.)  
 4. **Remember you work for GATO**, not the Head of Security, keep that in mind if the Captain decides to demote the HoS.  
 5. **Role-play out your own demotion**, realize it can happen. Do not attempt a one-person coup, or assault the HoS for demoting you. If you do want to contest your demotion, do so through RP. Present your case to a Lawyer, Head of Personnel, or Captain.  
-6. **Crew life is valuable** and you are expected to take the actions that will put the crew in the least amount of danger when dealing with threats  
+6. **Crew life is valuable** and you are expected to take the actions that will put the crew in the least amount of danger when dealing with threats.  
 7. **Being allowed to use lethals does not give you the permission to field execute** someone. Fights end when the opponent enters crit and you should do your best to make sure they do not die in transit and recover.  
 8. You can roleplay as a corrupt security member or a bully, but do so with the goal to **create interesting conflict for all involved**, not to shut down roleplay or create a toxic environment. Do not ignore antagonistic behavior that is a **threat to the station**. It’s okay to take a bribe from someone who stole medical tools or got into a fist fight, but in crimes of 3xx or higher you should avoid taking bribes or letting them free.  
 9. ERP is allowed as long as you are not needed.  
-10. **Do not preemptively secure items**/take precautionary measures for the sake of preventing antagonistic actions, such as security gear in checkpoints at roundstart, securing high-risk items for no reasons (unless they are your job equipment), securing objective items (AI boards, antique laser guns and such.)  
+10. **Do not preemptively secure items**/take precautionary measures for the sake of preventing antagonistic actions, such as security gear in checkpoints at roundstart, securing high-risk items for no reason (unless they are your job equipment), securing objective items (AI boards, antique laser guns and such.)  
 11. **Crimes involving department personnel** should be brought to the relevant head first (if possible), to negotiate the best outcome for the station and the department at hand, unless the crime suspected is 3xx and above.
 
 # Procedures
@@ -56,21 +56,21 @@ Remedies for lesser crimes should ideally be ones that **satisfy the injured par
 
 When arriving on the scene, the first thing you should do is to get an idea of what really happened past the initial report, piece together a story and figure out what your next move should be.
 
-- **Question, interrogate, or ask** witnesses about the events, find out which actions overlap between the stories, while also making sure physical evidence (damage to suspects, items at the scene), line up with the stories, don’t be afraid to call out discrepancies, if detective is available, you can take them with you.  
+- **Question, interrogate, or ask** witnesses about the events, find out which actions overlap between the stories, while also making sure physical evidence (damage to suspects, items at the scene) lines up with the stories, don’t be afraid to call out discrepancies. If the detective is available, you can take them with you.  
 - **Figure out the best course of action to minimize conflict**, and return everything into working order, from forcing the suspect to pay reparations, administering “disciplinary action”, dragging them off to brig, or else.  
 - Depending on severity, it can be handled on the spot, or they can be taken to brig for questioning or to be processed.  
 - **Judge the crime**  
-  - **For 1xx crimes**, make sure you have a complainant who wishes to press charges and find out their desired remedy; contact the relevant department head (or lawyer/HoP) before engaging in any corrective behavior  
+  - **For 1xx crimes**, make sure you have a complainant who wishes to press charges and find out their desired remedy; contact the relevant department head (or lawyer/HoP) before engaging in any corrective behavior.  
   - **For 2xx crimes or greater**, you may intervene to stop the crime in progress without a complainant. To sentence for crimes of 2xx maximum, you must seek charges (that can include yourself or the members of security if you’re an injured party), inform the relevant head (or lawyer/HoP) as soon as possible after stabilizing the situation.  
-  - **For 3xx crimes or greater**, you do not require anyone to press charges  
+  - **For 3xx crimes or greater**, you do not require anyone to press charges.  
   - **For 4xx crimes**, any situation should be met with detention of anyone involved and relocation to the brig (as well as contacting the relevant heads and a lawyer if possible or HoP/Captain if none is), if you are aware of any ongoing crimes of this severity, you are obliged to act.
 
 ## Arrests
 
-Arrests often happen either on spot, when someone is seen engaging in a crime or reported and officer responds in a timely manner, or when enough evidence has been gathered by security to set an arrest status on someone.
+Arrests often happen either on the spot when someone is seen engaging in a crime or reported and officer responds in a timely manner, or when enough evidence has been gathered by security to set an arrest status on someone.
 
-- **Go over their crimes** and explain to them why are they being arrested  
-- Depending on severity it can be handled on spot or can be taken into the brig for questioning, or processing.  
+- **Go over their crimes** and explain to them why are they being arrested.  
+- Depending on severity it can be handled on the spot or can be taken into the brig for questioning or processing.  
 - If they are a department worker, **contact the relevant head** before making any moves; whenever possible, **seek the HoS** to make the contact to avoid departmental conflicts on a larger scale.
 
 If at any point they have shown that they will **run away** or **skip to mechanics**, you may skip to mechanics as well and go straight to arresting them; do however use your **better judgement**, sometimes it’s better to let someone off the hook temporarily than cause the entire engineering department to revolt against you by chasing for the sake of chase.
@@ -80,7 +80,7 @@ If at any point they have shown that they will **run away** or **skip to mechani
 The suspect is brought to brig cuffed if needed, and in stable condition, make sure they are not bleeding out while you drag them\! Notify the Warden or HoS depending on availability and place them into a holding cell where you will check their personal belongings, go over their crimes, add them to their record if needed and either release them or process them.
 
 - If you plan on keeping a suspect for longer interrogation or processing to extend the RP, make sure that you have their consent.  
-- Items not classified as contraband or evidence are returned to the person on release.
+- Items not classified as contraband or evidence are to be returned to the person on release.
 
 Prisoners and detainees are entitled to communication devices they have on arrest pending, unless they are evidence or accessories to the crimes committed (e.g. a stolen headset).
 
@@ -90,12 +90,12 @@ Prisoners and detainees are entitled to communication devices they have on arres
 
 In case of sentencing suspects for **crimes 4xx** or as part of a roleplay that benefits from further mutual interaction, a prisoner is to be escorted to the permabrig. The steps for processing a prisoner are:
 
-- Escorting the prisoner to the prison lockers and removing them all items.  
-- Contraband and evidence goes to their respective lockers.  
+- Escorting the prisoner to the prison lockers and removing all their items.  
+- Contraband and evidence go to their respective lockers.  
 - Exception applies to items of significant religious or personal importance.  
 - Do not remove their clothes unless they enable martial arts, or are a martial artist and it’s not safe to leave them uncuffed.  
-- Return any communication devices they have right to after a search for contraband or material evidence.  
-- For illicit headset access, remove the illegal encryption keys and return and return those, which they have right to.  
+- Return any communication devices they have the right to after a search for contraband or material evidence.  
+- For illicit headset access, remove the illegal encryption keys and return those which they have the right to.  
 - Give them a prison ID card and a jumpsuit.  
 - Allow them to change in their cell room, put their clothes in their prisoner locker.  
 - On release make sure their items are returned to them.
@@ -156,19 +156,19 @@ For guidelines best to follow [**Skyrat’s Guide to Trials**](https://wiki.skyr
 
 # Labour Camp
 
-Sometimes referred to as Gulag is an alternative punishment method that may allow for detainees to be released earlier through work. For prisoners to be eligible for the labor camp, they must be.
+Sometimes referred to as Gulag, this is an alternative punishment method that may allow for detainees to be released earlier through work. For prisoners to be eligible for the labor camp, they must be:
 
-- **Willing**, a prisoner has to agree to the request, or ask for labor camp, **exception** applies to crewmates that have been detained and charged 2 times or more or non crew individuals do not have to consent to being sent to the labor camp, they can be forced into labor  
-- **Physically fit**, a prisoner that is blind, paraplegic, too injured, or suffering from any disability that would make mining too dangerous or hard can not be made to do labor, consult doctor if not certain.  
+- **Willing**, a prisoner has to agree to the request, or ask for labor camp. **Exception** applies to crewmates that have been detained and charged 2 times or more or non crew individuals do not have to consent to being sent to the labor camp, they can be forced into labor.  
+- **Physically fit**, a prisoner that is blind, paraplegic, too injured, or suffering from any disability that would make mining too dangerous or hard cannot be made to do labor, consult a doctor if not certain.  
 - **Injected with a tracking implant** or supervised by a security member.
 
 Once those 3 conditions are met, the one sentencing them must convert their time into points via labor camp console at a conversion rate of 1 minute for 100 points with a minimum of 5 minutes. Prisoners are to be sent down to the camp via teleporter/shuttle next to the console.
 
-With prisoners in labor camp, security is expected to monitor their well being and make sure that they are not in too much risk while mining. Medical help is given as needed.
+With prisoners in labor camp, security is expected to monitor their wellbeing and make sure that they are not in too much risk while mining. Medical help is to be given as needed.
 
 ## Use of contraband
 
-Security shouldn’t generally use contraband personally, besides barring picking it up **mid-fight** or the station alert is **delta**
+Security shouldn’t generally use contraband personally, besides barring picking it up **mid-fight** or when the station alert is **delta.**
 
 # Use of Force
 
@@ -180,7 +180,7 @@ Situations when lethal force is allowed can be:
 - **Non-Lethal weapons are ineffective:** Hostile that can not be non-lethally detained such as **hulks, mechs, or people** constantly on drugs or other tools to become **immune to stamina damage** or knockdown may be engaged with lethal weapons, make sure once they are incapacitated they are sure to be cuffed and stabilised.  
 - **Armed and dangerous:** If a suspect is in possession of weapons, lethal or non-lethal and there is reasonable suspicion to believe that they will be used against security or crew, lethal force is permitted.  
 - **Severe Personal Risk:** There are situations when approaching a hostile for non-lethal takedowns would be too dangerous for officers, meaning that ranged lethal force is the only option. Some of those situations may be: **people in hostile environments** (space, ongoing fire), **people infected with a deadly disease**, or **people confirmed to be in possession of explosives or similar instruments**. Evaluate the risk based on the situation at hand and remember, if you are in doubt, it’s better to be less severe than more.  
-- **Multiple Hostiles**: It can be extremely difficult to detain multiple hostiles. As a **last resort** if you are being mobbed, you may deploy your gear in harmful manner to thin the crowd. **Generally it’s better to regroup** than stand your ground.
+- **Multiple Hostiles**: It can be extremely difficult to detain multiple hostiles. As a **last resort** if you are being mobbed, you may deploy your gear in a harmful manner to thin the crowd. **Generally it’s better to regroup** than stand your ground.
 
 **Remember** that these are all guidelines and not a substitute for context and decision making, you may find yourself in situations that are not being listed here but require lethal force or opposite, **use your best judgement**.
 
