@@ -552,11 +552,11 @@ When a weight threshold is met, your character's step sound becomes heavier.
 
 #### Thick fingers
 
-When a weight threshold is met, your character becomes able to use certain types of item, mainly guns.
+When a weight threshold is met, your character becomes unable to use certain types of item, mainly guns.
 
 ## Feeding and milking machines
 
-There are 2 types of feeding machines and one custom type of milking machine.
+There are 2 types of feeding machines and one custom milking machine.
 
 #### Feeding tube
 
