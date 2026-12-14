@@ -780,7 +780,16 @@ The following are some example responses the crew might have to certain antagoni
 
 ### Destroy
 
-- **Vampiric Powers** - If a member of the crew is suspected to be a member of the midnight aristocracy, protocol dictates that the suspect must be held captive until either: A) a member of medical confirms them to be a walking corpse; B) a member of security or command witnesses the use of supernatural powers; C) an expert in the matters of the undead confirms the suspicion. Once their vampiric nature is confirmed, death by incineration is permitted and expected.
+- **Vampiric Powers** - If a member of the crew is suspected to be a member of the midnight aristocracy, protocol dictates that the suspect must be held captive until either: 
+A) a member of medical confirms them to be a walking corpse; 
+B) a member of security or command witnesses the use of supernatural powers; 
+C) an expert in the matters of the undead confirms the suspicion. Once their vampiric nature is confirmed, death by incineration is permitted and expected.
+
+In the cases where the vampire is willing to cooperate and be docile, it is permitted to let them coexist with the crew under extreme precautions that can be negotiated between the sides. A few examples of such precautions:
+- Drinking blood of the crew is not permissible: they must only feed on provided bloodbags or synthesized blood
+- Enthralling people is not permissible
+- A tracking or a chemical implant must be installed, and the vampire must have their sensors maxed at all times
+Be aware that anything less (like agreeing for them to take willing victims) may result in potential means of the vampire slowly and secretly amassing power.
 
 - **Level 5 Bio Hazard Blobs** - Not to be confused with our crew, these biohazards are to be terminated by any means the crew and command deem necessary.
 
