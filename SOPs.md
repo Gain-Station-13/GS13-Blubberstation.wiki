@@ -783,7 +783,7 @@ The following are some example responses the crew might have to certain antagoni
 - **Vampiric Powers** - If a member of the crew is suspected to be a member of the midnight aristocracy, protocol dictates that the suspect must be held captive until either: 
 A) a member of medical confirms them to be a walking corpse; 
 B) a member of security or command witnesses the use of supernatural powers; 
-C) an expert in the matters of the undead confirms the suspicion. Once their vampiric nature is confirmed, death by incineration is permitted and expected.
+C) an expert in the matters (such as a priest or a curator with the Book of Nod) of the undead confirms the suspicion. Once their vampiric nature is confirmed, death by incineration is permitted and expected.
 
 In the cases where the vampire is willing to cooperate and be docile, it is permitted to let them coexist with the crew under extreme precautions that can be negotiated between the sides. A few examples of such precautions:
 A) Drinking blood of the crew is not permissible: they must only feed on provided bloodbags or synthesized blood
